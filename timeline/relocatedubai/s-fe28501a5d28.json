@@ -104,12 +104,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-11-26T17:21:20Z",
    "http_status": 200,
-   "payload_sha256": "f3dd9d36dafd37e31b6d1c1d8ef00ff278a473cfbeb024449af888523dc74539",
+   "payload_sha256": "aacf7d24b3c017b3f637a14b1ba15e1f0d952606fd844b496020fc8c03a14b78",
    "quotes": [
     "It is granted for a period of five years, with the option of renewal",
     "Provide proof of investment or contribution to a business venture within the UAE.",
@@ -121,12 +121,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-11-27T17:15:30Z",
    "http_status": 200,
-   "payload_sha256": "967fa380d75ff5c6271e70a9bdbcafe00e8a9f47bc01012c478599ee1e090eef",
+   "payload_sha256": "19d6b49b8cf0732bade071941c773874a14baf287daa53d5b53a953fabdd890e",
    "quotes": [
     "It is granted for a period of five years, with the option of renewal",
     "Provide proof of investment or contribution to a business venture within the UAE.",
@@ -138,12 +138,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-11-28T15:52:36Z",
    "http_status": 200,
-   "payload_sha256": "a96ee930f15e5f8be6d007d7002b9854d1343c73ad395e9c1ac83ee6d5379071",
+   "payload_sha256": "248ce58ad41eedd147ccdfd5945e52ce0cc3d859e2cd3e10c8a3a6da6fcac01c",
    "quotes": [
     "It is granted for a period of five years, with the option of renewal",
     "Provide proof of investment or contribution to a business venture within the UAE.",
@@ -155,12 +155,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-11-29T15:54:24Z",
    "http_status": 200,
-   "payload_sha256": "74b681cc8000d179072021cb7fcc84205ed01b3ca93a9c17c37f6fe0114b5ee7",
+   "payload_sha256": "da367fdd1c2dac69a32b17c1cf636d92eef7945fd4a5d6e08f0e37704cce0ab2",
    "quotes": [
     "It is granted for a period of five years, with the option of renewal",
     "Provide proof of investment or contribution to a business venture within the UAE.",

@@ -210,12 +210,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-11-29T16:06:56Z",
    "http_status": 200,
-   "payload_sha256": "470ba524b2762344b189322cc6737e5dab8010f1a34243a5f6e983e3fc65d84f",
+   "payload_sha256": "5f6e04c7f37dfa95bd03b41ae379672777294e12dd03cfc4285c771bc6da8131",
    "quotes": [
     "Obtención del certificado zoosanitario para exportación",
     "MXN 717"

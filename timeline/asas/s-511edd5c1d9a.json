@@ -119,12 +119,12 @@
    "status": "unreachable"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": null,
    "fetched_at": "2026-11-29T15:53:37Z",
    "http_status": 0,
-   "payload_sha256": "8dba692212c010b3950a14e107bcf25d1c55bbb87f6ad038e77330b069f31ff5",
+   "payload_sha256": "abd1165a63ed1e4857e2c1ef3a6d2c20d08f5c21c8e18f743fd874a9bad05815",
    "quotes": [],
    "ref": "asas/s-511edd5c1d9a/2026-11-29T15:53:37Z",
    "run_id": "20261129T155104Z",

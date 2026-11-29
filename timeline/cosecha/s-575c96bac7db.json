@@ -210,12 +210,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-11-29T16:06:56Z",
    "http_status": 200,
-   "payload_sha256": "46dfaf67d3d34f8c5d5775f935508e5687a99633adf9b426f8312e45651fc1f2",
+   "payload_sha256": "99afda7b2ab01916a0e04d6b506e817743710b701491fc5d70630c7dffdfcb50",
    "quotes": [
     "List of Members recognised as FMD-free where vaccination is not practised",
     "Mexico"
