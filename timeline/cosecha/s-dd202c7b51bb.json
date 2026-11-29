@@ -195,6 +195,21 @@
    "run_id": "20261128T154915Z",
    "sha256": "2f1d00c71d006d7edd210e2f976ba133295d9b4171749aaec46d1832c238882a",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-11-29T16:06:56Z",
+   "http_status": 200,
+   "payload_sha256": "ba7fbe8cd69191af201c0ebeb92e9425dc9b8995560f17c850e348569599219c",
+   "quotes": [
+    "البريد الالكتروني info@moccae.gov.ae مركز الاتصال 8003050"
+   ],
+   "ref": "cosecha/s-dd202c7b51bb/2026-11-29T16:06:56Z",
+   "run_id": "20261129T155104Z",
+   "sha256": "2f1d00c71d006d7edd210e2f976ba133295d9b4171749aaec46d1832c238882a",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-dd202c7b51bb",
