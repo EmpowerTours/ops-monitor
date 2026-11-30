@@ -77,12 +77,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-11-27T17:12:47Z",
    "http_status": 200,
-   "payload_sha256": "d280d13a5cf8cbe0332d8baa0c4d06eb8c1ab15d7d080ba801f456f6f680d89c",
+   "payload_sha256": "bce431f475cbd344fcb843be13c94356030c59ceb4c78c774417abfee9a14d53",
    "quotes": [
     "https://www.difc.com/business/public-register"
    ],
@@ -92,12 +92,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-11-28T15:51:57Z",
    "http_status": 200,
-   "payload_sha256": "05bd0873f8279ac38e7928fb3bdea2467e15b707f3f9aa11e61b649dd08304bb",
+   "payload_sha256": "8d68373e00c90b36e29e4e5337fa37661f4a145cd8ecd32cc5511148daeca898",
    "quotes": [
     "https://www.difc.com/business/public-register"
    ],
@@ -107,12 +107,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-11-29T15:53:43Z",
    "http_status": 200,
-   "payload_sha256": "88a24b481eb87aea4fbc1f4fd1b9cbb1f7874a972a012f6b22b1cb4bbc41b81a",
+   "payload_sha256": "9c3ee67b8a0722859228a448c2f0a99c0b3fd14776cd6f0d02473c316de942f9",
    "quotes": [
     "https://www.difc.com/business/public-register"
    ],
@@ -122,12 +122,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-11-30T19:55:07Z",
    "http_status": 200,
-   "payload_sha256": "49fc206df9e26f0b86cddd4a1db247e7c567e37d68ef23ca343e347766f6b41f",
+   "payload_sha256": "cc6dee2d12a03579d7556b8fcb2bff006974764131f74d94144188591994ada8",
    "quotes": [
     "https://www.difc.com/business/public-register"
    ],

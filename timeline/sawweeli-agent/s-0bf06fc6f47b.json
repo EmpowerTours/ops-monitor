@@ -376,12 +376,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-11-28T15:51:49Z",
    "http_status": 200,
-   "payload_sha256": "38ea2f1cc8690c353af3f2e210eb53c3b881922a26edd76b1899c9498abb7264",
+   "payload_sha256": "2f0e8e3339dbe1e137d8b14446e874d00ed5c55407130e4b5366991b8a37cbbd",
    "quotes": [
     "E& إي إند",
     "Al Qusais القصيص",
@@ -410,12 +410,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-11-29T15:53:33Z",
    "http_status": 200,
-   "payload_sha256": "eed18cd1f8342e36525c66543507061904fc2cfaac44eb4a88fcdf4168119903",
+   "payload_sha256": "b6e083ed9eaba9e535d420f4320d45a1eeee9150c81b45d484a7a33a4bc6cadf",
    "quotes": [
     "E& إي إند",
     "Al Qusais القصيص",
@@ -444,12 +444,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-11-30T19:52:58Z",
    "http_status": 200,
-   "payload_sha256": "d0fe80915665671d00c16546dde9eb395074556520e5afe1c714d17fa48abb56",
+   "payload_sha256": "eb1ebf446a4751f99978ee376eefbf108261af919c18bb976979199a5281de9e",
    "quotes": [
     "E& إي إند",
     "Al Qusais القصيص",

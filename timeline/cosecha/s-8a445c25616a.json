@@ -226,12 +226,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-11-30T19:58:08Z",
    "http_status": 200,
-   "payload_sha256": "49f9739c23a99941d8f07b4d7e73c7a2de292752ffb65bc1ebdfc7d8cbba9397",
+   "payload_sha256": "d1ac5274a31a0a12aba26b5f909842bee0581a9912b0c6319df8a5b7ebd9ee2d",
    "quotes": [
     "Labels must be in Arabic only or Arabic/English.",
     "The minimum information requirements for the Arabic label or sticker are:"

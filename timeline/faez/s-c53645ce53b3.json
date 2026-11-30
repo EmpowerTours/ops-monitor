@@ -98,12 +98,12 @@
    "status": "unreachable"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-11-28T15:51:57Z",
    "http_status": 200,
-   "payload_sha256": "b21b8e49b6c09cbfd02c474013904a6cd4c036cacacd4e81abf0eda792d49b28",
+   "payload_sha256": "cfa9b02ae45de8102df9ea4e491960a7407ba04015ed69fd2ed8c7a4c18f1738",
    "quotes": [
     "It acts as the single online destination for all suppliers engaged for business with Dubai Government entities.",
     "View past tenders on Dubai's eSupply platform."
@@ -114,12 +114,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-11-29T15:53:43Z",
    "http_status": 200,
-   "payload_sha256": "9862b5cc0711bb77fcda04d0fcb76870c04f9ec1f7402e32f6220192ed0fa0f4",
+   "payload_sha256": "a598290fc3bc702325849cba22d93aa51e8042fa1c8bbacbbf051f866532bf13",
    "quotes": [
     "It acts as the single online destination for all suppliers engaged for business with Dubai Government entities.",
     "View past tenders on Dubai's eSupply platform."
@@ -130,12 +130,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": null,
    "fetched_at": "2026-11-30T19:55:07Z",
    "http_status": 200,
-   "payload_sha256": "ee1684d33fe1f1f4778a326fac7959d0fe44316f16082adc7bec8f355750cb69",
+   "payload_sha256": "67d58e505c02523e791e98ad098cea3fde87c679c5504077294666c158bc4dc6",
    "quotes": [
     "It acts as the single online destination for all suppliers engaged for business with Dubai Government entities.",
     "View past tenders on Dubai's eSupply platform."
