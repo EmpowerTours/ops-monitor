@@ -160,6 +160,22 @@
    "run_id": "20261129T155104Z",
    "sha256": "4794b830921acf3804609db62cfb93e09da9b6330fe3b42d3337791ac2ba5210",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-11-30T19:58:25Z",
+   "http_status": 200,
+   "payload_sha256": "8e35ffd76a979b3a0ea0b8ed936a94cf01b7aee94ed619357eee7c37ae714aa2",
+   "quotes": [
+    "Single 250 to 450 62 to 112 1,000 to 1,800",
+    "Couple 350 to 650 87 to 162 1,400 to 2,600"
+   ],
+   "ref": "relocatedubai/s-b11286a17500/2026-11-30T19:58:25Z",
+   "run_id": "20261130T194217Z",
+   "sha256": "4794b830921acf3804609db62cfb93e09da9b6330fe3b42d3337791ac2ba5210",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-b11286a17500",

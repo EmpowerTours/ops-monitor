@@ -294,6 +294,27 @@
    "sha256": "8543fd295cddb0bdb312235eb70aebc94f04e4965fed39af52e2a2018cdf38d8",
    "sha256_ar": "cfae0c8c184c491e96c1cf42044564a13b0dc8a6512e1dc16847823bc47ca473",
    "status": "quote_missing"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-11-30T19:58:08Z",
+   "http_status": 200,
+   "payload_sha256": "6c72cd7834b58b97e906892747320289c18ba65d631361b14543d8d4eb7a7ffc",
+   "quotes": [
+    "Fee Type : Federalfor request to release a consignment of agricultural products transferred to the Ministry 200",
+    "The time to obtain the service : 1 working day"
+   ],
+   "quotes_ar": [
+    "طلب الإفراج عن إرسالية منتجات زراعية محالة للوزارة 200",
+    "زمن الحصول على الخدمة : 1 يوم عمل"
+   ],
+   "ref": "cosecha/s-a518ab267676/2026-11-30T19:58:08Z",
+   "run_id": "20261130T194217Z",
+   "sha256": "8543fd295cddb0bdb312235eb70aebc94f04e4965fed39af52e2a2018cdf38d8",
+   "sha256_ar": "",
+   "status": "quote_missing"
   }
  ],
  "source_id": "s-a518ab267676",
