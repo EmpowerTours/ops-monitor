@@ -162,12 +162,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-11-30T19:53:01Z",
    "http_status": 200,
-   "payload_sha256": "0e100dbcb44cda34d43ccf974d9f6e12ad1b206a3396a7a0542aad62e461c360",
+   "payload_sha256": "216ddf477be7b106e6a2fbe33e28e25fbff2c748974368be6e2e45b92d13f7ed",
    "quotes": [
     "Meydan Free Zone License: Starting from AED 12,500, depending on visa allocation and business structure.",
     "Always consult directly with Meydan Free Zone to get a custom quote based on your specific needs."
@@ -178,12 +178,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-02T03:34:32Z",
    "http_status": 200,
-   "payload_sha256": "36eb78b527526e3488bbf3f497d988b01769df49ead44836e4d820d2a7841f07",
+   "payload_sha256": "2105741abaa02eb2b45f57737cd79a8dc7993b9b2f22eb5fb138c70bf29e88a2",
    "quotes": [
     "Meydan Free Zone License: Starting from AED 12,500, depending on visa allocation and business structure.",
     "Always consult directly with Meydan Free Zone to get a custom quote based on your specific needs."

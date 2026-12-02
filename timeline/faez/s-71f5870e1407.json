@@ -122,12 +122,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-11-30T19:55:07Z",
    "http_status": 200,
-   "payload_sha256": "cc6dee2d12a03579d7556b8fcb2bff006974764131f74d94144188591994ada8",
+   "payload_sha256": "fe7c5c92407000f49083638c79a88b5c6356463b3411cb8312804e2cbdc684e4",
    "quotes": [
     "https://www.difc.com/business/public-register"
    ],
@@ -137,12 +137,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-02T03:34:39Z",
    "http_status": 200,
-   "payload_sha256": "01c1ea2290fb7099d023ba601281b4f5ccab7ba1b5a12cfd54e34532a108226d",
+   "payload_sha256": "e150325104a86074a2f578b16f2460bb77927a292cdc30dca87b64b8a8e6d2c4",
    "quotes": [
     "https://www.difc.com/business/public-register"
    ],

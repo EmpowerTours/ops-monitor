@@ -1344,12 +1344,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-02T03:34:32Z",
    "http_status": 200,
-   "payload_sha256": "82a589862a5d227b163002a76eb96b470d2070edb53e85bacedbcb22c98f25d0",
+   "payload_sha256": "725b770a3f70ec171ffc93d631fb7d642da8a9c63be3bd48fdb607450fd8583a",
    "quotes": [
     "Entity Structure",
     "This section confirms the type of entity being registered in DIFC.",

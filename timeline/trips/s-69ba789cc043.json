@@ -167,12 +167,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-11-30T19:51:36Z",
    "http_status": 200,
-   "payload_sha256": "188337860c88271029e520917bddf10b62d548755bc36d153bf103aa63a2006e",
+   "payload_sha256": "3d729ac7ed6ef7bea444fd10820f192482db2e6944d1dcd117d24f7eee5e7268",
    "quotes": [
     "Expiry of the permitted stay period for the foreigner in the State, or the cancellation or expiration of the (entry visa / residence permit / exit permit / newborn registration), per day. - 50 AED"
    ],
@@ -182,12 +182,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-02T03:34:04Z",
    "http_status": 200,
-   "payload_sha256": "0b0594d6facdcef8c6f31837b82fcda6b372aae7903bf4f708f713930a613fdc",
+   "payload_sha256": "c82e5985542e5d1f8bc5bf647c7467438bfaa0d519822acf2f22ca00caa3771d",
    "quotes": [
     "Expiry of the permitted stay period for the foreigner in the State, or the cancellation or expiration of the (entry visa / residence permit / exit permit / newborn registration), per day. - 50 AED"
    ],

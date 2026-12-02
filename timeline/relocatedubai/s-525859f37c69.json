@@ -189,12 +189,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-02T03:35:29Z",
    "http_status": 200,
-   "payload_sha256": "33d69f145f117181ddf25b90d59e6bcfcba4ef6aaebfde1502a35c515557376a",
+   "payload_sha256": "fba21ce89fd75c794a49142d4051a40432201288fc3971ac17c5a5c242ac08d5",
    "quotes": [
     "Search By Transaction Number",
     "Passport Number (*)",

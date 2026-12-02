@@ -218,12 +218,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-02T03:34:04Z",
    "http_status": 200,
-   "payload_sha256": "70bfc9d404b2af12a9d4339252e290a3d65f790b4856497864c0bb1810d7a64f",
+   "payload_sha256": "a27a4944c96639ccd5525c5b87632333f91eea149911170e95d6cab3eac70ab8",
    "quotes": [
     "6:00 AM - 10:00PM → AED 5",
     "10:00 PM - 6:00 AM → AED 5.5",
