@@ -135,6 +135,21 @@
    "run_id": "20261130T194217Z",
    "sha256": "c48bfbf5cc675346bbc103de001bbdd1c1f1c1520aa75dba8a3f53087dcbf895",
    "status": "verified"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": true,
+   "fetched_at": "2026-12-02T03:34:39Z",
+   "http_status": 200,
+   "payload_sha256": "01c1ea2290fb7099d023ba601281b4f5ccab7ba1b5a12cfd54e34532a108226d",
+   "quotes": [
+    "https://www.difc.com/business/public-register"
+   ],
+   "ref": "faez/s-71f5870e1407/2026-12-02T03:34:39Z",
+   "run_id": "20261202T033123Z",
+   "sha256": "fb50dd8ad4b9d71053ac676fbe2e955e5c22cde219c49d67648627fb670a7de2",
+   "status": "verified"
   }
  ],
  "source_id": "s-71f5870e1407",

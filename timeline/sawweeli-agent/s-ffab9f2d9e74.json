@@ -210,6 +210,21 @@
    "run_id": "20261130T194217Z",
    "sha256": "dfd5c09017c05d405fc057250d46a236bfcaaf2d5777f4c538fee3ddef86c376",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-02T03:34:29Z",
+   "http_status": 200,
+   "payload_sha256": "7635cf8a6fc2e3d5d31a756d55b11473d5ee185b3a57a3b72728842b91ba9e83",
+   "quotes": [
+    "The employer must apply for the standard work visa."
+   ],
+   "ref": "sawweeli-agent/s-ffab9f2d9e74/2026-12-02T03:34:29Z",
+   "run_id": "20261202T033123Z",
+   "sha256": "dfd5c09017c05d405fc057250d46a236bfcaaf2d5777f4c538fee3ddef86c376",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-ffab9f2d9e74",

@@ -204,6 +204,23 @@
    "run_id": "20261130T194217Z",
    "sha256": "86344bcd0709ad07d0ef548786a4cf7fa18fa7dff1a2b362f8f63cbcb81babcf",
    "status": "verified"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-02T03:33:19Z",
+   "http_status": 200,
+   "payload_sha256": "ba3f88b0f0802e28be2b748c42625b0312a85f641ff2cfe40208bf8533fa5bc4",
+   "quotes": [
+    "Federal Decree Law No. 45 of 2021 Regarding the Protection of Personal Data, also known as the Personal Data Protection Law",
+    "The law gives the owner of the data the right to request for corrections of inaccurate personal data and to restrict or stop the processing of his personal data.",
+    "It came into force on 2 January 2022."
+   ],
+   "ref": "hunt/s-5a4db31fb821/2026-12-02T03:33:19Z",
+   "run_id": "20261202T033123Z",
+   "sha256": "86344bcd0709ad07d0ef548786a4cf7fa18fa7dff1a2b362f8f63cbcb81babcf",
+   "status": "verified"
   }
  ],
  "source_id": "s-5a4db31fb821",

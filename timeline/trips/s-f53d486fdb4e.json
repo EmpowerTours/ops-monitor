@@ -210,6 +210,21 @@
    "run_id": "20261130T194217Z",
    "sha256": "8f8f24769aa14593787aa556e46e5d5160e1ccb43b76ea8901d1ed4c77b6791a",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": true,
+   "fetched_at": "2026-12-02T03:34:04Z",
+   "http_status": 200,
+   "payload_sha256": "2e62f92f1389b23fe76d8f0916d1c36099085ed8850b68020102cb19281adec1",
+   "quotes": [
+    "VAT 5% (AED)"
+   ],
+   "ref": "trips/s-f53d486fdb4e/2026-12-02T03:34:04Z",
+   "run_id": "20261202T033123Z",
+   "sha256": "2f6836808c156d2a7c2371263c7254c32fe3a7155da1d8048b56d8fa8e77ce6b",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-f53d486fdb4e",
