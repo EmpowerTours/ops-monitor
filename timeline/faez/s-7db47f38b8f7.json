@@ -180,6 +180,21 @@
    "run_id": "20261202T033123Z",
    "sha256": "1e3144426efac738375930d854c4f0d52dd743e035edc97444f50346f02cbc32",
    "status": "verified"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-03T08:17:44Z",
+   "http_status": 200,
+   "payload_sha256": "cc158b40f25764d2fe572706aede8160247b82618a9c1ef616ddf0b2694a69ad",
+   "quotes": [
+    "Public register Search our register of DMCC entities"
+   ],
+   "ref": "faez/s-7db47f38b8f7/2026-12-03T08:17:44Z",
+   "run_id": "20261203T081236Z",
+   "sha256": "1e3144426efac738375930d854c4f0d52dd743e035edc97444f50346f02cbc32",
+   "status": "verified"
   }
  ],
  "source_id": "s-7db47f38b8f7",
