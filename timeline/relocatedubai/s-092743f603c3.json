@@ -158,12 +158,12 @@
    "status": "unreachable"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": null,
    "fetched_at": "2026-12-03T08:18:16Z",
    "http_status": 0,
-   "payload_sha256": "8c15940a6f6f70a22ddf8c77fed722634a9d2de690d456222a910f4b15cc354b",
+   "payload_sha256": "861fcb16384996bb97d32d26b20f3d96c7d94b14fb23d9653570d9cfe71d4a83",
    "quotes": [],
    "ref": "relocatedubai/s-092743f603c3/2026-12-03T08:18:16Z",
    "run_id": "20261203T081236Z",

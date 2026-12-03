@@ -182,12 +182,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-03T08:17:19Z",
    "http_status": 200,
-   "payload_sha256": "37003d5713d69861c19883ef689fc5fb5d96f54eac4838a1aa8dffcbf1d5a0da",
+   "payload_sha256": "8e2ceab2123e1aea7879a25a9597067cb898b89df53f7d791ad138e7e5274850",
    "quotes": [
     "Search Pre Permission Detail"
    ],

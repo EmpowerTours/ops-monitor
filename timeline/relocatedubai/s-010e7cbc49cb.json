@@ -218,12 +218,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-03T08:18:16Z",
    "http_status": 200,
-   "payload_sha256": "056184fc7838fe68343dd3364b67855291f1f3a2ec57820afe4bc06c5bcbaaa2",
+   "payload_sha256": "e6b5e0297aaa6fb93910d047451280ff66d63482e4e7dac8b5887d439cef40dd",
    "quotes": [
     "From AED 5,750",
     "Choose up to 5 business activities from over 2000 options",
