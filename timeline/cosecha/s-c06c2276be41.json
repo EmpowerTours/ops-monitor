@@ -242,12 +242,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-02T03:47:16Z",
    "http_status": 200,
-   "payload_sha256": "3de2e9f846f65236b49f141bf618fb13165dc269ae5e21a698a23d5d819b3bd8",
+   "payload_sha256": "61537cf5bdf93e208d9b4a3ce734182f90e603d5673789024dbd2b16b9592eae",
    "quotes": [
     "operar 27.3 millones de toneladas al cierre de 2025",
     "alcanzó un movimiento de 2 millones, 616 mil 770 TEU's"
@@ -258,12 +258,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-03T08:28:45Z",
    "http_status": 200,
-   "payload_sha256": "1133067d3552f0ae50652fcb5b567e3fe039a8efd3d511ed5a05cb775abf68cb",
+   "payload_sha256": "4daec5eb752ebcdb87574ce13396613e979df3fac0ffab4c4222b359755ae65e",
    "quotes": [
     "operar 27.3 millones de toneladas al cierre de 2025",
     "alcanzó un movimiento de 2 millones, 616 mil 770 TEU's"
@@ -274,12 +274,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-04T15:35:39Z",
    "http_status": 200,
-   "payload_sha256": "c277150400088ecb515b05632545c81c743dc6c8834420dc5ecd86b2e670c223",
+   "payload_sha256": "19718cdc6c4e5eba48962a85f193ae269aa1071047b914806d49dad7f915bedb",
    "quotes": [
     "operar 27.3 millones de toneladas al cierre de 2025",
     "alcanzó un movimiento de 2 millones, 616 mil 770 TEU's"

@@ -178,12 +178,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-02T03:34:32Z",
    "http_status": 200,
-   "payload_sha256": "2105741abaa02eb2b45f57737cd79a8dc7993b9b2f22eb5fb138c70bf29e88a2",
+   "payload_sha256": "5d4547a4fd82d0153e6bf40f06aa0a54eaf7d0e48d803cd036b7bd7d0976a1a8",
    "quotes": [
     "Meydan Free Zone License: Starting from AED 12,500, depending on visa allocation and business structure.",
     "Always consult directly with Meydan Free Zone to get a custom quote based on your specific needs."
@@ -194,12 +194,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-03T08:17:32Z",
    "http_status": 200,
-   "payload_sha256": "17f4227b81a5b8d3a2cda18edb986eaf874161cfff5e6f5ddc51c0cb18caaf44",
+   "payload_sha256": "9d217149a012fee63c0cbb2285725755015587fd209dc28d680b641b995f746a",
    "quotes": [
     "Meydan Free Zone License: Starting from AED 12,500, depending on visa allocation and business structure.",
     "Always consult directly with Meydan Free Zone to get a custom quote based on your specific needs."
@@ -210,12 +210,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-04T15:22:54Z",
    "http_status": 200,
-   "payload_sha256": "127c339de6b52dc86fd8acdad107a56ad1fde8888b2ac09f4b545814c83dd3fe",
+   "payload_sha256": "1132f50d4ffacf744e14f5c6dcdc975c12920a39f39ac82c2186ffeaeead8afd",
    "quotes": [
     "Meydan Free Zone License: Starting from AED 12,500, depending on visa allocation and business structure.",
     "Always consult directly with Meydan Free Zone to get a custom quote based on your specific needs."

@@ -478,12 +478,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-04T15:35:39Z",
    "http_status": 200,
-   "payload_sha256": "bc5128936e2e47c8a084f53bb4d0a9a45a926ff43962e860f6635107913c283e",
+   "payload_sha256": "6af964f5d2796c9dc39201ff755b3b455146a2031500abe59728159b997dcfa8",
    "quotes": [
     "Malus domestica (MABSD)",
     "Citrus x aurantium var. paradisi (CIDPA)",

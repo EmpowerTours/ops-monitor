@@ -242,12 +242,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-04T15:22:51Z",
    "http_status": 200,
-   "payload_sha256": "143d24f84910c776e4ca59024ea4b706125395cae6b10f3cbfc84c658e7550ce",
+   "payload_sha256": "fe4ce12d6303881976570fb81a00333f4e7fe9ccdae6cda10749b44fd181bc11",
    "quotes": [
     "The employer must apply for the standard work visa."
    ],
