@@ -288,6 +288,24 @@
    "run_id": "20261203T081236Z",
    "sha256": "7e3876d7289bd3ebed898e3ff864005b281051a0165394e19cde57b6f00b28d4",
    "status": "verified"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-04T15:22:28Z",
+   "http_status": 200,
+   "payload_sha256": "3911728674af3ee8e7776ee8e6a73672d9f68c40a8592ee840457e8cb907b672",
+   "quotes": [
+    "Universal link: https://m.uber.com/looking",
+    "Encoded pickup Location JSON object.",
+    "Encoded drop Location JSON object.",
+    "URL encoded pickup location nickname."
+   ],
+   "ref": "trips/s-0d0f24f42d9e/2026-12-04T15:22:28Z",
+   "run_id": "20261204T151949Z",
+   "sha256": "7e3876d7289bd3ebed898e3ff864005b281051a0165394e19cde57b6f00b28d4",
+   "status": "verified"
   }
  ],
  "source_id": "s-0d0f24f42d9e",

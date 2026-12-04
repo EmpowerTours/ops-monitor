@@ -208,6 +208,19 @@
    "run_id": "20261203T081236Z",
    "sha256": "1dca38e03270ca23827111db4dd9bc9e4b341d5709018f94e4ba33cd97036b53",
    "status": "verified"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": true,
+   "fetched_at": "2026-12-04T15:21:25Z",
+   "http_status": 200,
+   "payload_sha256": "e7f0fffd8e776a7f0584e3d23a4aee42a492bb3221f434a2fed4b58b4ef845c3",
+   "quotes": [],
+   "ref": "hunt/s-244f3fb8204f/2026-12-04T15:21:25Z",
+   "run_id": "20261204T151949Z",
+   "sha256": "58fae594f40e5a902b64c0146e0c26adfb9e4bf0b5e09ebc213ce28a66978b1f",
+   "status": "verified"
   }
  ],
  "source_id": "s-244f3fb8204f",

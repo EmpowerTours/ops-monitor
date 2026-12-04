@@ -176,6 +176,22 @@
    "run_id": "20261203T081236Z",
    "sha256": "0641490f789ea0f2a4124cb215df82fcbb130c057a3b013e247318337b82c654",
    "status": "verified"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-04T15:22:28Z",
+   "http_status": 200,
+   "payload_sha256": "14ae2e06cb6bc17e5742632279934e388180e36ef213672baffcdbcce6593c37",
+   "quotes": [
+    "If you fail to extend your entry visa and overstay, you will have to pay a fine of AED 100 per day, which is calculated from 10 days after the expiration date of the visa.",
+    "Tourist Visa and Visit Visa holders have a 10 day grace period to obtain an extension."
+   ],
+   "ref": "trips/s-1f714ffceecb/2026-12-04T15:22:28Z",
+   "run_id": "20261204T151949Z",
+   "sha256": "0641490f789ea0f2a4124cb215df82fcbb130c057a3b013e247318337b82c654",
+   "status": "verified"
   }
  ],
  "source_id": "s-1f714ffceecb",

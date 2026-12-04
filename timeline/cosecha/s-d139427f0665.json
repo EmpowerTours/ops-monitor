@@ -255,6 +255,21 @@
    "run_id": "20261203T081236Z",
    "sha256": "986971d2c04b222267240c15cad0a1ab955c747e74cb71aa7ef1d06b0365163f",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": true,
+   "fetched_at": "2026-12-04T15:35:39Z",
+   "http_status": 200,
+   "payload_sha256": "000a259c3e1f1c56f8cceaa27aa80bde7884f509c9f00d7193af49fcfb9b8a5b",
+   "quotes": [
+    "5% of the value CIF (Cost Freight Insurance) value except for alcohol and cigarettes."
+   ],
+   "ref": "cosecha/s-d139427f0665/2026-12-04T15:35:39Z",
+   "run_id": "20261204T151949Z",
+   "sha256": "bac99336a28027bc2d18077ee888a56833beb77945c0df6a74a56a555302e4b3",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-d139427f0665",

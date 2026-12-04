@@ -208,6 +208,22 @@
    "run_id": "20261203T081236Z",
    "sha256": "4386ff2d9b8b84c5c7e038f85567047f609102227697dd52863d62bdd70430d6",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": true,
+   "fetched_at": "2026-12-04T15:22:51Z",
+   "http_status": 200,
+   "payload_sha256": "85f675cb682ff783b2e9ba6759018904cc8d60891041724bd6913a8b8fe4224d",
+   "quotes": [
+    "(+94) 71 9 802 822 - Only for Foreign Countries",
+    "Hotline : 1989"
+   ],
+   "ref": "haqiqi/s-853a604b1079/2026-12-04T15:22:51Z",
+   "run_id": "20261204T151949Z",
+   "sha256": "75f86e263ee218d2fdd0b51509e2f65d12ed6a295bdbd0548e8efee4192d9929",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-853a604b1079",
