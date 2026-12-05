@@ -291,12 +291,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-05T15:57:32Z",
    "http_status": 200,
-   "payload_sha256": "0773a4dc8a38d5beb26e2e4d19939b9ac805e0bbfc84cc2fcfe7882425fad97b",
+   "payload_sha256": "1e12636502bffc59bf4e40f00410a7d16da55eaf171441cf3a9aa403d93fedca",
    "quotes": [
     "OpenStreetMap is open data, licensed under the Open Data Commons Open Database License (ODbL) by the OpenStreetMap Foundation (OSMF).",
     "You are free to copy, distribute, transmit and adapt our data, as long as you credit OpenStreetMap and its contributors.",

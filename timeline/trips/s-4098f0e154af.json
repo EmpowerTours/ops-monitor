@@ -257,12 +257,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-05T15:58:17Z",
    "http_status": 200,
-   "payload_sha256": "ee6a14f46a68d7b8c965a9b2e2fc04f074791ebba9c8655dd55a3bfa2cd1d51c",
+   "payload_sha256": "27ad09a69a0a89daf10770a930f593919b2929cb0047586ed24a0444f0a6541f",
    "quotes": [
     "AED 20 (Normal)",
     "AED 25 (Van)",

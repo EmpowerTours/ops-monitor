@@ -240,12 +240,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-05T16:01:40Z",
    "http_status": 200,
-   "payload_sha256": "6ed80026d011b1c2df6bb9cbbda26796e067a7afd1e0ec11f9368eba8286f441",
+   "payload_sha256": "62e4f2bea04d6556bd2f54fbbeab52e5a37ed6224250fef532443c3fc4b7dc95",
    "quotes": [
     "SmartStart Business Account (AED Only)",
     "Monthly Service Fee 125.00",

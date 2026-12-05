@@ -240,12 +240,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-05T16:01:40Z",
    "http_status": 200,
-   "payload_sha256": "eb5f30f9f887a81729157f0a9d2632df34540695540fdc9c1e3ff40fe2a6c4f6",
+   "payload_sha256": "35cf09d56d749e5557917308719488fb6416735e842aea1fe433d0e453c18bfd",
    "quotes": [
     "Get up and running in 3 working days",
     "99/PER MONTH",

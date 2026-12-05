@@ -289,12 +289,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-05T16:11:14Z",
    "http_status": 200,
-   "payload_sha256": "ee934641fc4797645508947d5f1a116b1fd07f68b3566ce34ff7dff015f6a4fa",
+   "payload_sha256": "33be45edd902e87ac038f46e38e4fd3b5285f3cc255d1e45522e2482542fce4d",
    "quotes": [
     "Halal Certification Services",
     "While the Halal National Mark is optional"
