@@ -257,12 +257,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-04T15:35:39Z",
    "http_status": 200,
-   "payload_sha256": "927843a49743779d2ffb5f643f47843e94c8564650105d19d1a6c2415180b94d",
+   "payload_sha256": "6ad6f0fbcf340738db5b49043f76435a30db646cebf3e1d280ee37d7303fd015",
    "quotes": [
     "5% of the value CIF (Cost Freight Insurance) value except for alcohol and cigarettes."
    ],
@@ -272,12 +272,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-05T16:11:14Z",
    "http_status": 200,
-   "payload_sha256": "1b7d02192fccaf745de6ce1588f4c30f8a709194ee46395aadd1f7c9bdda5831",
+   "payload_sha256": "f448195d8dc32183b040e48c5cb9c9c6e06ae0bf3aef39c6498e56f086dde0c0",
    "quotes": [
     "5% of the value CIF (Cost Freight Insurance) value except for alcohol and cigarettes."
    ],
@@ -287,12 +287,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-06T16:12:47Z",
    "http_status": 200,
-   "payload_sha256": "930ad6004e787835ebeafd7d69bd6701d6b724e2c812681032ffb14b0cc5b4f6",
+   "payload_sha256": "ef485e2f231c532d989c75d90e87082e5b3c6b8e34936a15f59c8cb23c752f5f",
    "quotes": [
     "5% of the value CIF (Cost Freight Insurance) value except for alcohol and cigarettes."
    ],

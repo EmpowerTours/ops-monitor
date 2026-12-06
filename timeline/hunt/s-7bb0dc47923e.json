@@ -223,12 +223,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-05T15:57:32Z",
    "http_status": 200,
-   "payload_sha256": "3a9e84ec0b891f4eafc9190fe666a665da3be235fcf5dc118adfa5c79ffcc67f",
+   "payload_sha256": "dfff1a423112f80e3c0bdeb2d07a712facc9eafa93efee2f3c86b9ca6f69dc23",
    "quotes": [],
    "ref": "hunt/s-7bb0dc47923e/2026-12-05T15:57:32Z",
    "run_id": "20261205T155524Z",
@@ -236,12 +236,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-06T15:59:04Z",
    "http_status": 200,
-   "payload_sha256": "26445733ac2b6918b4e014fbe2af187e9b46eba2813e5011c02251f6d59e6d67",
+   "payload_sha256": "87c7d88dc31f080eba9539227bbc328dadc0b0adf282f3d21e390d83905881b6",
    "quotes": [],
    "ref": "hunt/s-7bb0dc47923e/2026-12-06T15:59:04Z",
    "run_id": "20261206T155657Z",

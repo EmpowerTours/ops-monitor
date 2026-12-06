@@ -306,12 +306,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-06T16:12:47Z",
    "http_status": 200,
-   "payload_sha256": "836fa83699f9183e659321cc5cb849f5cb62fabba37089b1d2b6dd0f8b40966c",
+   "payload_sha256": "52faf3a280503cff9ac83e7d1ed047e16bfa5d2f5779a235a11a9bd515b1d530",
    "quotes": [
     "2025: Present, widespread",
     "Pest status declared by NPPO: Transitory pest, actionable and under eradication (2018-09)"

@@ -197,12 +197,12 @@
    "status": "unreachable"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": null,
    "fetched_at": "2026-12-06T16:01:41Z",
    "http_status": 0,
-   "payload_sha256": "d4e7763f6b581573de9a72d286e4f1107b0ba2215b2c9bb7f0f32928239bc34b",
+   "payload_sha256": "e703794fcf34e490a0cd62d9d7380f340836645dfefdcd90c392871344cb4f95",
    "quotes": [],
    "ref": "haqiqi/s-9b0c1a58d341/2026-12-06T16:01:41Z",
    "run_id": "20261206T155657Z",

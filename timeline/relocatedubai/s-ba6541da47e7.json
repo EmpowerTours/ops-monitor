@@ -227,12 +227,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-06T16:02:27Z",
    "http_status": 200,
-   "payload_sha256": "087a21725a38257f31c8fd77dba0a65447c391b44d89cd3993cc2b3abebd6255",
+   "payload_sha256": "3784b43412ae01d434ea1c45d8f1bb143b6a0d849051d8ac19fc939aebad8173",
    "quotes": [
     "Current EBP rates are about AED 643 to AED 826 a year."
    ],

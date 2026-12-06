@@ -344,12 +344,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-06T16:12:47Z",
    "http_status": 200,
-   "payload_sha256": "6e14af0fca8b7461bdd7f74cb591dc64ab4e5d74d801f2b7a394922321c137d0",
+   "payload_sha256": "73d5e56165d2aa01525b0f5792530fdc8000584d057d5c612d38d012a21cdb87",
    "quotes": [
     "Test Report from accredited and recognized laboratory as per the technical requirements mentioned under: UAE.S GSO 147:2019",
     "Validity of Test report should be less than 3 Year.",
