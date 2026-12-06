@@ -240,6 +240,22 @@
    "run_id": "20261205T155524Z",
    "sha256": "7df23b10ec968d0cfab9fb2d05bb41da73c7b63d47eeb4a75efac0d3c1183218",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": true,
+   "fetched_at": "2026-12-06T16:01:41Z",
+   "http_status": 200,
+   "payload_sha256": "341c57ff4b18475c1b7a74e257fe779ef596be8d89fac93b3b9d8b42cb95acfe",
+   "quotes": [
+    "License Status",
+    "Agency List"
+   ],
+   "ref": "haqiqi/s-de12ae67866b/2026-12-06T16:01:41Z",
+   "run_id": "20261206T155657Z",
+   "sha256": "b7d759b637fd7ada1790d9469d6fc9515b8541f1bcb2a8682c4fbfcfe30ec601",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-de12ae67866b",

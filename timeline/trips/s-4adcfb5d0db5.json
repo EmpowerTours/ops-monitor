@@ -128,6 +128,38 @@
    "run_id": "20261205T155524Z",
    "sha256": "05318f06a5c10c6bcb6b9992c1b47a6b12148fb72669c5cba56dcb5242447f70",
    "status": "verified"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-06T15:59:57Z",
+   "http_status": 200,
+   "payload_sha256": "9e133acd9e613df6009874a0cc6140f9f43c900893d8ee7bafe32834512c2264",
+   "quotes": [
+    "Argentine Republic Visa Free",
+    "Plurinational State of Bolivia Visa Required",
+    "Federative Republic of Brazil Visa Free",
+    "Chile Visa Free",
+    "The Republic of Colombia Visa Free",
+    "Republic of Costa Rica Visa Free",
+    "The Republic of Cuba Visa Required",
+    "Dominican Republic Visa Required",
+    "Republic of Ecuador Visa Free",
+    "Republic of El Salvador Visa Free",
+    "Republic of Guatemala Visa Required",
+    "Republic of Honduras Visa Free",
+    "Republic of Nicaragua Visa Required",
+    "Republic of Panama Visa Required",
+    "Republic of Paraguay Visa Free",
+    "Republic of Peru Visa Free",
+    "Oriental Republic of Uruguay Visa Free",
+    "Bolivarian Republic of Venezuela Visa Required"
+   ],
+   "ref": "trips/s-4adcfb5d0db5/2026-12-06T15:59:57Z",
+   "run_id": "20261206T155657Z",
+   "sha256": "05318f06a5c10c6bcb6b9992c1b47a6b12148fb72669c5cba56dcb5242447f70",
+   "status": "verified"
   }
  ],
  "source_id": "s-4adcfb5d0db5",
