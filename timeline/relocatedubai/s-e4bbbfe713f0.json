@@ -242,12 +242,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-06T16:02:27Z",
    "http_status": 200,
-   "payload_sha256": "af2b74310717747c9ebb864b3f20b966ae397297cefad0888f7f24d55276b1bc",
+   "payload_sha256": "672e2a6a0c15c1046f96d423ba873ee00e8438089632234d1c9a7b51d086f0e0",
    "quotes": [
     "Proof of remote employment outside the United Arab Emirates.",
     "Salary certificate (USD 3,500) or its equivalent in foreign currencies."
@@ -258,12 +258,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-07T20:17:20Z",
    "http_status": 200,
-   "payload_sha256": "1ce7beedcb070244755164f89223b16972832e015598f254f8a4ce97ea41cda2",
+   "payload_sha256": "f5618f0533e69972987ca15c2caf5e825c4812df3752ebf1fc8a7e12d6ab1550",
    "quotes": [
     "Proof of remote employment outside the United Arab Emirates.",
     "Salary certificate (USD 3,500) or its equivalent in foreign currencies."
