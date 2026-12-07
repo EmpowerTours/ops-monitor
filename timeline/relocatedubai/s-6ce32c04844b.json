@@ -272,6 +272,23 @@
    "run_id": "20261206T155657Z",
    "sha256": "3575657bbff1aceb10e599f1abb9340f76e9e46f58cb254afdca8b1ae7fe947f",
    "status": "verified"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": true,
+   "fetched_at": "2026-12-07T20:17:20Z",
+   "http_status": 200,
+   "payload_sha256": "85f4ee3df07957fe8f39f11bdd64ccd732ce0bc76d194a7aee5a575c47de2713",
+   "quotes": [
+    "Basic Biz Package Perfect for entrepreneurs and smaller start-ups",
+    "Save on office space costs with special flexi desk options (eligible for one UAE residency visa)",
+    "Package price AED 35,484"
+   ],
+   "ref": "relocatedubai/s-6ce32c04844b/2026-12-07T20:17:20Z",
+   "run_id": "20261207T201109Z",
+   "sha256": "b0970f1173c7089106b971854d6846a63a22c9554f1fd1d52800b76633abb394",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-6ce32c04844b",

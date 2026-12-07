@@ -300,6 +300,21 @@
    "run_id": "20261206T155657Z",
    "sha256": "889256deb1322dc5389c816b41e34b6991a3de9de71e023f40a02e29d5be02d6",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": true,
+   "fetched_at": "2026-12-07T20:27:03Z",
+   "http_status": 200,
+   "payload_sha256": "62f5d50b28d987ba69e11b2ea60b800c941ff634ee79bafed4bb2e03ed6f0031",
+   "quotes": [
+    "Centros de Apoyo al Desarrollo Rural (CADER) de Tecpan y Coyuca de Catalán"
+   ],
+   "ref": "cosecha/s-90dcede6863e/2026-12-07T20:27:03Z",
+   "run_id": "20261207T201109Z",
+   "sha256": "9679ca225afa96d084ad05a19f5cb16062ac9ef3c4940895fb5e99e35e07f32d",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-90dcede6863e",

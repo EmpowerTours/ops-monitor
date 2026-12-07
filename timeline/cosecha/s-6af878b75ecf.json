@@ -300,6 +300,21 @@
    "run_id": "20261206T155657Z",
    "sha256": "960edb63e924ff20da7f1b5fcee03eee94ce2bbcb6bbb6ef556ded49241771b5",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-07T20:27:03Z",
+   "http_status": 200,
+   "payload_sha256": "37065af975a04c9dda695d7d2833088726bcfe9663fa663b8b46513e2e1a25d5",
+   "quotes": [
+    "Mexico لا يوجد مسالخ معتمدة All the slaughterhouses are not approved"
+   ],
+   "ref": "cosecha/s-6af878b75ecf/2026-12-07T20:27:03Z",
+   "run_id": "20261207T201109Z",
+   "sha256": "960edb63e924ff20da7f1b5fcee03eee94ce2bbcb6bbb6ef556ded49241771b5",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-6af878b75ecf",
