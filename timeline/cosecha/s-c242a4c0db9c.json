@@ -287,12 +287,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-07T20:27:03Z",
    "http_status": 200,
-   "payload_sha256": "3c5bd33e2e776ef7f6eb59236f3fb846de0877a38d76350af32c414d46f17df8",
+   "payload_sha256": "ae378202b8a62cbf63f4c7e0620877139f89bdd0b3f8643aa36a939f9f9e83ad",
    "quotes": [
     "ECAS Product Type Honey"
    ],
@@ -302,12 +302,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-08T19:17:19Z",
    "http_status": 200,
-   "payload_sha256": "0298934c655d7e9f4a76b7af39dfdeacb4bed52fd2673e9f2d3ab5dde925e3b1",
+   "payload_sha256": "6acddf355ce586b02a69f07655628750146dbfe9768642f44fa61b51a0effba1",
    "quotes": [
     "ECAS Product Type Honey"
    ],

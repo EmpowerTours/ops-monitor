@@ -386,12 +386,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-07T20:17:20Z",
    "http_status": 200,
-   "payload_sha256": "947f746e53fb45c92581e0ab0082ea8f581181ea87588488f3411a80f24f1bde",
+   "payload_sha256": "d671c9ca52a7fd12b2bb2f7a45f7d3dd83575459650d11de106f87c5eeca64a1",
    "quotes": [
     "The investor must be a partner in an existing or newly established establishment or company, with a financial share of at least AED 2,000,000.",
     "The invested capital must be fully owned by the investor and must not be derived from a loan.",
@@ -410,12 +410,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-08T19:05:24Z",
    "http_status": 200,
-   "payload_sha256": "9538c42f293729d9a34ab15e23b5a492d1d67953cc9f5b695f491e36c67c50d7",
+   "payload_sha256": "cbea8a03a451499fec1c148cc3fef6b5b651430a4e48e23439d15f4654853809",
    "quotes": [
     "The investor must be a partner in an existing or newly established establishment or company, with a financial share of at least AED 2,000,000.",
     "The invested capital must be fully owned by the investor and must not be derived from a loan.",

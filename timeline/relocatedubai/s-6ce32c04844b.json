@@ -274,12 +274,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-07T20:17:20Z",
    "http_status": 200,
-   "payload_sha256": "6dd1dfa2267c6c929240bc1c70951fbaba8adcf6d816eacbad2f5c2cbafd7a8f",
+   "payload_sha256": "eced720c15f3ebd5868ec1f390fc664cf55bb08f9776a85262520192d260a1e9",
    "quotes": [
     "Basic Biz Package Perfect for entrepreneurs and smaller start-ups",
     "Save on office space costs with special flexi desk options (eligible for one UAE residency visa)",
@@ -291,12 +291,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-08T19:05:24Z",
    "http_status": 200,
-   "payload_sha256": "51fa54acdf334334f333d01c16402237b52977b9ae76e5a0adf867e1c6f0ad8a",
+   "payload_sha256": "8b5861d258749fe5ac9f45445ddd140e04bc40b4908e8ad498e45b940b126ad0",
    "quotes": [
     "Basic Biz Package Perfect for entrepreneurs and smaller start-ups",
     "Save on office space costs with special flexi desk options (eligible for one UAE residency visa)",

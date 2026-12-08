@@ -274,12 +274,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-08T19:05:24Z",
    "http_status": 200,
-   "payload_sha256": "7e25297da4ad4f2b3a23258c9448b1dfa91907a5c3eb98fdbccc83b3d80f5e88",
+   "payload_sha256": "30abf6f2b057ae7d40803c987649409dcacccec805ca5cd0810d88a135301b24",
    "quotes": [
     "Open your account in just a few days.",
     "Minimum average monthly balance of just 25,000"

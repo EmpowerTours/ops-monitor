@@ -402,12 +402,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-07T20:17:20Z",
    "http_status": 200,
-   "payload_sha256": "2719325ade40cc0f05e4687cc5e903b26a2082d2f3530df1bca5d65b436f57ca",
+   "payload_sha256": "f5e84c766e371926d760fee62334b21dc6064dfb379f8061198f440877f1eb9d",
    "quotes": [
     "entitles the holder to remain in the country for (60) sixty days from entry until the necessary processes for issuing residency have been completed.",
     "2. A passport copy, valid for at least 6 months.",
@@ -427,12 +427,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-08T19:05:24Z",
    "http_status": 200,
-   "payload_sha256": "b38e8061f9591397d93fc429408c783c570ce97d8e554099c679b92ca1f2c379",
+   "payload_sha256": "0261ec6b587915f2169bb2ca488f6889e76463342c133a00ff6a68dd42b31067",
    "quotes": [
     "entitles the holder to remain in the country for (60) sixty days from entry until the necessary processes for issuing residency have been completed.",
     "2. A passport copy, valid for at least 6 months.",

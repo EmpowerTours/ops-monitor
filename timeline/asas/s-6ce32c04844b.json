@@ -274,12 +274,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-07T20:16:02Z",
    "http_status": 200,
-   "payload_sha256": "54b6aacb17cbf345ccbdf6b61dddadd532ae38073f787d06bc8e9f320a108a25",
+   "payload_sha256": "e72e7cae58dda541f08cf8ddb5b20fb12206088bfc8c83ed4a02b17ced381877",
    "quotes": [
     "Advance payment in full Original price AED 57,481 Package price AED 35,484",
     "Save on office space costs with special flexi desk options (eligible for one UAE residency visa)",
@@ -291,12 +291,12 @@
    "status": "quote_missing"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-08T19:04:40Z",
    "http_status": 200,
-   "payload_sha256": "8d61e172029adb487403c5e3429712505b693bc531efb6a4ae6cc22dab33143d",
+   "payload_sha256": "5f1063d71b19eb90e42e1a143297db96b4579a3c2d988808995af7b102ed4df5",
    "quotes": [
     "Advance payment in full Original price AED 57,481 Package price AED 35,484",
     "Save on office space costs with special flexi desk options (eligible for one UAE residency visa)",

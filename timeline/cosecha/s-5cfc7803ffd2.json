@@ -317,12 +317,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-08T19:17:19Z",
    "http_status": 200,
-   "payload_sha256": "ec00ffe7cbc82686e52785602a04744a5e75d520cecf5cb31a27042509dfa270",
+   "payload_sha256": "fdc401d3d3ed5f2449fefe444c5a9cff702f8c5d4cfd5c7c577175f061786a08",
    "quotes": [
     "(Tuta absoluta)"
    ],
