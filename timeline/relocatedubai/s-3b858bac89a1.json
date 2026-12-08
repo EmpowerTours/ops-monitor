@@ -323,6 +323,25 @@
    "sha256": "35d18bb1b6ed94fc0e96b5c22ecf30a03da2bd2a6659b352a66f7a14cea794df",
    "sha256_ar": "5b6fd60fb00cae3a650860884b58ec97958a40a7c5b13eac84fb5051df293a59",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-08T19:05:24Z",
+   "http_status": 200,
+   "payload_sha256": "8b306bd782692600d026cc07bfed137f102e2b61f9d95c1f9b0f3019d787fb2e",
+   "quotes": [
+    "DLD Customers can scan the QR code on each real estate advertisement to get a glimpse of the property's authorised details and establish if it has been sold or rented."
+   ],
+   "quotes_ar": [
+    "وبإمكان المتعاملين مسح رمز الاستجابة السريعة المرفق مع كل إعلان عقاري للاطلاع على كافة المعلومات المصرّح بنشرها ضمن الإعلان."
+   ],
+   "ref": "relocatedubai/s-3b858bac89a1/2026-12-08T19:05:24Z",
+   "run_id": "20261208T190128Z",
+   "sha256": "35d18bb1b6ed94fc0e96b5c22ecf30a03da2bd2a6659b352a66f7a14cea794df",
+   "sha256_ar": "5b6fd60fb00cae3a650860884b58ec97958a40a7c5b13eac84fb5051df293a59",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-3b858bac89a1",

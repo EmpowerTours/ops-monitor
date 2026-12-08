@@ -315,6 +315,21 @@
    "run_id": "20261207T201109Z",
    "sha256": "be3621273700199989747e14c8060db6b8604741af2ea02f600cc352b01d4f80",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": true,
+   "fetched_at": "2026-12-08T19:17:19Z",
+   "http_status": 200,
+   "payload_sha256": "e76ea0c38b1074e9820b48b8075ce07e83a08bb0f4bbe7b863ca65dc50b98028",
+   "quotes": [
+    "Registered Halal Certification Bodies"
+   ],
+   "ref": "cosecha/s-601e1c6bf78b/2026-12-08T19:17:19Z",
+   "run_id": "20261208T190128Z",
+   "sha256": "f180e60484d9aea412d342a127c645cf60f381881f82a8236e566c14e2dd59e8",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-601e1c6bf78b",

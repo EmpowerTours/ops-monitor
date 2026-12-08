@@ -447,6 +447,28 @@
    "sha256": "8543fd295cddb0bdb312235eb70aebc94f04e4965fed39af52e2a2018cdf38d8",
    "sha256_ar": "c66bbfba5034bcc1aac98f2e3fc4120101692f5224127c5db671824e98d1a7cb",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-08T19:17:19Z",
+   "http_status": 200,
+   "payload_sha256": "c9dc9fbab8c91f24c5425067f41188082869d15c1733bef8dbba9ca5f6394c14",
+   "quotes": [
+    "Fee Type : FederalRelease a consignment of agricultural products referred to the Ministry 200",
+    "The time to obtain the service : 1 working day",
+    "obtain an official approval to release agricultural products, including cut flowers, plant products (Ex.: fresh fruits and vegetables)"
+   ],
+   "quotes_ar": [
+    "إذن إفراج عن إرسالية منتجات زراعية محالة للوزارة 200",
+    "زمن الحصول على الخدمة : 1 يوم عمل"
+   ],
+   "ref": "cosecha/s-a518ab267676/2026-12-08T19:17:19Z",
+   "run_id": "20261208T190128Z",
+   "sha256": "8543fd295cddb0bdb312235eb70aebc94f04e4965fed39af52e2a2018cdf38d8",
+   "sha256_ar": "025379f50e1ceb81fe0e805be4efd11d01b1c2572ba1ae2ef2373300cfd433c5",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-a518ab267676",
