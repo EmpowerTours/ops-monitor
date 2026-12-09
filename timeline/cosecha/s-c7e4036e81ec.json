@@ -397,12 +397,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-09T21:56:50Z",
    "http_status": 200,
-   "payload_sha256": "9edebd4c01d967ff20a4d7bc05597711445a929abc49e55d14fdf7d83ef9ec10",
+   "payload_sha256": "366e0b2cdb18f7d193a2cddf9fcfa503767de33f53d0072bb69b19a445ffe9f2",
    "quotes": [
     "temperatura promedio anual es de 28.6oC; se presentan lluvias en verano y una precipitación pluvial anual promedio de 1,168 mm.",
     "promedio anual de 25.4oC, con lluvias en verano y una precipitación pluvial anual de 1,400 mm.",

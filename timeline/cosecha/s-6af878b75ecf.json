@@ -332,12 +332,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-09T21:56:50Z",
    "http_status": 200,
-   "payload_sha256": "cec7c5c0ff89cbf1e959dfe69d80d8b5618e62e04fbe46bb740cf53b9bb05d4c",
+   "payload_sha256": "7ff7f2b62993bde81ae48a279a55d05262cfcd9af59f2a9e0e87ea440861bcaa",
    "quotes": [
     "Mexico لا يوجد مسالخ معتمدة All the slaughterhouses are not approved"
    ],

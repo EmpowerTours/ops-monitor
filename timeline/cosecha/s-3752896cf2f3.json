@@ -332,12 +332,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-09T21:56:51Z",
    "http_status": 200,
-   "payload_sha256": "387bc243360e792735b95d9bb73d8b8c23650c83187380ad405aaaafc1d2a3f3",
+   "payload_sha256": "f95a1057b462999a530ebefd5b319abf689bf11f9d5cf1d5b647db08effedabe",
    "quotes": [
     "Apply to Register and Assess a Food Item"
    ],

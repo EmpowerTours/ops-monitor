@@ -332,12 +332,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-09T21:56:51Z",
    "http_status": 200,
-   "payload_sha256": "9eedb4ba75ee896b3adf5fed710940c45bedd1c0c66dc389ca6b542f14919306",
+   "payload_sha256": "663cc8c77a86545b74b696aca2a080954c4837f4c60440a460b337da7f1a0c45",
    "quotes": [
     "5% of the value CIF (Cost Freight Insurance) value except for alcohol and cigarettes."
    ],

@@ -272,12 +272,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-09T21:44:42Z",
    "http_status": 200,
-   "payload_sha256": "521b96597ef71e42a4496edc3675e7b200ca22ca728856c845fb26102f50929e",
+   "payload_sha256": "6e31d1698921e59c9fbdbf4ab391e55e6d05fee87f2e8cd4056d659c4c499cf8",
    "quotes": [
     "Minimum Monthly Average Balances Min. AED 250k. If less than AED 250k a fee of AED 500 + VAT."
    ],

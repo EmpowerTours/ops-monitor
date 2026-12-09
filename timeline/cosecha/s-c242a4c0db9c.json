@@ -317,12 +317,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-09T21:56:50Z",
    "http_status": 200,
-   "payload_sha256": "5022c6f4c2e7c794ffb18d65c7291f90471da92512f9a48af6d8b7647b7e274b",
+   "payload_sha256": "22a1b2e0ea4002ecde3031d8d5f6a484dd27def06ba5ce60cd9cef9ef0bb90b2",
    "quotes": [
     "ECAS Product Type Honey"
    ],
