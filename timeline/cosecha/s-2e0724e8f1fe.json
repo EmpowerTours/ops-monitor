@@ -374,6 +374,23 @@
    "run_id": "20261208T190128Z",
    "sha256": "369c4a4910ccb31cbd73a66a624a8fcd8e16529ff1085293a7fee1a863210e29",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-09T21:56:50Z",
+   "http_status": 200,
+   "payload_sha256": "87b350ae77320e6411380a10fb05bd43f137c7a94445403532380805bbb5bdf6",
+   "quotes": [
+    "The time to obtain the service : 1 working day",
+    "122-003-026-000",
+    "200Payment Method: Cards"
+   ],
+   "ref": "cosecha/s-2e0724e8f1fe/2026-12-09T21:56:50Z",
+   "run_id": "20261209T214059Z",
+   "sha256": "369c4a4910ccb31cbd73a66a624a8fcd8e16529ff1085293a7fee1a863210e29",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-2e0724e8f1fe",

@@ -330,6 +330,21 @@
    "run_id": "20261208T190128Z",
    "sha256": "5c0133b48f8551084720bc970fbd68753860086c2b4b66253a30f4781384df74",
    "status": "verified"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-09T21:56:50Z",
+   "http_status": 200,
+   "payload_sha256": "1e699f1fc06fc53c90489f849bb350a99b26cdb0fab8565ba718bf856b49824d",
+   "quotes": [
+    "Countries in the Near East and North Africa (NENA) region are accelerating efforts to adopt the IPPC ePhyto Solution"
+   ],
+   "ref": "cosecha/s-2446f0a928ef/2026-12-09T21:56:50Z",
+   "run_id": "20261209T214059Z",
+   "sha256": "5c0133b48f8551084720bc970fbd68753860086c2b4b66253a30f4781384df74",
+   "status": "verified"
   }
  ],
  "source_id": "s-2446f0a928ef",

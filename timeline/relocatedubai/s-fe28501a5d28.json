@@ -306,6 +306,23 @@
    "run_id": "20261208T190128Z",
    "sha256": "e3a8fed4988f8dbf5b05ee1911b02a5af68963687478a994ddd667e74edfdf26",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": true,
+   "fetched_at": "2026-12-09T21:44:42Z",
+   "http_status": 200,
+   "payload_sha256": "b0d3823f7ec39a1aa86a784b2279593e5028f2fc530270e9bae3c7133f1f2355",
+   "quotes": [
+    "It is granted for a period of five years, with the option of renewal",
+    "Provide proof of investment or contribution to a business venture within the UAE.",
+    "Obtain the necessary licences and approvals from the relevant authorities."
+   ],
+   "ref": "relocatedubai/s-fe28501a5d28/2026-12-09T21:44:42Z",
+   "run_id": "20261209T214059Z",
+   "sha256": "ee9f61b1a8af24deb787c27862e95cb5be7324118ea5132656c6b9bb80752c0b",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-fe28501a5d28",

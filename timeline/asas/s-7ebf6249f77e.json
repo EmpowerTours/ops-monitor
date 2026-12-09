@@ -36,6 +36,24 @@
    "run_id": "20261208T190128Z",
    "sha256": "8611f97b8e125ffad26ad971779cf180e184fcce5ad22f5401e6e1ef3b214bdf",
    "status": "quote_missing"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-09T21:43:47Z",
+   "http_status": 200,
+   "payload_sha256": "a6679301175491538c3e5901491266811bf38ec615eed0c6427f29dad944b3fb",
+   "quotes": [
+    "6201.00: Computer Programming Activities",
+    "6201.00 is the narrow code covering just programming work, including writing, modifying, testing and supporting software, plus customisation.",
+    "If it is software-only, 6201.00 is the better match.",
+    "Third-party Approval : No third-party approvals are required for this business activity."
+   ],
+   "ref": "asas/s-7ebf6249f77e/2026-12-09T21:43:47Z",
+   "run_id": "20261209T214059Z",
+   "sha256": "8611f97b8e125ffad26ad971779cf180e184fcce5ad22f5401e6e1ef3b214bdf",
+   "status": "quote_missing"
   }
  ],
  "source_id": "s-7ebf6249f77e",
