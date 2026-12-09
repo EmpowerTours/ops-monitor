@@ -80,8 +80,8 @@
     },
     {
       "app": "trips",
-      "manifest": "https://sawweeli.empowertours.xyz/.well-known/sources.json",
-      "verify": "https://sawweeli.empowertours.xyz/internal/sources/verify",
+      "manifest": "https://sawweelitrips.empowertours.xyz/.well-known/sources.json",
+      "verify": "https://sawweelitrips.empowertours.xyz/internal/sources/verify",
       "token_env": "SOURCE_VERIFY_TOKEN_TRIPS",
       "repo": "EmpowerTours/landing-dubai",
       "radar_keywords": []
