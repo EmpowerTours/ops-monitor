@@ -317,12 +317,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-08T19:17:19Z",
    "http_status": 200,
-   "payload_sha256": "0bdbff1a1bff98feb086dab77c7d4d11ace726e2b27e6404a79f8d24499eab01",
+   "payload_sha256": "238b6ef1e5109ac21a341d98a6166d3de5e04ac03ab3b780b4ba7e2bdc2a0e1f",
    "quotes": [
     "Mexico لا يوجد مسالخ معتمدة All the slaughterhouses are not approved"
    ],
@@ -332,12 +332,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-09T21:56:50Z",
    "http_status": 200,
-   "payload_sha256": "7ff7f2b62993bde81ae48a279a55d05262cfcd9af59f2a9e0e87ea440861bcaa",
+   "payload_sha256": "2b76c02d66a8c3f1889a755a9553aa955d40d26a5a7d9b154cca27212960a557",
    "quotes": [
     "Mexico لا يوجد مسالخ معتمدة All the slaughterhouses are not approved"
    ],
@@ -347,12 +347,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-10T23:45:32Z",
    "http_status": 200,
-   "payload_sha256": "7415c4f17b2756ad770f5da135de3a87eb7202b5f93b9b39a7f65fd72071d766",
+   "payload_sha256": "3a4d76d77640762173f3cd4979b5b20afeb29500bd7ab2a122cac0636e58b25c",
    "quotes": [
     "Mexico لا يوجد مسالخ معتمدة All the slaughterhouses are not approved"
    ],

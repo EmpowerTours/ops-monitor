@@ -317,12 +317,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-08T19:17:19Z",
    "http_status": 200,
-   "payload_sha256": "a8f1886831a414df01142c1316f771802e2b82246b192dcce5c58bbe096fd546",
+   "payload_sha256": "31e08be1a6348064525d2e0c8097e2d8177a7db4b1261daa8637c2afc6954f2f",
    "quotes": [
     "Registered Halal Certification Bodies"
    ],
@@ -332,12 +332,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-09T21:56:50Z",
    "http_status": 200,
-   "payload_sha256": "34b3fa14c5b30841474a0cb9a4ed22176f8f87bfa9718c29d8e3caad680dadd1",
+   "payload_sha256": "db0a09b0b9434b84ca8380ca6cf9b985c806f1c4397a36a50b5768f819af4719",
    "quotes": [
     "Registered Halal Certification Bodies"
    ],
@@ -347,12 +347,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": null,
    "fetched_at": "2026-12-10T23:45:32Z",
    "http_status": 0,
-   "payload_sha256": "becb42e14abd2f0a3575722292e47288be805196ef7f04cf2ff954fa7abdf9f4",
+   "payload_sha256": "47caf124199ae09ffd20b68eb30d27aae34e41e2264da98a90b6c4f6e6852218",
    "quotes": [
     "Registered Halal Certification Bodies"
    ],

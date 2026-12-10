@@ -77,12 +77,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-08T19:17:19Z",
    "http_status": 200,
-   "payload_sha256": "0884607b021a42dbd1a64497afc781c4764c80c44e03d695137a38b4643c5714",
+   "payload_sha256": "8ab51c3707176c8cc094c4711a6de42b8db0255a8594466dbc80c9a91cc6d7f2",
    "quotes": [
     "Helpline: 800900. International +971 42246666 Email info@dm.gov.ae"
    ],
@@ -92,12 +92,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-09T21:56:51Z",
    "http_status": 200,
-   "payload_sha256": "cb0f3f032b15c94280f87d1690ada2a76ee2de01a829117105598975f2b92823",
+   "payload_sha256": "96c80e93e845ed5c4a1e3fb377cb78123999037050f0f9629689daa49d515ef7",
    "quotes": [
     "Helpline: 800900. International +971 42246666 Email info@dm.gov.ae"
    ],
@@ -107,12 +107,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-10T23:45:32Z",
    "http_status": 200,
-   "payload_sha256": "7d2efb8ab9a1564d3afde53c0a29fba1a4135f480c4b479257ff190abc7b3c7d",
+   "payload_sha256": "c2a70e43b754dc57429eac8b5861f293ecbc57fbea1c9814852cd67a54cb4a4f",
    "quotes": [
     "Helpline: 800900. International +971 42246666 Email info@dm.gov.ae"
    ],

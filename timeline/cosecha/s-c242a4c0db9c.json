@@ -302,12 +302,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-08T19:17:19Z",
    "http_status": 200,
-   "payload_sha256": "6acddf355ce586b02a69f07655628750146dbfe9768642f44fa61b51a0effba1",
+   "payload_sha256": "868970b79329f2b3bdea3d29df7497406e014e7dd8ed3d9a795f007ddcccd147",
    "quotes": [
     "ECAS Product Type Honey"
    ],
@@ -317,12 +317,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-09T21:56:50Z",
    "http_status": 200,
-   "payload_sha256": "22a1b2e0ea4002ecde3031d8d5f6a484dd27def06ba5ce60cd9cef9ef0bb90b2",
+   "payload_sha256": "69e885ab7f3ce50bd97c07d217c8d4aca70faecd1727ad011c5dea4630d95db9",
    "quotes": [
     "ECAS Product Type Honey"
    ],
@@ -332,12 +332,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": null,
    "fetched_at": "2026-12-10T23:45:32Z",
    "http_status": 0,
-   "payload_sha256": "dccbd0cba62665496d8729ef4c39ff1e0f7b2d1cf13af09f6b659e496c6a0c80",
+   "payload_sha256": "09b3c35257c26994ee4ff9a1d90ed95d500b370adc35c4c959a1993eb0b6a3eb",
    "quotes": [
     "ECAS Product Type Honey"
    ],

@@ -338,12 +338,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-08T19:17:19Z",
    "http_status": 200,
-   "payload_sha256": "f5e49f3db8e063c7a7046ecfb1e06cd633e0d136efb7c1f006f5c4c4c13c6bb5",
+   "payload_sha256": "3488b6c2c58add0745a61b1686d6ffbfd245ac4ce08e05bd8972d4737b4d4bb2",
    "quotes": [
     "Issue Conformity Certificates for Regulated Products (ECAS)",
     "List of technical requirements for regulated products"
@@ -354,12 +354,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-09T21:56:50Z",
    "http_status": 200,
-   "payload_sha256": "39015061222e3ea99466587a8d431a1833d485608cdf0271034c4902774689b4",
+   "payload_sha256": "1aa0ca2680081e3bda74f46c5da77bb60c2c176f6f25e7a3074f195cbeeb8592",
    "quotes": [
     "Issue Conformity Certificates for Regulated Products (ECAS)",
     "List of technical requirements for regulated products"
@@ -370,12 +370,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": null,
    "fetched_at": "2026-12-10T23:45:32Z",
    "http_status": 0,
-   "payload_sha256": "9c69b700bb460235a80632c8fe944784f887df829742af53a643553a95fd7acb",
+   "payload_sha256": "4a8d02337820cf4031db3b28712836d60333a47097e5342118208f5fdd82cbea",
    "quotes": [
     "Issue Conformity Certificates for Regulated Products (ECAS)",
     "List of technical requirements for regulated products"
