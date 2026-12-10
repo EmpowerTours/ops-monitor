@@ -374,6 +374,23 @@
    "run_id": "20261209T214059Z",
    "sha256": "b957f8d370c72ed0b385edfbe14370f13532f48816313a3ce451ab8a7455a5cc",
    "status": "verified"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": null,
+   "fetched_at": "2026-12-10T23:39:29Z",
+   "http_status": 0,
+   "payload_sha256": "c7b39352ae263af03ae558ccd0acba7118492f84eac18a85e8a9eae461fd690a",
+   "quotes": [
+    "A document issued by the DTCM stating that the DTCM approves that a furnished real property unit be designated as a Holiday Home",
+    "A Permit will be valid for a term of one (1) year",
+    "include the Licensee's approved trade name and Permit number in all print and digital advertisements"
+   ],
+   "ref": "trips/s-5083796f7bc8/2026-12-10T23:39:29Z",
+   "run_id": "20261210T232940Z",
+   "sha256": "",
+   "status": "unreachable"
   }
  ],
  "source_id": "s-5083796f7bc8",

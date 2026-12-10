@@ -304,6 +304,22 @@
    "run_id": "20261209T214059Z",
    "sha256": "2565f1d23a539fc67044a3db45a1a9f958fadbcffb62a88f9182902b747b730e",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": true,
+   "fetched_at": "2026-12-10T23:40:05Z",
+   "http_status": 200,
+   "payload_sha256": "41b7048e9939b275b2fe83968435d58d708bf5fe3572b77f50f0c813ae523b53",
+   "quotes": [
+    "Home / Contact",
+    "Contact Customer Service"
+   ],
+   "ref": "faez/s-d070f20262c7/2026-12-10T23:40:05Z",
+   "run_id": "20261210T232940Z",
+   "sha256": "9684483bdc6a441c301dcf264125d579eb55d78d1cf6cc0f15c50b808b634d0a",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-d070f20262c7",

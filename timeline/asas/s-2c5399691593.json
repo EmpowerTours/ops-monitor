@@ -304,6 +304,22 @@
    "run_id": "20261209T214059Z",
    "sha256": "a30dab5543661dc2cf2309ddcfc67363c8422fa8acc7cb750c2e31862f76fea5",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": true,
+   "fetched_at": "2026-12-10T23:39:54Z",
+   "http_status": 200,
+   "payload_sha256": "93980ce35e957701d14849529ccf96998417bc913d722a5bca7eed515a2460fd",
+   "quotes": [
+    "Meydan Free Zone License: Starting from AED 12,500, depending on visa allocation and business structure.",
+    "Always consult directly with Meydan Free Zone to get a custom quote based on your specific needs."
+   ],
+   "ref": "asas/s-2c5399691593/2026-12-10T23:39:54Z",
+   "run_id": "20261210T232940Z",
+   "sha256": "408fe100545a22663e0bd9ba5a0565aab4845a42adbcda86c7bbe0b09785cb89",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-2c5399691593",

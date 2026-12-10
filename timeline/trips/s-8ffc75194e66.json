@@ -360,6 +360,24 @@
    "run_id": "20261209T214059Z",
    "sha256": "ee77d44ac86afdc58f7907bfa1953df31474c1c325d3f71616e0a4317e303669",
    "status": "verified"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": true,
+   "fetched_at": "2026-12-10T23:39:29Z",
+   "http_status": 200,
+   "payload_sha256": "fb4d4c557034d1fbb2a858686d6225969b8c4a0ab15f2828359a09cc97681ac6",
+   "quotes": [
+    "6:00 AM - 10:00PM → AED 5",
+    "10:00 PM - 6:00 AM → AED 5.5",
+    "Per KM Rate: AED 2.45",
+    "The minimum fare for Street Hail 12 AED and 13 AED for E-hail."
+   ],
+   "ref": "trips/s-8ffc75194e66/2026-12-10T23:39:29Z",
+   "run_id": "20261210T232940Z",
+   "sha256": "3bf09b39c00ef50aa0bc230d68ce6dfd9b14e198d77c7118674b26a14914b279",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-8ffc75194e66",

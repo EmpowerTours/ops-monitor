@@ -330,6 +330,21 @@
    "run_id": "20261209T214059Z",
    "sha256": "2d5a1a37cb64b1e698cc00500fade66acf9688335eb70545f488ef40f34c08bf",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": null,
+   "fetched_at": "2026-12-10T23:45:32Z",
+   "http_status": 0,
+   "payload_sha256": "dccbd0cba62665496d8729ef4c39ff1e0f7b2d1cf13af09f6b659e496c6a0c80",
+   "quotes": [
+    "ECAS Product Type Honey"
+   ],
+   "ref": "cosecha/s-c242a4c0db9c/2026-12-10T23:45:32Z",
+   "run_id": "20261210T232940Z",
+   "sha256": "",
+   "status": "unreachable"
   }
  ],
  "source_id": "s-c242a4c0db9c",
