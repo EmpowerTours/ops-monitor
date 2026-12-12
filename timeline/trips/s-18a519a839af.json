@@ -304,6 +304,22 @@
    "run_id": "20261211T235429Z",
    "sha256": "07107abd324d64d35fc8c8323c7ba3627f2c9a062577e35ea51673cb850c4806",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-12T22:51:13Z",
+   "http_status": 200,
+   "payload_sha256": "905ee9f82d6014cbcea76a6138dbfaad450c3065fb15383a7245ae92bb0dc1bf",
+   "quotes": [
+    "رسم البلدية على مبيعات المنشآت الفندقية في إمارة دبي",
+    "\"رسم البلدية \" ام احاس به لقن أس ي ( 10٪ )"
+   ],
+   "ref": "trips/s-18a519a839af/2026-12-12T22:51:13Z",
+   "run_id": "20261212T224208Z",
+   "sha256": "07107abd324d64d35fc8c8323c7ba3627f2c9a062577e35ea51673cb850c4806",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-18a519a839af",

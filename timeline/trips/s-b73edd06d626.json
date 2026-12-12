@@ -360,6 +360,21 @@
    "run_id": "20261211T235429Z",
    "sha256": "",
    "status": "unreachable"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": null,
+   "fetched_at": "2026-12-12T22:51:13Z",
+   "http_status": 0,
+   "payload_sha256": "11a502b7108484d3950c242a3ac76291d76e57d382e363c98edcdeb506cf4120",
+   "quotes": [
+    "No natural or legal person may conduct the Activity in the Emirate unless that person is licensed to do so by the DTCM."
+   ],
+   "ref": "trips/s-b73edd06d626/2026-12-12T22:51:13Z",
+   "run_id": "20261212T224208Z",
+   "sha256": "",
+   "status": "unreachable"
   }
  ],
  "source_id": "s-b73edd06d626",

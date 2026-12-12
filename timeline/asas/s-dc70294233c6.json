@@ -399,6 +399,25 @@
    "run_id": "20261211T235429Z",
    "sha256": "60c1950346e2ff4ff72fa37192c64d3e2f8c5cf7344c1774937a268d033da53f",
    "status": "verified"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-12T22:51:44Z",
+   "http_status": 200,
+   "payload_sha256": "130279fa75dd6073a626b8f2cd289fa1c253eeff7f7aa0a7b847f3b655dd9029",
+   "quotes": [
+    "Please note the license will only be issued with an active lease.",
+    "New Establishment Card 1,900 1,990",
+    "Renewal Establishment Card 1,950 2,010",
+    "New Employment Package(Outside) 2,950 3,900",
+    "The Required PSA deposit will be AED 1000/visa instead of 2500/visa:"
+   ],
+   "ref": "asas/s-dc70294233c6/2026-12-12T22:51:44Z",
+   "run_id": "20261212T224208Z",
+   "sha256": "60c1950346e2ff4ff72fa37192c64d3e2f8c5cf7344c1774937a268d033da53f",
+   "status": "verified"
   }
  ],
  "source_id": "s-dc70294233c6",
