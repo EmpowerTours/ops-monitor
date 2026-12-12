@@ -338,12 +338,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-12T22:52:18Z",
    "http_status": 200,
-   "payload_sha256": "0dc4147ce4bb5000f0554bdc00a1d2dc79fe185b9ba05f6cccf0ed520b29dcc5",
+   "payload_sha256": "58c22813dbc6e5f7f7c4166be438765f89d3b90e81c6b748538c9ae1ff375145",
    "quotes": [
     "Proof of remote employment outside the United Arab Emirates.",
     "Salary certificate (USD 3,500) or its equivalent in foreign currencies."

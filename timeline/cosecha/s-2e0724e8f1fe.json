@@ -427,12 +427,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-12T22:57:58Z",
    "http_status": 200,
-   "payload_sha256": "da0988a64bbce110baac37d58d1067a6841649eb4d73e0d03c7e2f96e3327f34",
+   "payload_sha256": "253c1ce373f6a545025efcc272da92e1eadd3f722730f538113d67806d633aba",
    "quotes": [
     "The time to obtain the service : 1 working day",
     "122-003-026-000",
