@@ -315,6 +315,21 @@
    "run_id": "20261210T232940Z",
    "sha256": "231095e925bab5440c13382dbe365a50585c04a2418bfcfe6f2e3bf9be184044",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": true,
+   "fetched_at": "2026-12-12T00:04:12Z",
+   "http_status": 200,
+   "payload_sha256": "ba6b3e8967ab21ec833727176bc45f997b4f60219e62a045531dc03970ba42c5",
+   "quotes": [
+    "Expiry of the permitted stay period for the foreigner in the State, or the cancellation or expiration of the (entry visa / residence permit / exit permit / newborn registration), per day. - 50 AED"
+   ],
+   "ref": "trips/s-69ba789cc043/2026-12-12T00:04:12Z",
+   "run_id": "20261211T235429Z",
+   "sha256": "5b99bac1b660b16f846217b84924f5fdfc574f4996a0a1d11448d6dbf547ce7b",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-69ba789cc043",

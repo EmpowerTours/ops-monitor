@@ -288,6 +288,22 @@
    "run_id": "20261210T232940Z",
    "sha256": "",
    "status": "unreachable"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": null,
+   "fetched_at": "2026-12-12T00:04:12Z",
+   "http_status": 0,
+   "payload_sha256": "811cbadeefe8b976e383ddee0ac5dc85f2446cdc74a76501b6bc4f47e50c2b70",
+   "quotes": [
+    "Fee imposed on Hotel Establishment sales to seven percent (7%), and",
+    "Fee imposed on Hotel Establishment sales to 3.5%"
+   ],
+   "ref": "trips/s-843db84a80e6/2026-12-12T00:04:12Z",
+   "run_id": "20261211T235429Z",
+   "sha256": "",
+   "status": "unreachable"
   }
  ],
  "source_id": "s-843db84a80e6",
