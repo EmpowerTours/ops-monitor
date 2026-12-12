@@ -648,12 +648,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-10T23:40:46Z",
    "http_status": 200,
-   "payload_sha256": "997847d692bfcbbd06fdb83d08009ba1be1b6cbe9876ab434706596c8709dcc4",
+   "payload_sha256": "36705bb711442ed15b13a8f5adbf1d5d2ece325fa2398d9ca61eaa2313ae14f3",
    "quotes": [
     "This request allows the real estate investor owning a property the purchase value of which is equal to or more than 2 million AED at the time of purchase, to apply for a 10-years renewable residence permit.",
     "In the event that a mortgaged property, a bank letter indicating 2 million AED paid amount as a proof to be provided",
@@ -682,12 +682,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": null,
    "fetched_at": "2026-12-12T00:05:14Z",
    "http_status": 403,
-   "payload_sha256": "d68c1d1f9468aff73ba83812c255276a8b1db00e06b8be5a538232b4a05b7ff3",
+   "payload_sha256": "f79d6d7e3c554b5436b99d153a2371c858e5b47f0e96368c11aaed40ed255ab9",
    "quotes": [
     "This request allows the real estate investor owning a property the purchase value of which is equal to or more than 2 million AED at the time of purchase, to apply for a 10-years renewable residence permit.",
     "In the event that a mortgaged property, a bank letter indicating 2 million AED paid amount as a proof to be provided",

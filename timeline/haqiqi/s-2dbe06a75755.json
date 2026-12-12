@@ -306,12 +306,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-10T23:39:51Z",
    "http_status": 200,
-   "payload_sha256": "58c6006255fedd8f8abf13feaec4bc8261b91f8bf6a2f43630b48e22807c9935",
+   "payload_sha256": "2a3a257843b8bdef7860f02b58f798c14de4cc8303eeea04c3ac7a22b7657395",
    "quotes": [
     "GDRFA Dubai called on all members of the community to obtain visa and residency services only through official and approved channels, and to avoid responding to unreliable advertisements or offers promoted through digital platforms.",
     "Dubai, United Arab Emirates - 19 June 2026"
@@ -322,12 +322,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-12T00:04:35Z",
    "http_status": 200,
-   "payload_sha256": "52b9555b4914d17d67a65a5d5531c613458439bb432ab0fc7dab4ddfa56ac3ff",
+   "payload_sha256": "531ae798d3e0acd8871aac36325a95db0fc571d9542f77253b3e6d2fab8d1452",
    "quotes": [
     "GDRFA Dubai called on all members of the community to obtain visa and residency services only through official and approved channels, and to avoid responding to unreliable advertisements or offers promoted through digital platforms.",
     "Dubai, United Arab Emirates - 19 June 2026"

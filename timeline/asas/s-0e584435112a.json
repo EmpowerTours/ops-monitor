@@ -65,12 +65,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-10T23:39:54Z",
    "http_status": 200,
-   "payload_sha256": "077ccf37e1936e186339c932157392fafd5db345134379e016789023730a7908",
+   "payload_sha256": "d82dc037601aa23af03ecb3e59855ed41f1feb971f0ddcc7ecfecf25e1a50c78",
    "quotes": [
     "they still need an issued investor or partner visa and an Emirates ID before any relative can be sponsored.",
     "Spouse and children are the standard categories.",
@@ -86,12 +86,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-12T00:04:38Z",
    "http_status": 200,
-   "payload_sha256": "65285eb5f36d5d3152d53928be86f830db68cfa389f390c01d1528eadce46dd5",
+   "payload_sha256": "d66742febeab4b0c561ef1c34d675407230199e7d706d60da3292a2fc36f26e1",
    "quotes": [
     "they still need an issued investor or partner visa and an Emirates ID before any relative can be sponsored.",
     "Spouse and children are the standard categories.",

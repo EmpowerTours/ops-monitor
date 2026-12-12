@@ -308,12 +308,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-09T21:44:42Z",
    "http_status": 200,
-   "payload_sha256": "e0209a624e78009c115bc68e3a1012455369eef4cbd10432815ce4006aae1380",
+   "payload_sha256": "be088f515796c4668c547f569fc10394b69189f48dc9d5132bc6d5eaee5cd34d",
    "quotes": [
     "Basic Biz Package Perfect for entrepreneurs and smaller start-ups",
     "Save on office space costs with special flexi desk options (eligible for one UAE residency visa)",
@@ -325,12 +325,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-10T23:40:46Z",
    "http_status": 200,
-   "payload_sha256": "a6520969316b3b7ec7ae2c39a199272c0d2ea4cb7a6f9c7914060693e3f853b6",
+   "payload_sha256": "8b756fb75cd35ea9fe5cb436708f3d7aace13394e7a79b686423276169bcb090",
    "quotes": [
     "Basic Biz Package Perfect for entrepreneurs and smaller start-ups",
     "Save on office space costs with special flexi desk options (eligible for one UAE residency visa)",
@@ -342,12 +342,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-12T00:05:14Z",
    "http_status": 200,
-   "payload_sha256": "371b4a2825756e9ba4c90b64791ed6dff6dbd55aa1bff3b24c66b958db2c3859",
+   "payload_sha256": "a6c9c11b367234fc0a13fbccb553e0068246466ca028da26966119f546dcb66d",
    "quotes": [
     "Basic Biz Package Perfect for entrepreneurs and smaller start-ups",
     "Save on office space costs with special flexi desk options (eligible for one UAE residency visa)",

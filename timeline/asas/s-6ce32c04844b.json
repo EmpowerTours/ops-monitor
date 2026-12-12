@@ -308,12 +308,12 @@
    "status": "quote_missing"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-09T21:43:47Z",
    "http_status": 200,
-   "payload_sha256": "5a686001ae79da507065e062b63e939d753b4cc351784d8b2b3a4239ecbd0ae9",
+   "payload_sha256": "3d824e72e62a020cc9d79ab90fa7929e664f6df8e5c6c91fe2daf2ca0064202d",
    "quotes": [
     "Advance payment in full Original price AED 57,481 Package price AED 35,484",
     "Save on office space costs with special flexi desk options (eligible for one UAE residency visa)",
@@ -325,12 +325,12 @@
    "status": "quote_missing"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-10T23:39:54Z",
    "http_status": 200,
-   "payload_sha256": "92482fc0436f0b8534dfde82bf25e2f6cb65bc053a298610d1b9e5bf01c6e513",
+   "payload_sha256": "54886c05c2e2e28f3c2388afa97877f5bf9883da8a9557ae2a36667ec48db146",
    "quotes": [
     "Advance payment in full Original price AED 57,481 Package price AED 35,484",
     "Save on office space costs with special flexi desk options (eligible for one UAE residency visa)",
@@ -342,12 +342,12 @@
    "status": "quote_missing"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-12T00:04:38Z",
    "http_status": 200,
-   "payload_sha256": "5b9de90b134c597ac673554fb33fd83a4af058274c9d80e7747d047e166f3d20",
+   "payload_sha256": "2fd2734e7fa2783f47684268088a8449bed72023f2e1c9a5b9a4d2011d9c743c",
    "quotes": [
     "Advance payment in full Original price AED 57,481 Package price AED 35,484",
     "Save on office space costs with special flexi desk options (eligible for one UAE residency visa)",

@@ -682,12 +682,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-08T19:04:35Z",
    "http_status": 200,
-   "payload_sha256": "0c59dcc906104b5f6c23b25b6d56f0301f8944781eafcf0a7724e8a921755900",
+   "payload_sha256": "4117e7f3f6c0021ad6968c118d34cc3794461326156deb8aa5c605be17d496db",
    "quotes": [
     "E& إي إند",
     "Al Qusais القصيص",
@@ -716,12 +716,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-09T21:43:44Z",
    "http_status": 200,
-   "payload_sha256": "399f30cab2f9da9d5b6315613dbdb962ba5001de3e221004e23676eb14bb95ec",
+   "payload_sha256": "92aaff30b7db2433837ed8f87aca245ea7e9938125d2ab1049db318915bf2198",
    "quotes": [
     "E& إي إند",
     "Al Qusais القصيص",
@@ -750,12 +750,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-10T23:39:51Z",
    "http_status": 200,
-   "payload_sha256": "2a08bb8cbb05459a6296196356ccce020e9d670c4e80d60720b03ea30b883c02",
+   "payload_sha256": "9a7bbb68217fcc4db42da75773dcb13d02af046dc59a66d46c997bb69effce87",
    "quotes": [
     "E& إي إند",
     "Al Qusais القصيص",
@@ -784,12 +784,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-12T00:04:34Z",
    "http_status": 200,
-   "payload_sha256": "8a05e15068bd11b7403955c7947ddfac656774521069324cd3d57b1d7f29ef5a",
+   "payload_sha256": "6581ef4d0e6941d6e06c799049044673d73dfd752f356a7176d0c0f53d708fc1",
    "quotes": [
     "E& إي إند",
     "Al Qusais القصيص",

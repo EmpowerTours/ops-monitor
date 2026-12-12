@@ -342,12 +342,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-12T00:05:14Z",
    "http_status": 200,
-   "payload_sha256": "c000423c07079a962d2b6b070186dd937c242d8999216b9e6c1bc28648138bcc",
+   "payload_sha256": "2b1394d03c8976857ceaf12e4a391a3d79d114c739835bf23a8ee4c096925cc6",
    "quotes": [
     "Studio AED 40,000/year",
     "1 bedroom AED 58,000/year",
