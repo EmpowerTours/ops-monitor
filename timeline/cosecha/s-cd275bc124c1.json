@@ -444,12 +444,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-13T22:29:28Z",
    "http_status": 200,
-   "payload_sha256": "134eb18d2fad1646a9985a6ba1a2633601cc6afd30416e10fe461b5b25eed732",
+   "payload_sha256": "cfe73c3be2281b59984bcae73703726b5cfbaa0ea50be065326fb285aadab5a4",
    "quotes": [
     "List (A 1 ): Quarantine Pests",
     "Anastrepha ludens",

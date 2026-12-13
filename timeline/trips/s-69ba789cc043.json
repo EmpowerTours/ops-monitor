@@ -317,12 +317,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-12T00:04:12Z",
    "http_status": 200,
-   "payload_sha256": "406d817e1e9934ff9b6d80c6cca4f5142fa5cf252262637043063ff0947b20da",
+   "payload_sha256": "d3b553590bddf2533f2920887edab337ebf0079ed30d4d1e8e0d54536aa9174d",
    "quotes": [
     "Expiry of the permitted stay period for the foreigner in the State, or the cancellation or expiration of the (entry visa / residence permit / exit permit / newborn registration), per day. - 50 AED"
    ],
@@ -332,12 +332,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-12T22:51:13Z",
    "http_status": 200,
-   "payload_sha256": "1549f1160bb6efe33a618d2d66fed208087e8db28c1a60b394f233950d4652ed",
+   "payload_sha256": "fc7e7ac134cfc35807e0f325388b0016df867feacb9bb7e33b0a7f79f4d10114",
    "quotes": [
     "Expiry of the permitted stay period for the foreigner in the State, or the cancellation or expiration of the (entry visa / residence permit / exit permit / newborn registration), per day. - 50 AED"
    ],
@@ -347,12 +347,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-13T22:22:50Z",
    "http_status": 200,
-   "payload_sha256": "28a98634e69959db10f01b44a312b92c41e788f9c34e6d2be939adcfcf2f1114",
+   "payload_sha256": "d4f18668f591332874b4336bfdfd1d3165744d90e06b46f8d5ac1e8e2a33d99f",
    "quotes": [
     "Expiry of the permitted stay period for the foreigner in the State, or the cancellation or expiration of the (entry visa / residence permit / exit permit / newborn registration), per day. - 50 AED"
    ],

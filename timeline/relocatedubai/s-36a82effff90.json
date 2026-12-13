@@ -354,12 +354,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-13T22:23:57Z",
    "http_status": 200,
-   "payload_sha256": "70a8c0f5daa277eeebccb3615f3ad75e4ad3d9908349985eecc1f7d99c2e6b62",
+   "payload_sha256": "6944ac9f61000e05f27892fe8ab3e4233a95f5d8650eac8ee89f0ecd03476a63",
    "quotes": [
     "Provide evidence that he works for an entity outside the UAE and that the work is being done remotely.",
     "Submit proof that he has a monthly income of no less than (3,500) US dollars or the equivalent in foreign currencies."

@@ -552,12 +552,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-13T22:23:12Z",
    "http_status": 200,
-   "payload_sha256": "501c441929f0e016d08169636a61abf9ebe57150f7751dfcde3ae5fa83b0af17",
+   "payload_sha256": "9a457c7e1fb8277f47f57b432f3a5f5001a67a72e738eb3a1df30671ad02143d",
    "quotes": [
     "Innovation Licence USD 1,500 PER ANNUM",
     "Registration Fee USD 100 ONE TIME",

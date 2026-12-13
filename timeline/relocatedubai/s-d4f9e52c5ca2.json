@@ -552,12 +552,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-13T22:23:57Z",
    "http_status": 200,
-   "payload_sha256": "53f7ec3f5a58666be0d863b7aca4eaeac6a73545306e7d0bbea37be78dc01600",
+   "payload_sha256": "5a44fc4e52a15c416cf0d67c86fea2595dc739a6e72d98e6825677c28a0b414d",
    "quotes": [
     "entitles the holder to remain in the country for (60) sixty days from entry until the necessary processes for issuing residency have been completed.",
     "2. A passport copy, valid for at least 6 months.",

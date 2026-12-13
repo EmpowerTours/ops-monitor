@@ -377,12 +377,12 @@
    "status": "unreachable"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-12T22:57:58Z",
    "http_status": 200,
-   "payload_sha256": "7498c5dedef6a9223704587260bfbc44f1c40b0e9109b7d8ce5ff76cbe00727e",
+   "payload_sha256": "9877e9e6351c72e5e1c8a37b7f5e594c07f4fff62a3032032432dc7587c19ca5",
    "quotes": [
     "Additional declarations to be inserted on the reverse of the phytosanitary certificate for ware potatoes"
    ],
@@ -392,12 +392,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": null,
    "fetched_at": "2026-12-13T22:29:28Z",
    "http_status": 202,
-   "payload_sha256": "e69cbcad89b79aebf4c82940c7422405c0ddb7564356f4ea74f83d935d1d94a6",
+   "payload_sha256": "531b36365b744502d4bc355a32db427d9b35132254a21d9e9f0388d49953d75d",
    "quotes": [
     "Additional declarations to be inserted on the reverse of the phytosanitary certificate for ware potatoes"
    ],
