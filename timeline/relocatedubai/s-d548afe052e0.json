@@ -370,12 +370,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-15T02:57:32Z",
    "http_status": 200,
-   "payload_sha256": "6231616ffb051d23311e13bd983db5a055a78cf5ef1b90e799da65c8e4ced6c1",
+   "payload_sha256": "40f7d5943908086f1e6b8044f4f6b734da22f099c110abb0efcf1c3538f4b95f",
    "quotes": [
     "Grade 4 118 12,172 24,890 45,730",
     "KG 1 115 9,679 19,662 37,368"

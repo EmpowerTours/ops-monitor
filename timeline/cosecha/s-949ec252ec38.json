@@ -407,12 +407,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-15T02:54:18Z",
    "http_status": 200,
-   "payload_sha256": "ef5e6caa58a7ca66c91c866b23939282821c3f34c5c129530f531113f6ce0d3c",
+   "payload_sha256": "dd770c6eb623140dd13cfa9aa80d31cdf65d12d6a7081c35df9e626b9defa089",
    "quotes": [
     "For consignment of non-treated animal products and by-products: certified veterinary health certificate issued by the competent veterinary authorities"
    ],

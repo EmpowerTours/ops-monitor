@@ -122,12 +122,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-12T00:10:21Z",
    "http_status": 200,
-   "payload_sha256": "be1c7635729646d2667d8623649558852cc994a7f16abd8afe464fec4fcf25f6",
+   "payload_sha256": "42ae0e3cc5358ea0243e0ae967b81b653e325d1e6e22c80813cd90f0448714ef",
    "quotes": [
     "Helpline: 800900. International +971 42246666 Email info@dm.gov.ae"
    ],
@@ -137,12 +137,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-12T22:57:58Z",
    "http_status": 200,
-   "payload_sha256": "9690279ea433dc99e73cfe18db7e7c7d98a5afb0b580622e74b54f032e2d3733",
+   "payload_sha256": "9734d2f056dc7444fac854ba728eb5bd2e6846672ac4145163544cf48ec63bcd",
    "quotes": [
     "Helpline: 800900. International +971 42246666 Email info@dm.gov.ae"
    ],
@@ -152,12 +152,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-13T22:29:28Z",
    "http_status": 200,
-   "payload_sha256": "4e1e5d931e8d4679d7b3fd662cc1040b5fa3406522c9af27f2337fd7cd295da0",
+   "payload_sha256": "b6557a49d9a2aec14869417dd44475fceb6651290b821e78108c9a8f7fd2038e",
    "quotes": [
     "Helpline: 800900. International +971 42246666 Email info@dm.gov.ae"
    ],
@@ -167,12 +167,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-15T02:54:18Z",
    "http_status": 200,
-   "payload_sha256": "fc7f090aa2b06a21d1f489ac38e34bc616534e6d6d4fc274c14685461154de7c",
+   "payload_sha256": "d8e0141eeaa8390ceae7aa07306b459ddb0a9c318d3371c4b31c7688ba5c553f",
    "quotes": [
     "Helpline: 800900. International +971 42246666 Email info@dm.gov.ae"
    ],

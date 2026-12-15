@@ -382,12 +382,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-12T00:05:14Z",
    "http_status": 200,
-   "payload_sha256": "9fbb6272a6ad999ef937ce6808d3d7d0b0070b07af3a3b699e78b8453014369b",
+   "payload_sha256": "56971b013fa6916d8331bb086717b906d6a85f5a5f15cd3654d3a02f33192e9b",
    "quotes": [
     "\"Personal savings\" with no bank statements cannot be verified.",
     "Without it, the application stalled for over a month.",
@@ -401,12 +401,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-12T22:52:18Z",
    "http_status": 200,
-   "payload_sha256": "70e5ae87ee59222cdd4a6a0c74c3d3cbf7ba10e5ac577408fa2deba9eed99ef2",
+   "payload_sha256": "e84bf4e0146cf0c689620bd15ff6f6560ef437199af1df55d50173bea837fe9c",
    "quotes": [
     "\"Personal savings\" with no bank statements cannot be verified.",
     "Without it, the application stalled for over a month.",
@@ -420,12 +420,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-13T22:23:57Z",
    "http_status": 200,
-   "payload_sha256": "85cc0e5633f7bb510e4cafffea63a875f1c5065295a484b82316f6802fb5cd60",
+   "payload_sha256": "cd0683c170f42536b57cfffbe9a12dd04a66b72f095a1c7c47f48800f1e0c310",
    "quotes": [
     "\"Personal savings\" with no bank statements cannot be verified.",
     "Without it, the application stalled for over a month.",
@@ -439,12 +439,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-15T02:57:32Z",
    "http_status": 200,
-   "payload_sha256": "51de6697630e82da41f263e49bdb67d391a9d69eabfbb2f4f7dcedaaf25d4112",
+   "payload_sha256": "53c2b628d55c9e5a765002d23afc4720e105ab20245c641b1dfb34e3a1e7b50b",
    "quotes": [
     "\"Personal savings\" with no bank statements cannot be verified.",
     "Without it, the application stalled for over a month.",

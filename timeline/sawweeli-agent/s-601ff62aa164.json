@@ -392,12 +392,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-15T02:52:58Z",
    "http_status": 200,
-   "payload_sha256": "ebf0d7d45259372c57931a5f8fac9478563a8036ff9a71229b693a687173dbb3",
+   "payload_sha256": "ed33b37861b9d94172ff33a09c7396f27d447eda1a25a2854454e613f026f9de",
    "quotes": [
     "The United Arab Emirates' Government Platform"
    ],

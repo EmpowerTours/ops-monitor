@@ -407,12 +407,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-15T02:54:18Z",
    "http_status": 200,
-   "payload_sha256": "df4368bfef437624950fb9fce337f66eac316b1713104dd9a911fc885a6e96c3",
+   "payload_sha256": "051e05d49c55ebed16c805ef021113196991c9a9d6ff3fe192b112741e3077fb",
    "quotes": [
     "120799 - Oil seeds and oleaginous fruits; n.e.c. in heading no. 1207, whether or not broken"
    ],

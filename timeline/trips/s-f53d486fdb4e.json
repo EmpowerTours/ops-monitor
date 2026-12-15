@@ -392,12 +392,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-15T02:50:11Z",
    "http_status": 200,
-   "payload_sha256": "8560608f9150c2a893b985d0ac0d0c703d35f781e4f2d41f2d8b8d5db3f10805",
+   "payload_sha256": "078716cb465b6ad24a3c5ff689ff480afb7988ffdffcf755566129bda21cc666",
    "quotes": [
     "VAT 5% (AED)"
    ],

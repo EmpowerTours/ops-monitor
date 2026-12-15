@@ -347,12 +347,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-15T02:57:32Z",
    "http_status": 200,
-   "payload_sha256": "2ed18c47cdf5d959224f70000c3c6e3036f93fea07f107bb4bb9d4779f21c4c5",
+   "payload_sha256": "43baf7ad23087bee29a02f893cf77f80b464620b65282d2248c585d5f26721c7",
    "quotes": [
     "Monthly car cost all-in: AED 1,200 to AED 2,500."
    ],

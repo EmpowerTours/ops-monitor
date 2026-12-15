@@ -590,12 +590,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-12T22:52:18Z",
    "http_status": 200,
-   "payload_sha256": "ad34ba028a42bf4d6a93a0b46e0dfa0e71d8ab84f545806eef74c3dcdf3add59",
+   "payload_sha256": "8926eb780b31f3b669736c6b8230406771b36edbf2c4cbff75a157ee20aec65e",
    "quotes": [
     "The residence permit is valid for 10 years and can be extended if the same conditions are met.",
     "The applicant must own a property or a group of properties with a total value of no less than AED 2 million.",
@@ -618,12 +618,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-13T22:23:57Z",
    "http_status": 200,
-   "payload_sha256": "8f4da14ac37d7022c5bf234a2b79f599064c10daa23183b2af03c4eb7e3acd0d",
+   "payload_sha256": "1a2ebea3f4267f744047ad6b7e91f1a881b349aeb424f508d6c3ff70de9c6c08",
    "quotes": [
     "The residence permit is valid for 10 years and can be extended if the same conditions are met.",
     "The applicant must own a property or a group of properties with a total value of no less than AED 2 million.",
@@ -646,12 +646,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-15T02:57:32Z",
    "http_status": 200,
-   "payload_sha256": "d146ac2d4499d4432be2bea5bb4ebba7c39e735c4c4f07bc8148f933a2274b24",
+   "payload_sha256": "a8d33ae4b2dde81c272cc3e7d5047f961103253b5f3f1de6ecd4f46d8c9af3b7",
    "quotes": [
     "The residence permit is valid for 10 years and can be extended if the same conditions are met.",
     "The applicant must own a property or a group of properties with a total value of no less than AED 2 million.",
