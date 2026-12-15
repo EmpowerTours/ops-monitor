@@ -345,6 +345,21 @@
    "run_id": "20261213T221338Z",
    "sha256": "3d48d81f798a0fb723baa7ba1126ab23b407c9808ac46317586d4eaeac497f63",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-15T02:57:32Z",
+   "http_status": 200,
+   "payload_sha256": "f8c83f744c0def5f84e5d666744bb3f7db831e0b5c931fb29643c5c983483337",
+   "quotes": [
+    "2BR (split AC) AED 550 to 900 AED 750 to 1,200 AED 1,400 to 2,200 AED 900 to 1,600"
+   ],
+   "ref": "relocatedubai/s-3862af7953ba/2026-12-15T02:57:32Z",
+   "run_id": "20261215T023828Z",
+   "sha256": "3d48d81f798a0fb723baa7ba1126ab23b407c9808ac46317586d4eaeac497f63",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-3862af7953ba",

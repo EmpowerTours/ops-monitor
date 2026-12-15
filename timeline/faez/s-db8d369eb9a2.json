@@ -391,6 +391,23 @@
    "run_id": "20261213T221338Z",
    "sha256": "",
    "status": "unreachable"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": null,
+   "fetched_at": "2026-12-15T02:55:28Z",
+   "http_status": 0,
+   "payload_sha256": "eceebee31691986d0683cd8bfa28a08501cf1be81fb4dc7263e6b4c89eb7fd74",
+   "quotes": [
+    "Law No. (12) of 2020 Concerning Contracts and Warehouse Management in the Government of Dubai",
+    "Bid Bond Article (31) a. A Bid must be accompanied by a Bid Bond",
+    "The Bid Bond amount will be prescribed by the Government Entity, but must not exceed two percent (2%) of the estimated value of the public tender."
+   ],
+   "ref": "faez/s-db8d369eb9a2/2026-12-15T02:55:28Z",
+   "run_id": "20261215T023828Z",
+   "sha256": "",
+   "status": "unreachable"
   }
  ],
  "source_id": "s-db8d369eb9a2",

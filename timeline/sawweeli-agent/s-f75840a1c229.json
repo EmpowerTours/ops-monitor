@@ -357,6 +357,23 @@
    "run_id": "20261213T221338Z",
    "sha256": "25488b1a87de1f25d2094a9b7c663162d45108ed76a19a7a47b71060efc54899",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-15T02:52:58Z",
+   "http_status": 200,
+   "payload_sha256": "d60a5971bd913182ef30a0ce27c30498ab0ede0be4b6168b175e038d6770b170",
+   "quotes": [
+    "FEDERAL DECREE LAW NO. (20) OF 2023 AMENDING CERTAIN PROVISIONS OF",
+    "The following text shall replace Article (54) of Federal Decree Law No. (33) of 2021",
+    "This Decree Law shall be published in the Official Gazette and shall take effect on"
+   ],
+   "ref": "sawweeli-agent/s-f75840a1c229/2026-12-15T02:52:58Z",
+   "run_id": "20261215T023828Z",
+   "sha256": "25488b1a87de1f25d2094a9b7c663162d45108ed76a19a7a47b71060efc54899",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-f75840a1c229",
