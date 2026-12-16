@@ -513,6 +513,25 @@
    "run_id": "20261215T023828Z",
    "sha256": "",
    "status": "unreachable"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": null,
+   "fetched_at": "2026-12-16T02:47:51Z",
+   "http_status": 0,
+   "payload_sha256": "aef8ed2692797b35e748f845a4f87c5832f56b27eb009a446ff45d0239b4a0ff",
+   "quotes": [
+    "Luxury Hotel Apartment 20.00",
+    "Deluxe Hotel Apartment 15.00",
+    "Standard Hotel Apartment 10.00",
+    "Luxury Holiday Home 15.00",
+    "Standard Holiday Home 10.00"
+   ],
+   "ref": "trips/s-0ef367069c50/2026-12-16T02:47:51Z",
+   "run_id": "20261216T023758Z",
+   "sha256": "",
+   "status": "unreachable"
   }
  ],
  "source_id": "s-0ef367069c50",

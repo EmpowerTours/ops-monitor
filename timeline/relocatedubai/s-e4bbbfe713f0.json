@@ -384,6 +384,22 @@
    "run_id": "20261215T023828Z",
    "sha256": "d7ef07e9395a5700d4dd1045c9930d79629506b75c6ed3e3ff955300c5239772",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": true,
+   "fetched_at": "2026-12-16T02:49:52Z",
+   "http_status": 200,
+   "payload_sha256": "39cdb1e64b7a88bf433dbb10e8cd6ae423b033ccd4958fccc26327e3bcd4e2dc",
+   "quotes": [
+    "Proof of remote employment outside the United Arab Emirates.",
+    "Salary certificate (USD 3,500) or its equivalent in foreign currencies."
+   ],
+   "ref": "relocatedubai/s-e4bbbfe713f0/2026-12-16T02:49:52Z",
+   "run_id": "20261216T023758Z",
+   "sha256": "06a25dd3ad6139e056c707a1b433cc6080c35b429100156e7b13191bc32f5723",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-e4bbbfe713f0",

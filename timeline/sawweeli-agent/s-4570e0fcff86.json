@@ -715,6 +715,33 @@
    "run_id": "20261215T023828Z",
    "sha256": "",
    "status": "unreachable"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": true,
+   "fetched_at": "2026-12-16T02:49:08Z",
+   "http_status": 200,
+   "payload_sha256": "e981c40f7c4e678ad77f803e1377f8358402ce321f0097b3ae4029857f359e8c",
+   "quotes": [
+    "Government job portals:",
+    "Dubai Careers - Dubai Government job portal",
+    "Federal Government job portal - Federal Authority for Government Human Resources-",
+    "Abu Dhabi Government job portal",
+    "Job seekers services in Sharjah",
+    "Government of Ajman jobs- Kawader",
+    "RAK jobs",
+    "Fujairah Government jobs",
+    "Private job portals:",
+    "MoHRE grants licences of recruitment agencies to UAE citizens only.",
+    "Job seekers are not required to pay money to any recruitment agency as the onus to pay such fees lies with the employers.",
+    "If the hiring company or the agency asks you for money to process the visa or medical test, it is not a genuine company.",
+    "You can send your CV to licensed recruitment agencies in the UAE."
+   ],
+   "ref": "sawweeli-agent/s-4570e0fcff86/2026-12-16T02:49:08Z",
+   "run_id": "20261216T023758Z",
+   "sha256": "4edcfa9c342063fe1e108a57c525f04c349a423c99933323695bf5038c8c1491",
+   "status": "quote_missing"
   }
  ],
  "source_id": "s-4570e0fcff86",

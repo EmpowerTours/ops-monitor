@@ -384,6 +384,22 @@
    "run_id": "20261215T023828Z",
    "sha256": "94a9205e63a927876dbacac9c9dd504c3ed1150cb3d0edb3cc58390309c3cf27",
    "status": "verified"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-16T02:49:52Z",
+   "http_status": 200,
+   "payload_sha256": "1e6e2c465f6b7f135fa5f298ab921e96e832fd9c36dd167d00ca4d33d414b300",
+   "quotes": [
+    "the median annual rent was AED 40,000 for a studio, AED 58,324 for a 1-bedroom and AED 77,175 for a 2-bedroom flat.",
+    "With the 5% housing fee"
+   ],
+   "ref": "relocatedubai/s-0936d7f653b2/2026-12-16T02:49:52Z",
+   "run_id": "20261216T023758Z",
+   "sha256": "94a9205e63a927876dbacac9c9dd504c3ed1150cb3d0edb3cc58390309c3cf27",
+   "status": "verified"
   }
  ],
  "source_id": "s-0936d7f653b2",

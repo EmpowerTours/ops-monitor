@@ -672,6 +672,34 @@
    "run_id": "20261215T023828Z",
    "sha256": "b88f8b6d59ab4011bda9b830b547f28b32c4ee13a4e6f605f7a964e63479e922",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": true,
+   "fetched_at": "2026-12-16T02:49:52Z",
+   "http_status": 200,
+   "payload_sha256": "49b904dffa70479ffe63ce7647b1f0f77bb0c02abb21ec933f1cd43ba499fb6c",
+   "quotes": [
+    "The residence permit is valid for 10 years and can be extended if the same conditions are met.",
+    "The applicant must own a property or a group of properties with a total value of no less than AED 2 million.",
+    "If the ownership is in the form of a share in a joint property, the value of the share must not be less than AED 2 million.",
+    "mortgaged property is acceptable",
+    "It is required to place a lien on the property to ensure the continuity of ownership throughout the validity of the Golden Residency",
+    "property may not be disposed of nor the financial deposit refunded",
+    "Owning a bank deposit of no less than AED 2 million.",
+    "stating that it has been frozen for a period of no less than two years.",
+    "Withdrawal of the deposit or investment is not permitted throughout the Golden Residency period (10 years).",
+    "Submit a tax certificate issued by the Federal Tax Authority in the UAE.",
+    "Proof that the total value of taxes paid annually is no less than AED 250,000",
+    "Expected Completion Time 5.0 Day(s)",
+    "(Al Tarash Center - Gulf Vision - Golden Cube - Al Yalayis - AGS H)",
+    "1. Visit the nearest Amer Service centres."
+   ],
+   "ref": "relocatedubai/s-454ca874b0fe/2026-12-16T02:49:52Z",
+   "run_id": "20261216T023758Z",
+   "sha256": "a31aef5c04a247bafe9076fb6d0ea82f84dd166680d768a1dd9a5cd7180653db",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-454ca874b0fe",
