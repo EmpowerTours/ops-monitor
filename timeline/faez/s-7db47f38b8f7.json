@@ -302,12 +302,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-12T00:04:45Z",
    "http_status": 200,
-   "payload_sha256": "0de3a410761fd437bc92f2bd943d5e6ab276a7dcafaa42f19d2ac661f187a53f",
+   "payload_sha256": "93ecb94130b40161da9eef20f00ed01034263c14e1c9998e2a57009fe7656b9a",
    "quotes": [
     "Public register Search our register of DMCC entities"
    ],
@@ -317,12 +317,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-12T22:51:50Z",
    "http_status": 200,
-   "payload_sha256": "19a4631418dba4ca5d44d5eeabe65c0b818aac1fc0b815cb9c73ba3bd25caf4b",
+   "payload_sha256": "630f0ce988ddca9d8bac4e9be6cab0c42fa1f236ca973cc7f6eec21a3beaa8d3",
    "quotes": [
     "Public register Search our register of DMCC entities"
    ],
@@ -332,12 +332,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-13T22:23:16Z",
    "http_status": 200,
-   "payload_sha256": "bbf6a41ad9f44109f59fd1baa575fb40b9b005278596efab23fbc4beed9e63be",
+   "payload_sha256": "ec3fc1de183e0fc2a165517afebfc9de70b28315f23a81abdc47aa80fc03616b",
    "quotes": [
     "Public register Search our register of DMCC entities"
    ],
@@ -347,12 +347,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-15T02:55:28Z",
    "http_status": 200,
-   "payload_sha256": "613d3f8cf71957d08ae2046c132f523cfce0e5dc53914d940984173ed6404df4",
+   "payload_sha256": "92dcbc3e7a3b34df40b03c3e2bf2bae8a44ee25803b089f4d975c7af3d168754",
    "quotes": [
     "Public register Search our register of DMCC entities"
    ],
@@ -362,12 +362,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-16T02:49:27Z",
    "http_status": 200,
-   "payload_sha256": "b0605953268f6f3b0bc420dce9516451c7291107222792cf25f09d458d040477",
+   "payload_sha256": "42b0ec751f2553b4bb0507be2183aa550b355647a398616a960eb21187fd4c29",
    "quotes": [
     "Public register Search our register of DMCC entities"
    ],

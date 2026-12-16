@@ -578,12 +578,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-16T02:49:52Z",
    "http_status": 200,
-   "payload_sha256": "41c7b3b349c189f1dc39eb5d3f8179b91f283bc78cb1be5c4bef360e2ff10481",
+   "payload_sha256": "b6b0e3c8a4b50ddfa46a3bce61651b12d2468611059135cc448106df3322ae62",
    "quotes": [
     "The investor must be a partner in an existing or newly established establishment or company, with a financial share of at least AED 2,000,000.",
     "The invested capital must be fully owned by the investor and must not be derived from a loan.",

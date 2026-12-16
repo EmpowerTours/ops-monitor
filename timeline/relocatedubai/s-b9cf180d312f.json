@@ -818,12 +818,12 @@
    "status": "unreachable"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": null,
    "fetched_at": "2026-12-16T02:49:52Z",
    "http_status": 403,
-   "payload_sha256": "086bed079972e4b101fcb6083e24a3b46cd07cc6907983a289b3984d5e8e3dc2",
+   "payload_sha256": "5555e01d8de32829c409e1773d4c88eec57ad53d38c84ff7f5ca8297acaf70ea",
    "quotes": [
     "This request allows the real estate investor owning a property the purchase value of which is equal to or more than 2 million AED at the time of purchase, to apply for a 10-years renewable residence permit.",
     "In the event that a mortgaged property, a bank letter indicating 2 million AED paid amount as a proof to be provided",

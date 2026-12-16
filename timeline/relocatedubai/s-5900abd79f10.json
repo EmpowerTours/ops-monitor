@@ -370,12 +370,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-15T02:57:32Z",
    "http_status": 200,
-   "payload_sha256": "f256053f0e9c3f4e3d763463ee02b9e9ea1a1d070a9dccb846283a15c4ad83b5",
+   "payload_sha256": "f026ca3d2df3d5d51fed4f6d8ae207bbf3404c67e42f3ec680d405e2d0c3cfb6",
    "quotes": [
     "Ajman Free Zone offers a dedicated E-Commerce License package starting from AED 5555.",
     "Unlimited access to coworking space"
@@ -386,12 +386,12 @@
    "status": "quote_missing"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-16T02:49:52Z",
    "http_status": 200,
-   "payload_sha256": "796842516e28027102e4143f957a4a58375a177af9711a019c91d97a16bb0910",
+   "payload_sha256": "4443989b4ebc207e8560267b49afb56d98c895610a1149fda576aebdac0a0b16",
    "quotes": [
     "Ajman Free Zone offers a dedicated E-Commerce License package starting from AED 5555.",
     "Unlimited access to coworking space"

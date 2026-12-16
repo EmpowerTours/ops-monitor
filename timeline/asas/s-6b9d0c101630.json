@@ -347,12 +347,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-15T02:53:15Z",
    "http_status": 200,
-   "payload_sha256": "7b320ef951d38139e27f1c8bd1cd409d93f573c5c12b5e0f06b5764d859998f0",
+   "payload_sha256": "0681192dd82adf9ae9e39708e95df278958d85f005f377cbeafa5245e4667d10",
    "quotes": [
     "Activity 4721.81 covers the trading of honey and apiary accessories"
    ],
@@ -362,12 +362,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-16T02:49:13Z",
    "http_status": 200,
-   "payload_sha256": "4cb7ff738503a10c25b0292f6b3cb8e9d2e30f0258dd5cd1444687beafba59cd",
+   "payload_sha256": "8bae1d9250ebccf776cb42f433deb077b31f9f1afeef52d55e9a92fe3560f72a",
    "quotes": [
     "Activity 4721.81 covers the trading of honey and apiary accessories"
    ],
