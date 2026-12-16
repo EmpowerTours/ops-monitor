@@ -375,6 +375,21 @@
    "run_id": "20261216T023758Z",
    "sha256": "",
    "status": "unreachable"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-16T17:44:46Z",
+   "http_status": 200,
+   "payload_sha256": "f8824b716d73e2b3cb3a5ed33297f773a3909a82ac9d66ff4fa76c94b331a10d",
+   "quotes": [
+    "Monthly car cost all-in: AED 1,200 to AED 2,500."
+   ],
+   "ref": "relocatedubai/s-9664b144022b/2026-12-16T17:44:46Z",
+   "run_id": "20261216T173310Z",
+   "sha256": "c92aa4ea58fcbafead91d722f70ade618975c0f28b021ff0fdb8a12057d2bde0",
+   "status": "verified"
   }
  ],
  "source_id": "s-9664b144022b",

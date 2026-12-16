@@ -448,6 +448,22 @@
    "run_id": "20261216T023758Z",
    "sha256": "5b6cd83e8fe40dc657deee78a41d689d1b2ab0a655a3eec718b5b00ce74eec0f",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-16T17:43:31Z",
+   "http_status": 200,
+   "payload_sha256": "f7b7dc372b08905b2f7824ad4e52b7eb00cbb20437b844fdc4d44d88c2e03489",
+   "quotes": [
+    "Job offer - عرض عمل",
+    "Search By Transaction Number"
+   ],
+   "ref": "sawweeli-agent/s-525859f37c69/2026-12-16T17:43:31Z",
+   "run_id": "20261216T173310Z",
+   "sha256": "5b6cd83e8fe40dc657deee78a41d689d1b2ab0a655a3eec718b5b00ce74eec0f",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-525859f37c69",

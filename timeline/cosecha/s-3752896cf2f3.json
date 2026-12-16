@@ -435,6 +435,21 @@
    "run_id": "20261216T023758Z",
    "sha256": "13a4c0db68c69e117ca4215cf68fa41603d0089a3308dc1677cab3fb99ad5bd7",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": true,
+   "fetched_at": "2026-12-16T17:49:00Z",
+   "http_status": 200,
+   "payload_sha256": "7d90c0beb14dff46e6a8080e5da6a6e86abe05d716d5a5921f583cfa1197856f",
+   "quotes": [
+    "Apply to Register and Assess a Food Item"
+   ],
+   "ref": "cosecha/s-3752896cf2f3/2026-12-16T17:49:00Z",
+   "run_id": "20261216T173310Z",
+   "sha256": "919939e94c940a6d618b3072841df9961a7eb06317b3704b581354722dfbe6d1",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-3752896cf2f3",

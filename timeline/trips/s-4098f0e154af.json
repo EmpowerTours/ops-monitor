@@ -442,6 +442,23 @@
    "run_id": "20261216T023758Z",
    "sha256": "27f47a77c5b3ed3fe1042f6aa44a66e4053e938cd98c600e801220b57ed8a2cb",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": true,
+   "fetched_at": "2026-12-16T17:42:54Z",
+   "http_status": 200,
+   "payload_sha256": "a59eea2aed6fdc810a13fe731d6475445966ad7589c0112f2024f9ca77267050",
+   "quotes": [
+    "AED 20 (Normal)",
+    "AED 25 (Van)",
+    "Per KM Rate - AED 2.62"
+   ],
+   "ref": "trips/s-4098f0e154af/2026-12-16T17:42:54Z",
+   "run_id": "20261216T173310Z",
+   "sha256": "828d90c01382f0066e65a1f0d74980a0775835aaca4f697179d0b1fe1d577df4",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-4098f0e154af",

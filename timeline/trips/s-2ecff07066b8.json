@@ -338,6 +338,19 @@
    "run_id": "20261216T023758Z",
    "sha256": "",
    "status": "unreachable"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": null,
+   "fetched_at": "2026-12-16T17:42:54Z",
+   "http_status": 0,
+   "payload_sha256": "dea58e6651d9681fdaf6a2b9be52d587434ed58d7b29d12a0f9bde5246737481",
+   "quotes": [],
+   "ref": "trips/s-2ecff07066b8/2026-12-16T17:42:54Z",
+   "run_id": "20261216T173310Z",
+   "sha256": "",
+   "status": "unreachable"
   }
  ],
  "source_id": "s-2ecff07066b8",

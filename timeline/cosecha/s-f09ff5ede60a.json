@@ -522,6 +522,24 @@
    "run_id": "20261216T023758Z",
    "sha256": "",
    "status": "unreachable"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": null,
+   "fetched_at": "2026-12-16T17:49:00Z",
+   "http_status": 0,
+   "payload_sha256": "e61a293eb930c200f8bb6629f4e42be34bc605f5a7d87386e9e01f525223862f",
+   "quotes": [
+    "Test Report from accredited and recognized laboratory as per the technical requirements mentioned under: UAE.S GSO 147:2019",
+    "Validity of Test report should be less than 3 Year.",
+    "The Honey is not heated or treated to the limit that changes its formulation or reduce its Quality",
+    "Product Sampling according to UAE.S GSO 126:1990"
+   ],
+   "ref": "cosecha/s-f09ff5ede60a/2026-12-16T17:49:00Z",
+   "run_id": "20261216T173310Z",
+   "sha256": "",
+   "status": "unreachable"
   }
  ],
  "source_id": "s-f09ff5ede60a",

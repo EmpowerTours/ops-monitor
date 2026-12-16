@@ -435,6 +435,21 @@
    "run_id": "20261216T023758Z",
    "sha256": "",
    "status": "unreachable"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": null,
+   "fetched_at": "2026-12-16T17:49:00Z",
+   "http_status": 200,
+   "payload_sha256": "c284d183fa64c40c35d2b1e1992e20815ed61287f2c9a6fde3a660eb210756e5",
+   "quotes": [
+    "In Dubai, the customs tariff is 5 per cent of the value CIF (Cost Freight Insurance) value except for alcohol and cigarettes."
+   ],
+   "ref": "cosecha/s-ae492d4e1004/2026-12-16T17:49:00Z",
+   "run_id": "20261216T173310Z",
+   "sha256": "",
+   "status": "unreachable"
   }
  ],
  "source_id": "s-ae492d4e1004",
