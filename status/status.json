@@ -1,91 +1,91 @@
 {
   "apps": {
     "asas": {
-      "cert_days": 54,
+      "cert_days": 51,
       "down_since": null,
       "issue": null,
-      "ms": 335,
+      "ms": 129,
       "reasons": [],
       "since": "2026-11-19T04:56:36Z",
       "status": "up"
     },
     "cosecha": {
-      "cert_days": 55,
+      "cert_days": 52,
       "down_since": null,
       "issue": null,
-      "ms": 201,
+      "ms": 134,
       "reasons": [],
       "since": "2026-11-19T04:56:36Z",
       "status": "up"
     },
     "demo-studio": {
-      "cert_days": 65,
+      "cert_days": 62,
       "down_since": null,
       "issue": null,
-      "ms": 236,
+      "ms": 74,
       "reasons": [],
       "since": "2026-11-19T04:56:36Z",
       "status": "up"
     },
     "faez": {
-      "cert_days": 41,
+      "cert_days": 38,
       "down_since": null,
       "issue": null,
-      "ms": 214,
+      "ms": 89,
       "reasons": [],
       "since": "2026-11-19T04:56:36Z",
       "status": "up"
     },
     "haqiqi": {
-      "cert_days": 53,
+      "cert_days": 50,
       "down_since": null,
       "issue": null,
-      "ms": 193,
+      "ms": 66,
       "reasons": [],
       "since": "2026-11-19T04:56:36Z",
       "status": "up"
     },
     "hunt-dubai": {
-      "cert_days": 46,
+      "cert_days": 43,
       "down_since": null,
       "issue": null,
-      "ms": 218,
+      "ms": 64,
       "reasons": [],
       "since": "2026-11-19T04:56:36Z",
       "status": "up"
     },
     "relocatedubai": {
-      "cert_days": 47,
+      "cert_days": 44,
       "down_since": null,
       "issue": null,
-      "ms": 210,
+      "ms": 67,
       "reasons": [],
       "since": "2026-11-19T04:56:36Z",
       "status": "up"
     },
     "sawweeli-hub": {
-      "cert_days": 61,
+      "cert_days": 58,
       "down_since": null,
       "issue": null,
-      "ms": 211,
+      "ms": 66,
       "reasons": [],
       "since": "2026-11-19T04:56:36Z",
       "status": "up"
     },
     "sawweeli-trips": {
-      "cert_days": 86,
+      "cert_days": 82,
       "down_since": null,
       "issue": null,
-      "ms": 213,
+      "ms": 88,
       "reasons": [],
       "since": "2026-11-19T04:56:36Z",
       "status": "up"
     }
   },
-  "last_summary": "2026-12-13",
+  "last_summary": "2026-12-16",
   "outages": [],
   "records_alerts": {},
   "spend_alerts": {},
-  "updated": "2026-12-13T17:29:30Z",
+  "updated": "2026-12-16T20:39:40Z",
   "watch_alerts": {}
 }
