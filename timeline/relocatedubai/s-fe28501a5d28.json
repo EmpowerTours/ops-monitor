@@ -393,12 +393,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-15T02:57:32Z",
    "http_status": 200,
-   "payload_sha256": "9ba0cad5f13d43d7ceab2405f5ef78e0dee428e673070bdfae88061026e004f9",
+   "payload_sha256": "26295a0e39f7d4cdf7c393037ce9e0c151396eb2690b8415a856c8c22c66a32a",
    "quotes": [
     "It is granted for a period of five years, with the option of renewal",
     "Provide proof of investment or contribution to a business venture within the UAE.",
@@ -410,12 +410,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-16T02:49:52Z",
    "http_status": 200,
-   "payload_sha256": "eee1d3e2a0d27ea481f764c0c0b9a65b26e560398f6365e529acc081cace544b",
+   "payload_sha256": "0174e329784ee4c82bd00ba8b6b032d641d33ff90e3bc03470e3f0947d91abaf",
    "quotes": [
     "It is granted for a period of five years, with the option of renewal",
     "Provide proof of investment or contribution to a business venture within the UAE.",
@@ -427,12 +427,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-16T17:44:46Z",
    "http_status": 200,
-   "payload_sha256": "74aa963e19b5416923a55a79b55690baf72193623a613e9ff06ab5a46e0d1b52",
+   "payload_sha256": "b6135f52be3b07c072522005649af00794803fd2e18a22e23abf6c461f5fd0c9",
    "quotes": [
     "It is granted for a period of five years, with the option of renewal",
     "Provide proof of investment or contribution to a business venture within the UAE.",

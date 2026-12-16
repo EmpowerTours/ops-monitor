@@ -422,12 +422,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-16T02:53:49Z",
    "http_status": 200,
-   "payload_sha256": "ed483f617085120d0175224c47850d60cc4cc5773a8ce555503f9cb05980a82a",
+   "payload_sha256": "1534dff09711322ad7d1b204ff3f2e25f5d38a2b3261c75fa7b0bcc02e2fcec1",
    "quotes": [
     "For consignment of non-treated animal products and by-products: certified veterinary health certificate issued by the competent veterinary authorities"
    ],
@@ -437,12 +437,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-16T17:49:00Z",
    "http_status": 200,
-   "payload_sha256": "76a3c4cc56fc0906737e7767e5173cd71cf4b355f6a89e9cc749ed2178a3bcda",
+   "payload_sha256": "223a2bb51f783299944ed6448b1fce861990981ce111748a3f4b9948381f89b0",
    "quotes": [
     "For consignment of non-treated animal products and by-products: certified veterinary health certificate issued by the competent veterinary authorities"
    ],

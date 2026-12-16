@@ -130,12 +130,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-16T02:49:13Z",
    "http_status": 200,
-   "payload_sha256": "2e7ec798459b281eedca8c2dd3ac55ce5eef45720a27cedc6532bffd5b68e703",
+   "payload_sha256": "9dc5200386fa7f825f895f05f7aaec7da86f3ef8c915a81edc2064cc62212b14",
    "quotes": [
     "The standard entrepreneur (or investor) visa issued through Meydan Free Zone is valid for 2 years and is renewable.",
     "If you’re applying from abroad, Meydan Free Zone will issue a UAE entry permit valid for 60 days, during which you must enter the country to complete medical testing and biometrics."
@@ -146,12 +146,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-16T17:43:34Z",
    "http_status": 200,
-   "payload_sha256": "46da53405fd77a779e9d9fa189ab8d4e6d276ec47227407cc450ccee42b6c66c",
+   "payload_sha256": "35328b6ed9d80447d80d4f27a36e18c96f3155b6eef7d90b7c61e4eee59ab03a",
    "quotes": [
     "The standard entrepreneur (or investor) visa issued through Meydan Free Zone is valid for 2 years and is renewable.",
     "If you’re applying from abroad, Meydan Free Zone will issue a UAE entry permit valid for 60 days, during which you must enter the country to complete medical testing and biometrics."

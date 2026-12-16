@@ -377,12 +377,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-16T17:43:34Z",
    "http_status": 200,
-   "payload_sha256": "3325c715ebee0aec14376397a9b8546876c46a86e99c156f6acf652aec26c0b5",
+   "payload_sha256": "aeb2b76012d64be5973d1d6db8c0394476ff2fa5d02654a4b2041555d5e7df12",
    "quotes": [
     "Priority is given to companies holding the Dubai AI Seal"
    ],

@@ -1452,12 +1452,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-16T17:43:31Z",
    "http_status": 200,
-   "payload_sha256": "697c4658414d93ee3a94838576be6ab64bba145a7f6039488e4e566ae35a1f09",
+   "payload_sha256": "a0ce151ca6216fd014484d15bbcc597d5dcd5edc7b0274b32358577f4def4fb7",
    "quotes": [
     "Centrepoint سنتربوينت",
     "Emirates طيران الإمارات",

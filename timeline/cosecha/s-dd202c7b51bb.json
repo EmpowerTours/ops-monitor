@@ -422,12 +422,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-16T02:53:49Z",
    "http_status": 200,
-   "payload_sha256": "778130761f84a733645a2fe2fa7e25263502a80c60e2031236f51905ecaf43e3",
+   "payload_sha256": "d7c986e9b4b93a0f10ba2449f3d4fe89be8c25cdd660d1067eeddc2ae78c105a",
    "quotes": [
     "البريد الالكتروني info@moccae.gov.ae مركز الاتصال 8003050"
    ],
@@ -437,12 +437,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-16T17:49:00Z",
    "http_status": 200,
-   "payload_sha256": "913f5f7c265305e987c7969dcd34a346d791381307918245383c1d655285085b",
+   "payload_sha256": "94fcc8914fd56eb6409944a35cac037e0c5aa907aad1603037e1e5fa60803659",
    "quotes": [
     "البريد الالكتروني info@moccae.gov.ae مركز الاتصال 8003050"
    ],

@@ -342,12 +342,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-10T23:39:29Z",
    "http_status": 200,
-   "payload_sha256": "fc095501c55173db5ae540bd76fc394e61f4805c6fc13134917aa75997d3f24c",
+   "payload_sha256": "08cb69eb7a83f69a5f77263f5e8e17cc03014b634796b34e403780e5dc17e9bf",
    "quotes": [
     "AED 20 (Normal)",
     "AED 25 (Van)",
@@ -359,12 +359,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-12T00:04:12Z",
    "http_status": 200,
-   "payload_sha256": "433719faf7a90a64e069ebf30f17c69009bc484e08561b4070a2dd79034a049d",
+   "payload_sha256": "8ea3a3e2998d722a0b7428d98d44072b640a841cd91877749a0ba243d2713e4d",
    "quotes": [
     "AED 20 (Normal)",
     "AED 25 (Van)",
@@ -376,12 +376,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-12T22:51:13Z",
    "http_status": 200,
-   "payload_sha256": "575f9d36efde37ad3e0021d0b361bc8ad23c1507ed286e21d95d3c096249d335",
+   "payload_sha256": "97e01280bbe41b2dc423fa33030b468afb8be1e4bba44ddafdfa2762acfc096c",
    "quotes": [
     "AED 20 (Normal)",
     "AED 25 (Van)",
@@ -393,12 +393,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-13T22:22:50Z",
    "http_status": 200,
-   "payload_sha256": "e088adf50f155e6ceeae6a2a4367b5c241949cece93ce2c94f047c8bf66358da",
+   "payload_sha256": "1dfaf5667808dc6c4e2a52607aaf5cb003753b93372431b1dca81a3e705287d2",
    "quotes": [
     "AED 20 (Normal)",
     "AED 25 (Van)",
@@ -410,12 +410,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-15T02:50:11Z",
    "http_status": 200,
-   "payload_sha256": "0717191327c0abcf62111c22ec9b2047ca27635c2cc4a38dd91ff0c62c1d7353",
+   "payload_sha256": "1c713c4a1af3d6ff5c7b9e183485f74e1a25d925eb26f4edde82e5a382da02d6",
    "quotes": [
     "AED 20 (Normal)",
     "AED 25 (Van)",
@@ -427,12 +427,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-16T02:47:51Z",
    "http_status": 200,
-   "payload_sha256": "a2cc136da965f9ad17ced0115f707332202d8a77c4d6aadfe987b9dfc7d12e1e",
+   "payload_sha256": "979dc95e9140b25b35a79a377c60aa6b36620b064199bbd9a2c7f5af1f41e90d",
    "quotes": [
     "AED 20 (Normal)",
     "AED 25 (Van)",
@@ -444,12 +444,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-16T17:42:54Z",
    "http_status": 200,
-   "payload_sha256": "a59eea2aed6fdc810a13fe731d6475445966ad7589c0112f2024f9ca77267050",
+   "payload_sha256": "3371e52ded4bf877e8318ac6f0cbff3150c72b8d77faf79c0c3c68f15cbb824a",
    "quotes": [
     "AED 20 (Normal)",
     "AED 25 (Van)",

@@ -506,12 +506,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-16T02:53:49Z",
    "http_status": 200,
-   "payload_sha256": "ebacd83d851f81288ba31e10ef7e18d4028f91cea5454d5d5161b82b7a822e5f",
+   "payload_sha256": "5471a1256a47d71dfab40f8b4cba1b8bcc7be9133f7750cd6829585c0f6bfafd",
    "quotes": [
     "obtain a permit valid for 30 days from the date of issuance",
     "The consignment from a country or region where FMD has not been recorded for at least 12 months prior the collection of the product.",
@@ -524,12 +524,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-16T17:49:00Z",
    "http_status": 200,
-   "payload_sha256": "407026d77607f10bca865667de67c572584da91c9c999b060c50c22c7ce4869b",
+   "payload_sha256": "cc923a6806729f4daaa8ca2abef97e016955d93d5a573f2e7a2f824be42409d0",
    "quotes": [
     "obtain a permit valid for 30 days from the date of issuance",
     "The consignment from a country or region where FMD has not been recorded for at least 12 months prior the collection of the product.",

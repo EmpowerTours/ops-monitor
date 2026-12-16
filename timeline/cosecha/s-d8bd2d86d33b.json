@@ -422,12 +422,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-16T02:53:49Z",
    "http_status": 200,
-   "payload_sha256": "5187d74d39f2df5101e8de1f99dcf3bdcc0712b7c7407db168a29d008650c8f7",
+   "payload_sha256": "fab514fa920ba5924b8e7dda9186670392fbe306e76633e2bf80d05bf702915c",
    "quotes": [
     "List of Approved Slaughterhouses"
    ],
@@ -437,12 +437,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-16T17:49:00Z",
    "http_status": 200,
-   "payload_sha256": "23f615159d9626b2cc14d04f45a26a97e2920c985bef8b24d5d75931258d732d",
+   "payload_sha256": "580f0b1dabab2b4efed00297c5a31ed1e9f698f9d72e3a26f2a56743bdab317d",
    "quotes": [
     "List of Approved Slaughterhouses"
    ],

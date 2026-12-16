@@ -702,12 +702,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-16T17:44:46Z",
    "http_status": 200,
-   "payload_sha256": "b256e6fcb70944d5ef3cc7d8b43c84c43f8feb3ece2e04854e060897dea01612",
+   "payload_sha256": "484336cac575681f335f6231ef694bd2eaee1386f5a7a9541288c9c433a2049b",
    "quotes": [
     "The residence permit is valid for 10 years and can be extended if the same conditions are met.",
     "The applicant must own a property or a group of properties with a total value of no less than AED 2 million.",

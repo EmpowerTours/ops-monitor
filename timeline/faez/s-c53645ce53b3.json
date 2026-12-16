@@ -354,12 +354,12 @@
    "status": "unreachable"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-16T02:49:27Z",
    "http_status": 200,
-   "payload_sha256": "ad0c942c6578548a6a02630902dc94e1b3ca463f43bce2da1a58089c2554210c",
+   "payload_sha256": "176454d4f766058a183404c33a397ece75515019412990a00f4af941ddb75a52",
    "quotes": [
     "It acts as the single online destination for all suppliers engaged for business with Dubai Government entities.",
     "View past tenders on Dubai's eSupply platform."
@@ -370,12 +370,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": null,
    "fetched_at": "2026-12-16T17:43:54Z",
    "http_status": 0,
-   "payload_sha256": "118b0504023b625e287fb17e5291f896773a98423fabc46195b2379f822526ed",
+   "payload_sha256": "f604b96100dbd8c41bcd9359aa46be909ad742224f9a0e69b2f7e8970b128962",
    "quotes": [
     "It acts as the single online destination for all suppliers engaged for business with Dubai Government entities.",
     "View past tenders on Dubai's eSupply platform."

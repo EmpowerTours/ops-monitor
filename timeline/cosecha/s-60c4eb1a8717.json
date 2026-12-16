@@ -437,12 +437,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-16T17:49:00Z",
    "http_status": 200,
-   "payload_sha256": "8282264d229c9b872a9bb10bac83695d27a8434535790f1a51304fd2cfa50bd9",
+   "payload_sha256": "580766b92611fa97c00b0213a34a6af1d5626ac51efde44b119fd967b204894b",
    "quotes": [
     "Health certificate issued or endorsed by the competent authority in the country of origin (imported food)"
    ],

@@ -603,12 +603,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-16T02:53:49Z",
    "http_status": 200,
-   "payload_sha256": "5f44ba349a76efa88a33b6110083f4c98a3ae9d5663990aa36e5d36abe73407b",
+   "payload_sha256": "6fbf927d3cca5fb71d57fea7cdaca61e67eaba6016cb9b8b93c7447e9468e58f",
    "quotes": [
     "Fee Type : FederalRelease a consignment of agricultural products referred to the Ministry 200",
     "The time to obtain the service : 1 working day",
@@ -625,12 +625,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-16T17:49:00Z",
    "http_status": 200,
-   "payload_sha256": "e6174bdfd65a94068ebfbc31d8c3aa150e60f69b8cdd53c66adc4bab227085d2",
+   "payload_sha256": "7d3764483a82357af521a2eb53cd08ec177f86dff8480aa0c4810b2f1bc46894",
    "quotes": [
     "Fee Type : FederalRelease a consignment of agricultural products referred to the Ministry 200",
     "The time to obtain the service : 1 working day",

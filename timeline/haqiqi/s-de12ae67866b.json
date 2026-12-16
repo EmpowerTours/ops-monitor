@@ -402,12 +402,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-16T17:43:31Z",
    "http_status": 200,
-   "payload_sha256": "4a1817500f2d4143eca3a53e698a1e51c10c3147bba315ab6044fef648e6b4c6",
+   "payload_sha256": "32420037d08d7e62482d059b03029549a954422a8b0d4e894d556be966872bb8",
    "quotes": [
     "License Status",
     "Agency List"

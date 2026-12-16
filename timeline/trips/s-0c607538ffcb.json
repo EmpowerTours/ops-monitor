@@ -212,12 +212,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-16T17:42:54Z",
    "http_status": 200,
-   "payload_sha256": "264099d518477fa1a41265522e181961f1ec99dde16587aa1d688a7a15b71c3e",
+   "payload_sha256": "cf4a54651f7fa1cb629231d59df49c0e49632bf739cd575ccbeb38da36b5ce50",
    "quotes": [
     "The ordinary, official and diplomatic Brazilian passport holder no longer needs a visa for 90 days every 12 months."
    ],

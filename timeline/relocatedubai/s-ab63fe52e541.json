@@ -477,12 +477,12 @@
    "status": "unreachable"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-16T17:44:46Z",
    "http_status": 200,
-   "payload_sha256": "a1c00af65e0a9bebc751e587171bf05f5e93165cb0983371c95d5e4b0a4dcd94",
+   "payload_sha256": "c362e45ce52c11c5e366ea477f4d7e175f816969060d2daf5351bc37f030d22b",
    "quotes": [
     "This service allows customers to verify the validity of the Certificate of Title / Title deed issued by the Land Department."
    ],
