@@ -540,6 +540,24 @@
    "run_id": "20261216T173310Z",
    "sha256": "805394ac0e8ff4651226ea47726d15b5e1ce07d07ccf654947bb630be7d84a43",
    "status": "verified"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-17T13:59:54Z",
+   "http_status": 200,
+   "payload_sha256": "ad9c0aa7534e9eb66d7fa76fe04b9cd2f172aa0ecef9c0324186af49d6e06c02",
+   "quotes": [
+    "Citrus x aurantium var. paradisi (CIDPA)",
+    "Psidium guajava (PSIGU)",
+    "Mangifera indica (MNGIN)",
+    "Selenicereus undatus (HCRUN)"
+   ],
+   "ref": "cosecha/s-3bfaa5a9d852/2026-12-17T13:59:54Z",
+   "run_id": "20261217T134402Z",
+   "sha256": "805394ac0e8ff4651226ea47726d15b5e1ce07d07ccf654947bb630be7d84a43",
+   "status": "verified"
   }
  ],
  "source_id": "s-3bfaa5a9d852",

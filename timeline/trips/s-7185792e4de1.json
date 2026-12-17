@@ -464,6 +464,22 @@
    "run_id": "20261216T173310Z",
    "sha256": "",
    "status": "unreachable"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": null,
+   "fetched_at": "2026-12-17T13:54:08Z",
+   "http_status": 0,
+   "payload_sha256": "d8d11e2bfeaec450c87ffa3b4cf57d1b44c008e314389b4fb79b3c270d708539",
+   "quotes": [
+    "for a maximum of thirty (30) consecutive nights, be charged the Tourism Dirham Fee",
+    "The fee will not apply to hotel room nights beyond thirty (30) consecutive nights."
+   ],
+   "ref": "trips/s-7185792e4de1/2026-12-17T13:54:08Z",
+   "run_id": "20261217T134402Z",
+   "sha256": "",
+   "status": "unreachable"
   }
  ],
  "source_id": "s-7185792e4de1",

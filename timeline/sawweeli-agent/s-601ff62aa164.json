@@ -435,6 +435,21 @@
    "run_id": "20261216T173310Z",
    "sha256": "70e1437d74d5e4f20250fab95bd26c6e9e73c80458ca84bd40335ed93dc7149e",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-17T13:54:43Z",
+   "http_status": 200,
+   "payload_sha256": "e09ebfdca7a7f2c5a295b64edd4429f066de57817e08092fc882fc674d3b824c",
+   "quotes": [
+    "The United Arab Emirates' Government Platform"
+   ],
+   "ref": "sawweeli-agent/s-601ff62aa164/2026-12-17T13:54:43Z",
+   "run_id": "20261217T134402Z",
+   "sha256": "70e1437d74d5e4f20250fab95bd26c6e9e73c80458ca84bd40335ed93dc7149e",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-601ff62aa164",
