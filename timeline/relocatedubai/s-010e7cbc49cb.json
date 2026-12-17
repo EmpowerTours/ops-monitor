@@ -452,12 +452,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-16T17:44:46Z",
    "http_status": 200,
-   "payload_sha256": "7a4f2a9a85fc4973e4a2bcf8b9f171d9db406a46d0a7fbd0941bbbc51af1210c",
+   "payload_sha256": "5b59589b52159cf29484a9a9fb07e25d1dbff1e292e1bfd033c9b7482b99cd35",
    "quotes": [
     "From AED 5,750",
     "Choose up to 5 business activities from over 2000 options",
@@ -470,12 +470,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-17T13:55:34Z",
    "http_status": 200,
-   "payload_sha256": "684e6a4424d5ad1483db81befbdd907a5af6ec459839b454851ed1a4bfb5b9d6",
+   "payload_sha256": "77477a7f5fb3670e8f2bc7e738db1376a7c8f96a12b794c1fd75b2b014fa92d3",
    "quotes": [
     "From AED 5,750",
     "Choose up to 5 business activities from over 2000 options",

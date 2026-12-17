@@ -444,12 +444,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-17T13:54:53Z",
    "http_status": 200,
-   "payload_sha256": "f7de3ec903b89dff4a4ff630ddf61ce98c953e047d055b8f45f9e4e52107deb8",
+   "payload_sha256": "1126089d54ea691647e6d91886d4f44e6dcade1c1cdbc6a80188d77d39752676",
    "quotes": [
     "Employment offers and contracts services",
     "Job offer - عرض عمل",

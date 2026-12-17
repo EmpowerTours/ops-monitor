@@ -386,12 +386,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-16T02:49:08Z",
    "http_status": 200,
-   "payload_sha256": "8361ee7834e32c6b4c91bd1384be39fd8517a6ea477bddd40aa7f82e80f8c46f",
+   "payload_sha256": "d035a10d9377bd0b96a68d189d5c147415db6e0c6369ed65214f60dca5bce830",
    "quotes": [
     "License Status",
     "Agency List"
@@ -402,12 +402,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-16T17:43:31Z",
    "http_status": 200,
-   "payload_sha256": "32420037d08d7e62482d059b03029549a954422a8b0d4e894d556be966872bb8",
+   "payload_sha256": "b7cbe725c10d4e7cbccd6780a5fd25015d30c5c1a399f2a6adb7543e12dddc62",
    "quotes": [
     "License Status",
     "Agency List"
@@ -418,12 +418,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-17T13:54:43Z",
    "http_status": 200,
-   "payload_sha256": "59c5c18dddf6739a5a92ce5aa7ab57646866d77df215f1d71d37d54410d41df7",
+   "payload_sha256": "b0fa6c351d1ed966364c07b0452072f6a6b35f46e2b7eb4139b7aec3b484e4ff",
    "quotes": [
     "License Status",
     "Agency List"

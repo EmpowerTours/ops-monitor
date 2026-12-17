@@ -155,12 +155,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-16T17:43:34Z",
    "http_status": 200,
-   "payload_sha256": "dd7de20800b4624473574c64caa6537f667d5942273ebec34966ce15c82e2ad6",
+   "payload_sha256": "b960cf733d743c868e29403c0a9be6ac22115e6f3ac29e831a0bca1f78dfbd13",
    "quotes": [
     "Every Meydan Free Zone license includes a flexi desk, which serves as the registered address.",
     "Each activity beyond the three groups included costs AED 1,000.",
@@ -172,12 +172,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-17T13:54:46Z",
    "http_status": 200,
-   "payload_sha256": "2c8f2e3ba0ceb6381455a1000cb122aad5057ac288071cd797a927a7f991a48f",
+   "payload_sha256": "c3c8b096052ee6d646e6458dd9c48369437403db60eb9b12dabbb3d287188937",
    "quotes": [
     "Every Meydan Free Zone license includes a flexi desk, which serves as the registered address.",
     "Each activity beyond the three groups included costs AED 1,000.",

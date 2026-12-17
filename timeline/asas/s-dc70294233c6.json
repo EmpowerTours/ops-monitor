@@ -496,12 +496,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-17T13:54:46Z",
    "http_status": 200,
-   "payload_sha256": "4550de4dbcaa408abb0840286c5947611a89bf84e81729c28d43ba5778646995",
+   "payload_sha256": "9c965a7d5e2c1d8a0c239d15cc6cf7f074dc43ec30ce4075ee9b21e04fd87264",
    "quotes": [
     "Please note the license will only be issued with an active lease.",
     "New Establishment Card 1,900 1,990",
