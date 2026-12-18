@@ -162,12 +162,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-17T13:54:46Z",
    "http_status": 200,
-   "payload_sha256": "2fc10ed2e9ac5572fe74b7ba3d91ab0f3c1e6c7d51a90005f1f8b56274fb1066",
+   "payload_sha256": "7dc9a52d57d043520f29825ea8883f3e31a8f95ec8da400cb3898d93e8bd04ab",
    "quotes": [
     "No. This activity is research and consultancy on AI. Designing and building the AI software itself is computer programming, classified as a separate activity.",
     "7020.99 - Innovation & Artificial Intelligence Research & Consultancies"
@@ -178,12 +178,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-18T13:33:01Z",
    "http_status": 200,
-   "payload_sha256": "fbd4cd9491b58ab7af1f163d37266a858239651eed544e6697da406f2ff6dd0e",
+   "payload_sha256": "63050ed0d39d9b5114db93f9457a9b386fc21e11a9b953da60b7eed07efe35f0",
    "quotes": [
     "No. This activity is research and consultancy on AI. Designing and building the AI software itself is computer programming, classified as a separate activity.",
     "7020.99 - Innovation & Artificial Intelligence Research & Consultancies"

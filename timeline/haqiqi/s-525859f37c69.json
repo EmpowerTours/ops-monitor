@@ -461,12 +461,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-18T13:31:57Z",
    "http_status": 200,
-   "payload_sha256": "60994a6e96dff7c71ba4c266979303d6f5fdd698addd9437b4e60d279782babc",
+   "payload_sha256": "6c0c01774adcb329af3f403ac4764b992b276162fa2e1636a55e4da6cccafe43",
    "quotes": [
     "Search By Transaction Number",
     "Job offer - عرض عمل",

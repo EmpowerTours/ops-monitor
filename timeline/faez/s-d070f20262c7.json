@@ -434,12 +434,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-18T13:33:58Z",
    "http_status": 200,
-   "payload_sha256": "b4e666878c7ac33d2dc29328eb88745307ed544e3bdfa8fb44f9b9f61ac943da",
+   "payload_sha256": "5244e299169c88c5864ff3a41bc883726acf0ca4eee861284d648110183fdc18",
    "quotes": [
     "Home / Contact",
     "Contact Customer Service"

@@ -392,12 +392,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-17T13:54:43Z",
    "http_status": 200,
-   "payload_sha256": "72e5c5bd1e13d27074aa916643d92f93359348e9d531220c4ab2dbb24d317956",
+   "payload_sha256": "702969af000979d5617e807b7bc863c14130e9011268954baf8a63f9977be007",
    "quotes": [
     "• Avoid untrustworthy websites to protect your data Do not enter your personal information on unofficial websites or applications, as these sites may be a source of manipulation or fraud."
    ],
@@ -407,12 +407,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-18T13:31:57Z",
    "http_status": 200,
-   "payload_sha256": "2c7962c5739188c9250fcdc16c8c1b898a405a2675a4b516d4ab3801a0c1b8f4",
+   "payload_sha256": "21f8749da75fdd50ec601714f9d7ea58627545fc2bc684fb276f8af12e19ff6a",
    "quotes": [
     "• Avoid untrustworthy websites to protect your data Do not enter your personal information on unofficial websites or applications, as these sites may be a source of manipulation or fraud."
    ],

@@ -498,12 +498,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-18T13:35:49Z",
    "http_status": 200,
-   "payload_sha256": "cc4faee29a3385b5741a556993f3d805218cef7c8501005d83de0c42d409e3f3",
+   "payload_sha256": "eaf94dde9158805d3f76a7d9ded2a9f0f40c01895dfe7dce320ebf2ab41e346c",
    "quotes": [
     "A(w) 64.75",
     "ACw 17.61"

@@ -560,12 +560,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-18T13:35:49Z",
    "http_status": 200,
-   "payload_sha256": "05e1b0c8f10bcdf59ad3b0914b3b5abf91f6e0c11935bc8113e2799aa41a8201",
+   "payload_sha256": "f6b1a56b092311b380ef1ef99eee59441fe2d644c9b204b64c6c0b2d1834d24a",
    "quotes": [
     "obtain a permit valid for 30 days from the date of issuance",
     "The consignment from a country or region where FMD has not been recorded for at least 12 months prior the collection of the product.",

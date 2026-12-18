@@ -559,12 +559,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-18T13:33:01Z",
    "http_status": 200,
-   "payload_sha256": "5902eeb9d35f566690104a312bc0fb641db2e1f9084eff569573464efcdca972",
+   "payload_sha256": "6204ed62c82631e7eea5ae5541a259f4a9b1c1cff5d9c3713256650e1a37948a",
    "quotes": [
     "The starting cost is AED 12,500 for a business license, including company registration.",
     "Additional services such as immigration or establishment card, company stamp, visa allocation, and residency visas are available on a pay-as-you-go basis and are not charged upfront.",

@@ -418,12 +418,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-17T13:54:43Z",
    "http_status": 200,
-   "payload_sha256": "4ada7d2f31f4cb0ba140d6bdb5c05b65853dbef2ef998879d599640089bcb857",
+   "payload_sha256": "0b0b248db86e1f0d2f699e409df2de3fe598626f22d5dadc30899acf98d86b33",
    "quotes": [
     "(+94) 71 9 802 822 - Only for Foreign Countries",
     "Hotline : 1989"
@@ -434,12 +434,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-18T13:31:57Z",
    "http_status": 200,
-   "payload_sha256": "584df637281c379b8b6a7b5a976f292913f8c7666d38c0e4badae90b4bc0d7f2",
+   "payload_sha256": "d86bb1341436c4cabe9b8283925ab911a512e9ccb469bd76ad2d48bf0c56fa98",
    "quotes": [
     "(+94) 71 9 802 822 - Only for Foreign Countries",
     "Hotline : 1989"

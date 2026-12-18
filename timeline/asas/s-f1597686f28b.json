@@ -292,12 +292,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-17T13:54:46Z",
    "http_status": 200,
-   "payload_sha256": "1d38350290b63b9db5ffe783095f82da66034d9882d33188327696e123851761",
+   "payload_sha256": "f182584dbb5d138dd07bb9a9515e9847241a753df2f33072b8178ae3c84ab245",
    "quotes": [
     "If you later want one, the company needs an establishment card to open its immigration file.",
     "Reported timelines commonly run from two to six weeks after the license is issued.",
@@ -321,12 +321,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-18T13:33:01Z",
    "http_status": 200,
-   "payload_sha256": "9f8574db12048d7004a21d64a89f9f41ed0f683974fbb20b0bb2c33dd582f7b2",
+   "payload_sha256": "53816de6f6c575314875f09987e25f774f33cf59fc247b0c8043fa5c3a2b1998",
    "quotes": [
     "If you later want one, the company needs an establishment card to open its immigration file.",
     "Reported timelines commonly run from two to six weeks after the license is issued.",

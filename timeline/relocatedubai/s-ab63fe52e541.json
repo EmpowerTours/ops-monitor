@@ -477,12 +477,12 @@
    "status": "unreachable"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-16T17:44:46Z",
    "http_status": 200,
-   "payload_sha256": "c362e45ce52c11c5e366ea477f4d7e175f816969060d2daf5351bc37f030d22b",
+   "payload_sha256": "f5cad84860c93b5995b918a69700c5bec77b70a0ebed6e546ddb92eb3592a382",
    "quotes": [
     "This service allows customers to verify the validity of the Certificate of Title / Title deed issued by the Land Department."
    ],
@@ -496,12 +496,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-17T13:55:34Z",
    "http_status": 200,
-   "payload_sha256": "28a17e20b9f3871d5167d031c7d3805fe314bfd190cbce0c174cc262fc94b7dd",
+   "payload_sha256": "d9d05e99e1ed332c4d63d5e69740393465b5082031af3e2f190928d9345e35ac",
    "quotes": [
     "This service allows customers to verify the validity of the Certificate of Title / Title deed issued by the Land Department."
    ],
@@ -515,12 +515,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-18T13:35:14Z",
    "http_status": 200,
-   "payload_sha256": "fe3b0e8b95de0c6a45f2bde503f6a5511b6a2b135b2a79f799a5dd9861d7d3a5",
+   "payload_sha256": "613955d0d8d2be9ecce8189a31ff1a34329d64be0dc11977efe6d98ca9c8e848",
    "quotes": [
     "This service allows customers to verify the validity of the Certificate of Title / Title deed issued by the Land Department."
    ],

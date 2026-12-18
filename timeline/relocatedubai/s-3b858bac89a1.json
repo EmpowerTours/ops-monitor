@@ -477,12 +477,12 @@
    "status": "unreachable"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-16T17:44:46Z",
    "http_status": 200,
-   "payload_sha256": "41f3226e8ae7997ef3359f5f5f1562ca528eb0a036a191bb38c10ea6b38d17a2",
+   "payload_sha256": "bf23f4925574a322521f261f8dc893a107f835021bfee625103e8514cbc25a18",
    "quotes": [
     "DLD Customers can scan the QR code on each real estate advertisement to get a glimpse of the property's authorised details and establish if it has been sold or rented."
    ],
@@ -496,12 +496,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-17T13:55:34Z",
    "http_status": 200,
-   "payload_sha256": "4fd1d056b8f5868281611410bbbcf37a4ded27eee236b60b592fc3204934f4f7",
+   "payload_sha256": "2144f3c8b27355d32765aaef1ffca3bd95f72979a2f92d030d8b7ae5dd531d61",
    "quotes": [
     "DLD Customers can scan the QR code on each real estate advertisement to get a glimpse of the property's authorised details and establish if it has been sold or rented."
    ],
@@ -515,12 +515,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-18T13:35:14Z",
    "http_status": 200,
-   "payload_sha256": "b386d5b67182c7488631c324dd40f29918d915daf3f993e75066f1bc900c8df2",
+   "payload_sha256": "dfb912ddee601c25ee4f44253b096c1b33d1c1bc5f23790d4e0595db10af5acb",
    "quotes": [
     "DLD Customers can scan the QR code on each real estate advertisement to get a glimpse of the property's authorised details and establish if it has been sold or rented."
    ],
