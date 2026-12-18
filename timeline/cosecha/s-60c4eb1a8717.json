@@ -465,6 +465,21 @@
    "run_id": "20261217T134402Z",
    "sha256": "15c560e60784c6d9733fc0424a511a8014ef507deb700512254ed12022d1e6df",
    "status": "verified"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-18T13:35:49Z",
+   "http_status": 200,
+   "payload_sha256": "9dd39ae9bba2174aad99e4d93ecd4b6257a5baa96590583afb6a32d467abb25b",
+   "quotes": [
+    "Health certificate issued or endorsed by the competent authority in the country of origin (imported food)"
+   ],
+   "ref": "cosecha/s-60c4eb1a8717/2026-12-18T13:35:49Z",
+   "run_id": "20261218T131959Z",
+   "sha256": "15c560e60784c6d9733fc0424a511a8014ef507deb700512254ed12022d1e6df",
+   "status": "verified"
   }
  ],
  "source_id": "s-60c4eb1a8717",

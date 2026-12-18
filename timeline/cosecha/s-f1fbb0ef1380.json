@@ -558,6 +558,24 @@
    "run_id": "20261217T134402Z",
    "sha256": "f9515a65fc5488da5365210b8c3055b6fa894c65fe8bca94a52e6c750e7a1944",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-18T13:35:49Z",
+   "http_status": 200,
+   "payload_sha256": "05e1b0c8f10bcdf59ad3b0914b3b5abf91f6e0c11935bc8113e2799aa41a8201",
+   "quotes": [
+    "obtain a permit valid for 30 days from the date of issuance",
+    "The consignment from a country or region where FMD has not been recorded for at least 12 months prior the collection of the product.",
+    "The consignment from a country or region where Blue Tongue has not been recorded for at least 12 months prior the collection of the product.",
+    "Sperm donor animals were protected from mosquito bites (Culicoids) for at least 60 days before and during collection of semen, eggs or embryos."
+   ],
+   "ref": "cosecha/s-f1fbb0ef1380/2026-12-18T13:35:49Z",
+   "run_id": "20261218T131959Z",
+   "sha256": "f9515a65fc5488da5365210b8c3055b6fa894c65fe8bca94a52e6c750e7a1944",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-f1fbb0ef1380",

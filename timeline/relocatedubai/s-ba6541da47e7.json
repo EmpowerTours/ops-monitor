@@ -405,6 +405,21 @@
    "run_id": "20261217T134402Z",
    "sha256": "f38589c1afdc6733d32300ffaea72ccaae525b69d51d0b66352e5d16598dfd87",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-18T13:35:14Z",
+   "http_status": 200,
+   "payload_sha256": "7cfb30b9f223e22c165950eb4c35d06c537cfa8eee4be8711609dda20863ea5c",
+   "quotes": [
+    "Current EBP rates are about AED 643 to AED 826 a year."
+   ],
+   "ref": "relocatedubai/s-ba6541da47e7/2026-12-18T13:35:14Z",
+   "run_id": "20261218T131959Z",
+   "sha256": "f38589c1afdc6733d32300ffaea72ccaae525b69d51d0b66352e5d16598dfd87",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-ba6541da47e7",

@@ -465,6 +465,21 @@
    "run_id": "20261217T134402Z",
    "sha256": "62da55dd7f8709dc0f6d16b25dd6d474bb80d800320fd41552b4f4400bf92779",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-18T13:35:49Z",
+   "http_status": 200,
+   "payload_sha256": "0c13ea0d35e3e24ea9e5b8312157529b1f71f3b06b9ceb3a797e627b7dba0eb0",
+   "quotes": [
+    "List of Approved Slaughterhouses"
+   ],
+   "ref": "cosecha/s-d8bd2d86d33b/2026-12-18T13:35:49Z",
+   "run_id": "20261218T131959Z",
+   "sha256": "62da55dd7f8709dc0f6d16b25dd6d474bb80d800320fd41552b4f4400bf92779",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-d8bd2d86d33b",
