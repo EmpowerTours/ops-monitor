@@ -482,12 +482,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-19T13:00:02Z",
    "http_status": 200,
-   "payload_sha256": "8315e6aff980e2853ffe3f958d118997f9a28a99b4822ec9b52460aff3bf7dca",
+   "payload_sha256": "c6fcd55cec2d950bcba3c5245b322494a488155e46202a1fa5963a22dda90efc",
    "quotes": [
     "obtain an official approval to import an agricultural consignment including seeds & tubers, seedlings & plants, and honey bees"
    ],

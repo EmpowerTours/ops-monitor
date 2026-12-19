@@ -452,12 +452,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-18T13:29:59Z",
    "http_status": 200,
-   "payload_sha256": "649d26f60c321e0ccf0978e7c017b9dd884946245e340518c4d9886012034e59",
+   "payload_sha256": "5c2a07ef068b2788e8010a9d86268d1db90ca3e090389dabb478743cdd1eec30",
    "quotes": [
     "VAT 5% (AED)"
    ],
@@ -467,12 +467,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-19T12:54:33Z",
    "http_status": 200,
-   "payload_sha256": "e3ee1b4032b845abc563859655b8ae2d45a32046fa9e84943438c8b1ed54a0bb",
+   "payload_sha256": "d4033f73e970671a9bd43c41a68780c05173b2dc1bc17ddc28e9aaf5171aa053",
    "quotes": [
     "VAT 5% (AED)"
    ],

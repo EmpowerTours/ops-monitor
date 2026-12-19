@@ -524,12 +524,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-19T12:54:33Z",
    "http_status": 200,
-   "payload_sha256": "fc15568ca68ea7eb90bd48992bd1b486a21b0cd93898bf527cba5d78070ed5bf",
+   "payload_sha256": "3995b844619a1a43226b45f876e6a8621021bd427ba712e93d33760bfd2b930f",
    "quotes": [
     "6:00 AM - 10:00PM → AED 5",
     "10:00 PM - 6:00 AM → AED 5.5",

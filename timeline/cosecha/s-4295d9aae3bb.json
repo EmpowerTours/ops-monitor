@@ -575,12 +575,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-19T13:00:02Z",
    "http_status": 200,
-   "payload_sha256": "2c4ab3521c7cc1ac9f82de393b9a6901ebc2e3d19aa2a50040c8146f702b9bcd",
+   "payload_sha256": "07c758a3f553246be65ea080a2e127592f4e36e74679470ec3b47e73a356d0fe",
    "quotes": [
     "Issue accreditation for a slaughterhouse outside the UAE",
     "Service Fees No fees",

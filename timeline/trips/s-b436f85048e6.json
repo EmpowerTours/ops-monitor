@@ -437,12 +437,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-19T12:54:33Z",
    "http_status": 200,
-   "payload_sha256": "790e03b4054a14efa4eba44d63b7bdedffaef3deaa14de64a0e71aa58e3334c9",
+   "payload_sha256": "117732e6dc7ce0e93b00abbbe53562d0d66d04907c0149127ba48c345a9f34f3",
    "quotes": [
     "Passports must be valid for at least 6 months from the date of entry into the UAE."
    ],

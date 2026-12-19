@@ -405,12 +405,12 @@
    "status": "unreachable"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": null,
    "fetched_at": "2026-12-19T12:54:33Z",
    "http_status": 403,
-   "payload_sha256": "f3c1f15019d1d7aac7bc129d3c73447d0bb129ed67628d5050ea63de4f1d3492",
+   "payload_sha256": "225a3809bfe9264d5d56ca67b768b145316edfacb9df604632f073101b934c26",
    "quotes": [],
    "ref": "trips/s-cf0724010b3a/2026-12-19T12:54:33Z",
    "run_id": "20261219T124410Z",
