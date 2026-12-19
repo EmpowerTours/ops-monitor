@@ -480,6 +480,21 @@
    "run_id": "20261218T131959Z",
    "sha256": "",
    "status": "unreachable"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": null,
+   "fetched_at": "2026-12-19T13:00:02Z",
+   "http_status": 202,
+   "payload_sha256": "2c4fb2d7c91ff52901ee73b99f8b2fcec3891cda1666c8ec4b0482b1849408b6",
+   "quotes": [
+    "Additional declarations to be inserted on the reverse of the phytosanitary certificate for ware potatoes"
+   ],
+   "ref": "cosecha/s-11965f612923/2026-12-19T13:00:02Z",
+   "run_id": "20261219T124410Z",
+   "sha256": "",
+   "status": "unreachable"
   }
  ],
  "source_id": "s-11965f612923",

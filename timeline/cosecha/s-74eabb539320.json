@@ -896,6 +896,34 @@
    "run_id": "20261218T131959Z",
    "sha256": "c9bea0451a608c24ac3da5cfa769f8a875741d4656b02ef30bf4ea630286ded7",
    "status": "verified"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-19T13:00:02Z",
+   "http_status": 200,
+   "payload_sha256": "7117009fbccd59d8b08916b3b5c7d6dafe76c54257414774b9d33e92c281ece9",
+   "quotes": [
+    "Malus domestica (MABSD)",
+    "Citrus x aurantium var. paradisi (CIDPA)",
+    "Psidium guajava (PSIGU)",
+    "Citrus x limon var. meyerii (CIDMY)",
+    "Citrus x aurantiifolia (CIDAF)",
+    "Citrus x aurantiifolia (CIDAF)",
+    "Citrus reticulata (CIDRE)",
+    "Mangifera indica (MNGIN)",
+    "Citrus x aurantium var. sinensis (CIDSI)",
+    "Passiflora edulis (PAQED)",
+    "Prunus persica (PRNPS)",
+    "Pyrus communis (PYUCO)",
+    "Diospyros kaki (DOSKA)",
+    "Punica granatum (PUNGR)"
+   ],
+   "ref": "cosecha/s-74eabb539320/2026-12-19T13:00:02Z",
+   "run_id": "20261219T124410Z",
+   "sha256": "c9bea0451a608c24ac3da5cfa769f8a875741d4656b02ef30bf4ea630286ded7",
+   "status": "verified"
   }
  ],
  "source_id": "s-74eabb539320",
