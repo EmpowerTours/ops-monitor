@@ -450,12 +450,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-19T12:55:51Z",
    "http_status": 200,
-   "payload_sha256": "6c671769d3baad14ac4938f3d81f4335c07c89df76be57f43affa360173c438f",
+   "payload_sha256": "5c64633c112caaca6e351e4fef5b09dce0758ea64dccffe06a3553468d2698d4",
    "quotes": [
     "Provide evidence that he works for an entity outside the UAE and that the work is being done remotely.",
     "Submit proof that he has a monthly income of no less than (3,500) US dollars or the equivalent in foreign currencies."
@@ -466,12 +466,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": null,
    "fetched_at": "2026-12-20T13:03:53Z",
    "http_status": 0,
-   "payload_sha256": "a97ee6c8ab6eb16ef6b9b074dbf0def24f6a38ca9feebdc0d26c213731894b4e",
+   "payload_sha256": "82f0c687393c6e045ab3f89bb2fcdb9d5acb8944cbae72b35087d85092d07392",
    "quotes": [
     "Provide evidence that he works for an entity outside the UAE and that the work is being done remotely.",
     "Submit proof that he has a monthly income of no less than (3,500) US dollars or the equivalent in foreign currencies."

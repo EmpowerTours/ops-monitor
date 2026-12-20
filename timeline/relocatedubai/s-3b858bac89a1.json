@@ -553,12 +553,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-20T13:03:53Z",
    "http_status": 200,
-   "payload_sha256": "50227f97ee6b43d1a684db714258605c9e232c44ac7a35c68c84aff272338047",
+   "payload_sha256": "85ec02cee502c85ee252141485b0a74c0be56e9deef49604bf39b0bdd019a250",
    "quotes": [
     "DLD Customers can scan the QR code on each real estate advertisement to get a glimpse of the property's authorised details and establish if it has been sold or rented."
    ],

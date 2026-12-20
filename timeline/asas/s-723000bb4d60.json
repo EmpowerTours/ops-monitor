@@ -495,12 +495,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-20T13:03:05Z",
    "http_status": 200,
-   "payload_sha256": "4bd7d3af4648566517496962416ce4dad8e0cb8956b532bb9cf81856a18f6219",
+   "payload_sha256": "9108e2ab34b82aa351591d9e483345fc7cb0ee7de0f34cb31ca6254ac9d50e72",
    "quotes": [
     "A foodstuff trading license starts from AED 12,500 at Meydan Free Zone.",
     "You need a foodstuff trading license that lists your specific activities, such as importing, exporting, or re-exporting food products.",

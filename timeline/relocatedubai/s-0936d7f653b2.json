@@ -466,12 +466,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-20T13:03:53Z",
    "http_status": 200,
-   "payload_sha256": "2428d8cddcebe7c236f16bc784211e0b61a29131dc7a7a83afdd91fdec8dc627",
+   "payload_sha256": "b84ffafddd643ce1b6f560c616688de5b0c126a80cdd90dc03c4a3d183fa57fa",
    "quotes": [
     "the median annual rent was AED 40,000 for a studio, AED 58,324 for a 1-bedroom and AED 77,175 for a 2-bedroom flat.",
     "With the 5% housing fee"

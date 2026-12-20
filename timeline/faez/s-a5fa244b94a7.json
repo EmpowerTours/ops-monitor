@@ -379,12 +379,12 @@
    "status": "unreachable"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": null,
    "fetched_at": "2026-12-20T13:01:50Z",
    "http_status": 0,
-   "payload_sha256": "a1a8067d3a2408e1bb9ab9e2d8addafc35a3d2fa35d658184c76253788575cbf",
+   "payload_sha256": "ba0d30c8fd2c8c23aea59b1ed5ff38e5afa6b19349ffa3e1938dbf7c60d4888d",
    "quotes": [],
    "ref": "faez/s-a5fa244b94a7/2026-12-20T13:01:50Z",
    "run_id": "20261220T125036Z",

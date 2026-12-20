@@ -434,12 +434,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-20T13:01:50Z",
    "http_status": 200,
-   "payload_sha256": "9dd49834ed67062128d98065feaa7a509ab8b99c728fff48dd23d183900af851",
+   "payload_sha256": "dab3affa3ee1cb23d6c0a1ca62cc69cab914021ad4a20ab812434064ac159d59",
    "quotes": [
     "It acts as the single online destination for all suppliers engaged for business with Dubai Government entities.",
     "View past tenders on Dubai's eSupply platform."
