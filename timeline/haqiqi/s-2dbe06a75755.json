@@ -464,6 +464,22 @@
    "run_id": "20261219T124410Z",
    "sha256": "3bd6df471ad14a5e23603da11b65c0b1f62285c152ce6195bbe13ddd7c55b0ae",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": null,
+   "fetched_at": "2026-12-20T13:01:39Z",
+   "http_status": 0,
+   "payload_sha256": "9d9db3dc3da41f4e2fcab3048df1bc4df8335de64cb74fade7c8cacc0c66cc0e",
+   "quotes": [
+    "GDRFA Dubai called on all members of the community to obtain visa and residency services only through official and approved channels, and to avoid responding to unreliable advertisements or offers promoted through digital platforms.",
+    "Dubai, United Arab Emirates - 19 June 2026"
+   ],
+   "ref": "haqiqi/s-2dbe06a75755/2026-12-20T13:01:39Z",
+   "run_id": "20261220T125036Z",
+   "sha256": "",
+   "status": "unreachable"
   }
  ],
  "source_id": "s-2dbe06a75755",
