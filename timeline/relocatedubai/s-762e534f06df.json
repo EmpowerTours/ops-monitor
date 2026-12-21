@@ -510,6 +510,23 @@
    "run_id": "20261220T125036Z",
    "sha256": "eaf2c9a710c138ae456219abbe0e9deae383d5b564503ceb5a88f31171fca052",
    "status": "quote_missing"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": true,
+   "fetched_at": "2026-12-21T16:20:57Z",
+   "http_status": 200,
+   "payload_sha256": "86de264742a50e638a91e2ee40485ec467184c679ee5cd1b4c737f4e1f304155",
+   "quotes": [
+    "Studio AED 40,000/year",
+    "1 bedroom AED 58,000/year",
+    "from 664,309 Ejari contracts"
+   ],
+   "ref": "relocatedubai/s-762e534f06df/2026-12-21T16:20:57Z",
+   "run_id": "20261221T160931Z",
+   "sha256": "0b66b1ffac48158854afff0f94c9d82a344365f4fcfd8018be4a262f51d7aae1",
+   "status": "quote_missing"
   }
  ],
  "source_id": "s-762e534f06df",
