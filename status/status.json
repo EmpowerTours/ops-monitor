@@ -1,43 +1,34 @@
 {
   "apps": {
     "asas": {
-      "cert_days": 47,
+      "cert_days": 46,
       "down_since": null,
       "issue": null,
-      "ms": 520,
+      "ms": 418,
       "reasons": [],
       "since": "2026-11-19T04:56:36Z",
       "status": "up"
     },
     "cosecha": {
-      "cert_days": 48,
+      "cert_days": 47,
       "down_since": null,
       "issue": null,
-      "ms": 281,
+      "ms": 235,
       "reasons": [],
       "since": "2026-11-19T04:56:36Z",
       "status": "up"
     },
     "demo-studio": {
-      "cert_days": 58,
+      "cert_days": 57,
       "down_since": null,
       "issue": null,
-      "ms": 310,
+      "ms": 250,
       "reasons": [],
       "since": "2026-11-19T04:56:36Z",
       "status": "up"
     },
     "faez": {
-      "cert_days": 34,
-      "down_since": null,
-      "issue": null,
-      "ms": 340,
-      "reasons": [],
-      "since": "2026-11-19T04:56:36Z",
-      "status": "up"
-    },
-    "haqiqi": {
-      "cert_days": 46,
+      "cert_days": 33,
       "down_since": null,
       "issue": null,
       "ms": 273,
@@ -45,47 +36,56 @@
       "since": "2026-11-19T04:56:36Z",
       "status": "up"
     },
-    "hunt-dubai": {
-      "cert_days": 39,
+    "haqiqi": {
+      "cert_days": 45,
       "down_since": null,
       "issue": null,
-      "ms": 298,
+      "ms": 244,
+      "reasons": [],
+      "since": "2026-11-19T04:56:36Z",
+      "status": "up"
+    },
+    "hunt-dubai": {
+      "cert_days": 38,
+      "down_since": null,
+      "issue": null,
+      "ms": 309,
       "reasons": [],
       "since": "2026-11-19T04:56:36Z",
       "status": "up"
     },
     "relocatedubai": {
-      "cert_days": 40,
+      "cert_days": 39,
       "down_since": null,
       "issue": null,
-      "ms": 324,
+      "ms": 277,
       "reasons": [],
       "since": "2026-11-19T04:56:36Z",
       "status": "up"
     },
     "sawweeli-hub": {
-      "cert_days": 54,
+      "cert_days": 53,
       "down_since": null,
       "issue": null,
-      "ms": 285,
+      "ms": 279,
       "reasons": [],
       "since": "2026-11-19T04:56:36Z",
       "status": "up"
     },
     "sawweeli-trips": {
-      "cert_days": 79,
+      "cert_days": 77,
       "down_since": null,
       "issue": null,
-      "ms": 301,
+      "ms": 255,
       "reasons": [],
       "since": "2026-11-19T04:56:36Z",
       "status": "up"
     }
   },
-  "last_summary": "2026-12-20",
+  "last_summary": "2026-12-21",
   "outages": [],
   "records_alerts": {},
   "spend_alerts": {},
-  "updated": "2026-12-20T17:31:26Z",
+  "updated": "2026-12-21T21:50:30Z",
   "watch_alerts": {}
 }
