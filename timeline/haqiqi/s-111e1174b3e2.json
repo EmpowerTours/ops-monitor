@@ -452,12 +452,12 @@
    "status": "unreachable"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-21T16:20:08Z",
    "http_status": 200,
-   "payload_sha256": "e87f9a509baf7f61112ec599b0135364306e55d9f07f3ccf27a25857dc3b1de8",
+   "payload_sha256": "631281e8a88920b61bdf55f4597e775b807ecf3ce43e263cd848d5b2bc75b994",
    "quotes": [
     "• Avoid untrustworthy websites to protect your data Do not enter your personal information on unofficial websites or applications, as these sites may be a source of manipulation or fraud."
    ],

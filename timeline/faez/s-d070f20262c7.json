@@ -482,12 +482,12 @@
    "status": "unreachable"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-21T16:20:21Z",
    "http_status": 200,
-   "payload_sha256": "2ba3e6ca7d0353998641bbf5c2d53f0bbc9640f0d242ba57bfc66c3f92321255",
+   "payload_sha256": "2e87462dcb12231db80ceacc7c971213ffc68a3914e3735491e35f2aedf304f6",
    "quotes": [
     "Home / Contact",
     "Contact Customer Service"

@@ -542,12 +542,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-21T16:20:57Z",
    "http_status": 200,
-   "payload_sha256": "34a4a07616508dd70bfe15e286765f333e0daa2c4907927752dc94a421917027",
+   "payload_sha256": "0cbb796aaa3d3a94c636a824b4ef6e8a8b2d349b5c5b8210e558c54e8998bdd3",
    "quotes": [
     "Open your NEO BIZ account in 1 day",
     "• No minimum balance",

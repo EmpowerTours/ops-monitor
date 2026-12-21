@@ -393,12 +393,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-15T02:57:32Z",
    "http_status": 200,
-   "payload_sha256": "674f4f85283a654e6c0625d0ed1431203fb91b58e7fd78fb869d644fa728a87b",
+   "payload_sha256": "2bf56a73df3c03a81fcae04aa691eea74234d295c86735e88fe32d485c08ecb3",
    "quotes": [
     "Studio AED 40,000/year",
     "1 bedroom AED 58,000/year",
@@ -410,12 +410,12 @@
    "status": "quote_missing"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-16T02:49:52Z",
    "http_status": 200,
-   "payload_sha256": "9c9554cb596107386441cd4f7bba8d856ee5c218b4e2e8ca8d9c0f68dc8c183b",
+   "payload_sha256": "a8eacf5b7b40f0a10ae27b1e8fe5b071eafda813af22e163bd3c98b8cb9f8c66",
    "quotes": [
     "Studio AED 40,000/year",
     "1 bedroom AED 58,000/year",
@@ -427,12 +427,12 @@
    "status": "quote_missing"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-16T17:44:46Z",
    "http_status": 200,
-   "payload_sha256": "8528521cf0def67fda987f0acc903f7368a7f709ac9ab0e208cbcd52f8925080",
+   "payload_sha256": "ddd04fa4eb685a7f416a58d13f980f99f4324f5c6fc9bb94d81493cdc58ac98f",
    "quotes": [
     "Studio AED 40,000/year",
     "1 bedroom AED 58,000/year",
@@ -444,12 +444,12 @@
    "status": "quote_missing"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-17T13:55:34Z",
    "http_status": 200,
-   "payload_sha256": "c8b60b6c7e9f7da67acd2962452f29a636456a934d8e859e61b808279c795606",
+   "payload_sha256": "07305b7dec2981e5abac46e9625e30c7daa6dc775d990802b3063174b6073c10",
    "quotes": [
     "Studio AED 40,000/year",
     "1 bedroom AED 58,000/year",
@@ -461,12 +461,12 @@
    "status": "quote_missing"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-18T13:35:14Z",
    "http_status": 200,
-   "payload_sha256": "9cfb274ec1cc16f6a5dc071d1d1e71431615726cd51e919479147e738f5a8d86",
+   "payload_sha256": "0d3885d111562a2a4a4f2c1b4df33448a153b4f47287b8a683bbf5f733c04fbf",
    "quotes": [
     "Studio AED 40,000/year",
     "1 bedroom AED 58,000/year",
@@ -478,12 +478,12 @@
    "status": "quote_missing"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-19T12:55:51Z",
    "http_status": 200,
-   "payload_sha256": "4940f5cbfd86226c12eb21a1b8e93e8b675d54fc8c4473dd9c8e9b18c73b0965",
+   "payload_sha256": "8e1a073e5f3a0b5807fffe81182f98cb1a0a6066bfc535a2012b9e615f0b2501",
    "quotes": [
     "Studio AED 40,000/year",
     "1 bedroom AED 58,000/year",
@@ -495,12 +495,12 @@
    "status": "quote_missing"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-20T13:03:53Z",
    "http_status": 200,
-   "payload_sha256": "74df314147e5e38ed21649ead18df5e98b93fe34236afb15ee60de9d9769de4c",
+   "payload_sha256": "635074a79f5b07be1c181ac6a3225b3851952d7c6cc4715e56752439865de9a1",
    "quotes": [
     "Studio AED 40,000/year",
     "1 bedroom AED 58,000/year",
@@ -512,12 +512,12 @@
    "status": "quote_missing"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-21T16:20:57Z",
    "http_status": 200,
-   "payload_sha256": "86de264742a50e638a91e2ee40485ec467184c679ee5cd1b4c737f4e1f304155",
+   "payload_sha256": "7be3ef07e9af3cf988364733c67a895e8f1e23f209df34563b41f10f3d35968d",
    "quotes": [
     "Studio AED 40,000/year",
     "1 bedroom AED 58,000/year",

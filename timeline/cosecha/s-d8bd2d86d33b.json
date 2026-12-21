@@ -512,12 +512,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-21T16:25:41Z",
    "http_status": 200,
-   "payload_sha256": "f91eab6c211e99985dead77c7745d11fc8dd428c40998da7c71e0ae6ef295b2a",
+   "payload_sha256": "2feff1416913f364689b19e29acc183e718a622277211c155d4530817a27b204",
    "quotes": [
     "List of Approved Slaughterhouses"
    ],
