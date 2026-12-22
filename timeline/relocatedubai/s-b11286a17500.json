@@ -498,12 +498,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-22T14:47:02Z",
    "http_status": 200,
-   "payload_sha256": "9aa23799328b2a81d3003304d1eadfc38c333ece03c052f79083082ac290fad9",
+   "payload_sha256": "76a7b365b541bdad777ecdd83aeacda752506c0497ab6132b75387f11642ee4e",
    "quotes": [
     "Single 250 to 450 62 to 112 1,000 to 1,800",
     "Couple 350 to 650 87 to 162 1,400 to 2,600"

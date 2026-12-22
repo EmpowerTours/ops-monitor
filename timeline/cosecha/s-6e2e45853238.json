@@ -562,12 +562,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-22T14:51:51Z",
    "http_status": 200,
-   "payload_sha256": "49e38c44a009f1c2b345c89e5f070fc5612a271b034cca86d7df4390dfb2ca4c",
+   "payload_sha256": "dda8a38029428f2de1bb1fbbc02209d5106f2f6f7378b05f99b5dd2b2a1e4ea6",
    "quotes": [
     "Law Number: No. (116) of 2024",
     "This Cabinet Resolution repeals the previous Technical Regulation No. (UAES MRL1:2019)"

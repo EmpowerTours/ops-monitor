@@ -254,12 +254,12 @@
    "status": "quote_missing"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-21T16:20:12Z",
    "http_status": 200,
-   "payload_sha256": "2473d11c0e7908a08833400d48dcbfaf3e69cf59b0c77a16e95aaf97ec55358c",
+   "payload_sha256": "a92d1aef0f4d2d4ca4315c6419f24029dbc8f7a4510166f29d8b23657854ddf5",
    "quotes": [
     "6201.00: Computer Programming Activities",
     "6201.00 is the narrow code covering just programming work, including writing, modifying, testing and supporting software, plus customisation.",
@@ -272,12 +272,12 @@
    "status": "quote_missing"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-22T14:46:10Z",
    "http_status": 200,
-   "payload_sha256": "b07e8769622fd563636e16ca53d20cc687a6fbf077e53b44a290d0e3e36ea087",
+   "payload_sha256": "592148f519327d50cd229ed90decc4902e58f8e3a7bce5bbf222c6e3a3a2f415",
    "quotes": [
     "6201.00: Computer Programming Activities",
     "6201.00 is the narrow code covering just programming work, including writing, modifying, testing and supporting software, plus customisation.",

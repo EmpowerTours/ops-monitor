@@ -529,12 +529,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-22T14:46:09Z",
    "http_status": 200,
-   "payload_sha256": "05346fba71debd39cfe3b4ab899fc42b307cc150c015203ab3e7ad82b9e71e94",
+   "payload_sha256": "749511f1e77f09f6442c0ed02fec503938ad7fb02eae004088b4d4fcda1910f2",
    "quotes": [
     "Check for the email ID from which you receive job offers. It should reflect the domain name of the organisation.",
     "Do not pay. If the hiring company or the agency asks you for money to process the visa or medical test, it is not a genuine company.",

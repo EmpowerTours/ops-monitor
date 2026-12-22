@@ -512,12 +512,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-21T16:20:57Z",
    "http_status": 200,
-   "payload_sha256": "347ee22219ff686a1eee625476965a85c7ee7a10b952f5e735035efceb343f5a",
+   "payload_sha256": "07eab4cabf8233bdbe71a95b0ff26306f921ed8b47e0f69827bb2d06c9138fc3",
    "quotes": [
     "It is granted for a period of five years, with the option of renewal",
     "Provide proof of investment or contribution to a business venture within the UAE.",
@@ -529,12 +529,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-22T14:47:02Z",
    "http_status": 200,
-   "payload_sha256": "3789c71d5613c6be1b23643b42f3b27a62319827da03bf20c78de1d71943ff81",
+   "payload_sha256": "bb9858af300b91c30deb091f65f662030a531651e89bbc7770bd97650d9edcbc",
    "quotes": [
     "It is granted for a period of five years, with the option of renewal",
     "Provide proof of investment or contribution to a business venture within the UAE.",

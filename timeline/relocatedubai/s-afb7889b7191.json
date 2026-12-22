@@ -467,12 +467,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-22T14:47:02Z",
    "http_status": 200,
-   "payload_sha256": "fd9155a30a89ff756074bff7589bb81b3922942ab4bbf2265af76cf753d1e48a",
+   "payload_sha256": "43dd8487c25fe45373ec79151ed04041bde42662066246c09323fe2598d90cb8",
    "quotes": [
     "The sponsor must have a minimum salary of AED 4,000 or AED 3,000 plus accommodation."
    ],

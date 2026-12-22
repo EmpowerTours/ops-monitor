@@ -527,12 +527,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-22T14:51:51Z",
    "http_status": 200,
-   "payload_sha256": "2d7ae2958d7b77314b70ac0a64b2dcd2ab9d41348d1b4c1bae7b7c692907cc3f",
+   "payload_sha256": "6bb7f296cf6dbe4aae07a4e17896153cd073daab1e68e82f2dc5830b58c661c8",
    "quotes": [
     "Present in Coahuila, Guanajuato, Hidalgo, México, Nuevo León, Puebla, Tlaxcala, Veracruz. Under official control"
    ],

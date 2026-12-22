@@ -467,12 +467,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-22T14:46:10Z",
    "http_status": 200,
-   "payload_sha256": "36f1b088424def4ad91a14f7dff19fa524c3ce7aa9f50b086363f2a7facb97ab",
+   "payload_sha256": "cb6b8fb76734bb7b2c4f435d671beecfce3ef3915587d7fe16d498f5aba46d08",
    "quotes": [
     "Meydan Free Zone, Meydan Grandstand, 6th Floor, Meydan Rd, Nad Al Sheba 1, Dubai, UAE"
    ],
