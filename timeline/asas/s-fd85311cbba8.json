@@ -527,6 +527,23 @@
    "run_id": "20261221T160931Z",
    "sha256": "fd68e3707dcef2f24247fe15de5243235c909bf036292222dced8affe6ff552a",
    "status": "verified"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-22T14:46:10Z",
+   "http_status": 200,
+   "payload_sha256": "68fcfbd680380840d08e27a3616f9dfdeb8618cab6eae1981054fc68f3ccb6cc",
+   "quotes": [
+    "The full incorporation takes 3-4 weeks.",
+    "Please note the license will only be issued with an active lease.",
+    "The full incorporation takes 3"
+   ],
+   "ref": "asas/s-fd85311cbba8/2026-12-22T14:46:10Z",
+   "run_id": "20261222T143539Z",
+   "sha256": "fd68e3707dcef2f24247fe15de5243235c909bf036292222dced8affe6ff552a",
+   "status": "verified"
   }
  ],
  "source_id": "s-fd85311cbba8",

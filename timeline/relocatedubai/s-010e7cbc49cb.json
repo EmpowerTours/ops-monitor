@@ -558,6 +558,24 @@
    "run_id": "20261221T160931Z",
    "sha256": "e35d04554dfc744617f5024ab7c5c9b7c1a935a675e788c810fffc58d2c8b8d4",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": true,
+   "fetched_at": "2026-12-22T14:47:02Z",
+   "http_status": 200,
+   "payload_sha256": "ed7011b360a37494db0a57113649c4baff7b35a7f9c8dbe39d491a5a4f25c3c5",
+   "quotes": [
+    "From AED 5,750",
+    "Choose up to 5 business activities from over 2000 options",
+    "Investor Visa with Emirates ID AED 2,530",
+    "you can complete this process in just 45 minutes."
+   ],
+   "ref": "relocatedubai/s-010e7cbc49cb/2026-12-22T14:47:02Z",
+   "run_id": "20261222T143539Z",
+   "sha256": "bafb9401bafdd1cd20cf72008da4749054d7ae4ab63488fad75d9ffae2be7575",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-010e7cbc49cb",

@@ -595,6 +595,23 @@
    "run_id": "20261221T160931Z",
    "sha256": "0503c4c90efdd7afac773d31e7c91adfaf42e11175d23992955744203ff536fd",
    "status": "verified"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": null,
+   "fetched_at": "2026-12-22T14:51:51Z",
+   "http_status": 200,
+   "payload_sha256": "58cf631ddccbd2d6bdf4f5b23901857f931bb9e04b12c0793870b40cadf146fd",
+   "quotes": [
+    "de las consideradas en las fracciones arancelarias listadas en la fracción II del Anexo 10 de las Reglas Generales de Comercio Exterior vigentes",
+    "Estar inscrito y activo en el RFC.",
+    "Contar con e.firma vigente."
+   ],
+   "ref": "cosecha/s-dd09c5044dcd/2026-12-22T14:51:51Z",
+   "run_id": "20261222T143539Z",
+   "sha256": "",
+   "status": "unreachable"
   }
  ],
  "source_id": "s-dd09c5044dcd",

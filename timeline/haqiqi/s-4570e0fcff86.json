@@ -527,6 +527,23 @@
    "run_id": "20261221T160931Z",
    "sha256": "4edcfa9c342063fe1e108a57c525f04c349a423c99933323695bf5038c8c1491",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-22T14:46:09Z",
+   "http_status": 200,
+   "payload_sha256": "05346fba71debd39cfe3b4ab899fc42b307cc150c015203ab3e7ad82b9e71e94",
+   "quotes": [
+    "Check for the email ID from which you receive job offers. It should reflect the domain name of the organisation.",
+    "Do not pay. If the hiring company or the agency asks you for money to process the visa or medical test, it is not a genuine company.",
+    "Job seekers are not required to pay money to any recruitment agency as the onus to pay such fees lies with the employers."
+   ],
+   "ref": "haqiqi/s-4570e0fcff86/2026-12-22T14:46:09Z",
+   "run_id": "20261222T143539Z",
+   "sha256": "4edcfa9c342063fe1e108a57c525f04c349a423c99933323695bf5038c8c1491",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-4570e0fcff86",
