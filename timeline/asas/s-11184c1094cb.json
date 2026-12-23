@@ -347,12 +347,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-22T14:46:10Z",
    "http_status": 200,
-   "payload_sha256": "855a10e5fb2caa3133eafefddaf8fc25c956e37a006ca508248db59e378131dc",
+   "payload_sha256": "528acbedfac6c5baed36331f3ba0af95ed8ca20d01ff1c9817376fc7abeb2896",
    "quotes": [
     "Options typically include Limited Liability Company (LLC), branch of a foreign company, or freelancer permit, among others.",
     "Step 1, select your business activities: Choose from more than 2,500 activities, picking up to three groups that match how you actually work.",
@@ -370,12 +370,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-23T14:28:29Z",
    "http_status": 200,
-   "payload_sha256": "b9e5a1d29be5ff53d5135754cce767d2b426a69c4c35e346b633de1ac124cd5d",
+   "payload_sha256": "661f978688289b5d92f10a111c49b92ffefa50f45f292a1c4e8d7e03e2c3a115",
    "quotes": [
     "Options typically include Limited Liability Company (LLC), branch of a foreign company, or freelancer permit, among others.",
     "Step 1, select your business activities: Choose from more than 2,500 activities, picking up to three groups that match how you actually work.",

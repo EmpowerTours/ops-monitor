@@ -338,12 +338,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-23T14:27:44Z",
    "http_status": 200,
-   "payload_sha256": "b627b622566a4c46f358f8975532db4f04e263ea996ac4050f885cc06a6fdf43",
+   "payload_sha256": "2f8f7cb06e8d20240304df226921f07c7660ab030ccd83a14b6776b04e4497e4",
    "quotes": [
     "No, Colombians are exempt from visa requirements for stays up to 90 days.",
     "A passport valid for at least 6 months, a return ticket, and proof of accommodation."

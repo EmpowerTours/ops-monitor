@@ -158,12 +158,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-23T14:34:24Z",
    "http_status": 200,
-   "payload_sha256": "3cdb3f42fc708b21c3d907c95fa789598e6381a9cd94f8a92b1f2e4387038c46",
+   "payload_sha256": "166e25fd364a1b0d4f1f22cfd9b7ba0c2ad8d078f84814e4e93e357562b3ee7a",
    "quotes": [],
    "ref": "cosecha/s-4970e2824198/2026-12-23T14:34:24Z",
    "run_id": "20261223T141834Z",

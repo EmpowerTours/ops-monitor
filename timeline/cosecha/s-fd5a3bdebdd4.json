@@ -612,12 +612,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-23T14:34:24Z",
    "http_status": 200,
-   "payload_sha256": "4dd121404254a0908b0e48ede6821ea53fd5718f963233678617f4eb2ed981d1",
+   "payload_sha256": "7c7b0a4a03f3f3eb93bde58635446bab2faea5c395ff389378518d809f0dc2fe",
    "quotes": [
     "Obtención del certificado fitosanitario internacional para exportación",
     "Estimated cost MXN 717",

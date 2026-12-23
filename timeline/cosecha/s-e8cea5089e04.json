@@ -578,12 +578,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-23T14:34:24Z",
    "http_status": 200,
-   "payload_sha256": "2090feb597ad753c7fa4390b3003c74c7b1f6a3d0330b0e912ade81fa83d6b58",
+   "payload_sha256": "80ef7cfc96d221f28c9da17339a2077dbe4f08515f0bcd56c576fb8f63a1a5cf",
    "quotes": [
     "Items do not need label assessment",
     "ZAD Certification"
