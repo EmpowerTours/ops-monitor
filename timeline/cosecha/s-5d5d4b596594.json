@@ -576,6 +576,22 @@
    "run_id": "20261222T143539Z",
    "sha256": "faa49bc059caaaa3c5ac80b4f96386c363098fdd6f196daa22d9d936f412aef9",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-23T14:34:24Z",
+   "http_status": 200,
+   "payload_sha256": "0a4e1e96da773694257a29dada6fbb1e3bda0fd03ce9e2bb5e547f9cb8170000",
+   "quotes": [
+    "0409 - Natural honey",
+    "Health certificate from the country of origin"
+   ],
+   "ref": "cosecha/s-5d5d4b596594/2026-12-23T14:34:24Z",
+   "run_id": "20261223T141834Z",
+   "sha256": "faa49bc059caaaa3c5ac80b4f96386c363098fdd6f196daa22d9d936f412aef9",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-5d5d4b596594",
