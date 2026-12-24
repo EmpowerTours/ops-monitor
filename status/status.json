@@ -1,91 +1,91 @@
 {
   "apps": {
     "asas": {
-      "cert_days": 44,
+      "cert_days": 43,
       "down_since": null,
       "issue": null,
-      "ms": 463,
+      "ms": 497,
       "reasons": [],
       "since": "2026-11-19T04:56:36Z",
       "status": "up"
     },
     "cosecha": {
-      "cert_days": 45,
+      "cert_days": 44,
       "down_since": null,
       "issue": null,
-      "ms": 275,
+      "ms": 274,
       "reasons": [],
       "since": "2026-11-19T04:56:36Z",
       "status": "up"
     },
     "demo-studio": {
-      "cert_days": 55,
+      "cert_days": 54,
       "down_since": null,
       "issue": null,
-      "ms": 251,
+      "ms": 219,
       "reasons": [],
       "since": "2026-11-19T04:56:36Z",
       "status": "up"
     },
     "faez": {
-      "cert_days": 31,
+      "cert_days": 30,
       "down_since": null,
       "issue": null,
-      "ms": 320,
+      "ms": 267,
       "reasons": [],
       "since": "2026-11-19T04:56:36Z",
       "status": "up"
     },
     "haqiqi": {
-      "cert_days": 43,
+      "cert_days": 42,
       "down_since": null,
       "issue": null,
-      "ms": 355,
+      "ms": 267,
       "reasons": [],
       "since": "2026-11-19T04:56:36Z",
       "status": "up"
     },
     "hunt-dubai": {
+      "cert_days": 35,
+      "down_since": null,
+      "issue": null,
+      "ms": 265,
+      "reasons": [],
+      "since": "2026-11-19T04:56:36Z",
+      "status": "up"
+    },
+    "relocatedubai": {
       "cert_days": 36,
+      "down_since": null,
+      "issue": null,
+      "ms": 307,
+      "reasons": [],
+      "since": "2026-11-19T04:56:36Z",
+      "status": "up"
+    },
+    "sawweeli-hub": {
+      "cert_days": 50,
+      "down_since": null,
+      "issue": null,
+      "ms": 280,
+      "reasons": [],
+      "since": "2026-11-19T04:56:36Z",
+      "status": "up"
+    },
+    "sawweeli-trips": {
+      "cert_days": 75,
       "down_since": null,
       "issue": null,
       "ms": 273,
       "reasons": [],
       "since": "2026-11-19T04:56:36Z",
       "status": "up"
-    },
-    "relocatedubai": {
-      "cert_days": 37,
-      "down_since": null,
-      "issue": null,
-      "ms": 349,
-      "reasons": [],
-      "since": "2026-11-19T04:56:36Z",
-      "status": "up"
-    },
-    "sawweeli-hub": {
-      "cert_days": 51,
-      "down_since": null,
-      "issue": null,
-      "ms": 376,
-      "reasons": [],
-      "since": "2026-11-19T04:56:36Z",
-      "status": "up"
-    },
-    "sawweeli-trips": {
-      "cert_days": 76,
-      "down_since": null,
-      "issue": null,
-      "ms": 339,
-      "reasons": [],
-      "since": "2026-11-19T04:56:36Z",
-      "status": "up"
     }
   },
-  "last_summary": "2026-12-23",
+  "last_summary": "2026-12-24",
   "outages": [],
   "records_alerts": {},
   "spend_alerts": {},
-  "updated": "2026-12-23T16:59:29Z",
+  "updated": "2026-12-24T16:41:21Z",
   "watch_alerts": {}
 }
