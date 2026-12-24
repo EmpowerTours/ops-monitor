@@ -561,6 +561,23 @@
    "run_id": "20261223T141834Z",
    "sha256": "5b6cd83e8fe40dc657deee78a41d689d1b2ab0a655a3eec718b5b00ce74eec0f",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-24T14:32:08Z",
+   "http_status": 200,
+   "payload_sha256": "9acf6cb62c2253cf47a5d3548560ea14cec95de0e6dda601d85f1a9987862385",
+   "quotes": [
+    "Employment offers and contracts services",
+    "Job offer - عرض عمل",
+    "Search By Transaction Number"
+   ],
+   "ref": "faez/s-525859f37c69/2026-12-24T14:32:08Z",
+   "run_id": "20261224T141943Z",
+   "sha256": "5b6cd83e8fe40dc657deee78a41d689d1b2ab0a655a3eec718b5b00ce74eec0f",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-525859f37c69",

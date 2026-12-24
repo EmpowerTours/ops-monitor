@@ -592,6 +592,22 @@
    "run_id": "20261223T141834Z",
    "sha256": "d588dd332cef58744cb46ba5f0ef41f5d90882e1ad1235986676590d5d9e18cf",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": true,
+   "fetched_at": "2026-12-24T14:35:35Z",
+   "http_status": 200,
+   "payload_sha256": "87771a8ee5873bf31b5ceba5ba6ae378769b138f128777a851021760d9191960",
+   "quotes": [
+    "Labels must be in Arabic only or Arabic/English.",
+    "The minimum information requirements for the Arabic label or sticker are:"
+   ],
+   "ref": "cosecha/s-8a445c25616a/2026-12-24T14:35:35Z",
+   "run_id": "20261224T141943Z",
+   "sha256": "89b4abbfdbfc6d205ffd7e943e6bbfe7a50acc555e75871009b78999aa81fea7",
+   "status": "verified"
   }
  ],
  "source_id": "s-8a445c25616a",

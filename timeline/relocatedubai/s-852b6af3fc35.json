@@ -528,6 +528,22 @@
    "run_id": "20261223T141834Z",
    "sha256": "40eb4452634e12ce6d7efcb42945418aa2a47f4feda668792f8dff79d9954fa3",
    "status": "quote_missing"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-24T14:32:52Z",
+   "http_status": 200,
+   "payload_sha256": "c319fcb863f59eb262c60e3a18ffb2ba8cb27dd4a44c2f4b1ac080d0ac1a6584",
+   "quotes": [
+    "Media Package Starting from AED 5750",
+    "Standard Package Starting from AED 6875"
+   ],
+   "ref": "relocatedubai/s-852b6af3fc35/2026-12-24T14:32:52Z",
+   "run_id": "20261224T141943Z",
+   "sha256": "40eb4452634e12ce6d7efcb42945418aa2a47f4feda668792f8dff79d9954fa3",
+   "status": "quote_missing"
   }
  ],
  "source_id": "s-852b6af3fc35",

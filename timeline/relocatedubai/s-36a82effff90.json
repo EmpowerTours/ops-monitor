@@ -528,6 +528,22 @@
    "run_id": "20261223T141834Z",
    "sha256": "9286c4fd6caff84ff29670544cc30e0640f20918b7cf4e49da784de6484af687",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": true,
+   "fetched_at": "2026-12-24T14:32:52Z",
+   "http_status": 200,
+   "payload_sha256": "143d5bf2c9afc9d9b38b0c9024b3ef006cdb51d1d86f2874011d7e35b6eabcf6",
+   "quotes": [
+    "Provide evidence that he works for an entity outside the UAE and that the work is being done remotely.",
+    "Submit proof that he has a monthly income of no less than (3,500) US dollars or the equivalent in foreign currencies."
+   ],
+   "ref": "relocatedubai/s-36a82effff90/2026-12-24T14:32:52Z",
+   "run_id": "20261224T141943Z",
+   "sha256": "59ce92a724fb9d5bbdc8378e928a01fdfc095a1353d61acc1589119fa688c0f1",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-36a82effff90",
