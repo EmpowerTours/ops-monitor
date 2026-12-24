@@ -738,12 +738,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-23T14:29:40Z",
    "http_status": 200,
-   "payload_sha256": "798b7bd29968b8b84b6bea67e816526bcf69325166b46a2f26ae12f27f553d3e",
+   "payload_sha256": "0960e887e0c090e454dfe19544993220bab2649f166f20b728035170be3040ee",
    "quotes": [
     "A green residence permit allows an investor or partner in a commercial project to reside in the country for up to five years without needing a guarantor or employer.",
     "It is renewable under the same terms as when it was first issued.",
@@ -761,12 +761,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-24T14:32:52Z",
    "http_status": 200,
-   "payload_sha256": "49743fae297f4a061ef93be547e86aba970123a3ecd4d9aecec89ed3ca7309b1",
+   "payload_sha256": "fa7d7e1f32226725ff8a56017e088c11a9f7858b8793281a9db94f6f1ab21ab2",
    "quotes": [
     "A green residence permit allows an investor or partner in a commercial project to reside in the country for up to five years without needing a guarantor or employer.",
     "It is renewable under the same terms as when it was first issued.",

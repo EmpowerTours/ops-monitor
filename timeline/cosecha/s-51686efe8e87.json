@@ -542,12 +542,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-23T14:34:24Z",
    "http_status": 200,
-   "payload_sha256": "87282f2a75f00cd410728e4d4b90b771d21a5ddd8326339159a1c0279730d8d6",
+   "payload_sha256": "a2781c0cb8fd6b8807d3e0764801d1271857f3cd4fc29bbb2f9500d471f23d10",
    "quotes": [
     "Value Added Tax (VAT) was introduced across the UAE on 1st January 2018 at a standard rate of 5%."
    ],
@@ -557,12 +557,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-24T14:35:35Z",
    "http_status": 200,
-   "payload_sha256": "488e5c58879c5d4c8b061b4aa222cb4e50323964370524d06ed71cfb4cf8c14c",
+   "payload_sha256": "3e151cf03e9d15c8e517132ba4ca1eb729f1e15cd20b9bcae53e6b585f9d2281",
    "quotes": [
     "Value Added Tax (VAT) was introduced across the UAE on 1st January 2018 at a standard rate of 5%."
    ],

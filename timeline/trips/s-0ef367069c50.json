@@ -686,12 +686,12 @@
    "status": "unreachable"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": null,
    "fetched_at": "2026-12-24T14:30:31Z",
    "http_status": 0,
-   "payload_sha256": "9061ed6cdd947d2825666de576511d3cd673533f36c3d0669aa920210dd47692",
+   "payload_sha256": "323ee1fa4359b78d7d5286f183f0242a5ef6765382b7e21aa70eb08de53e668b",
    "quotes": [
     "Luxury Hotel Apartment 20.00",
     "Deluxe Hotel Apartment 15.00",

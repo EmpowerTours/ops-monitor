@@ -594,12 +594,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-24T14:35:35Z",
    "http_status": 200,
-   "payload_sha256": "ae28f28a057706b4ad13781dbfdce6f6915ddd9cca326b43edcf86f067219532",
+   "payload_sha256": "905cd8ff36bbc2d6d16f6c75bde2038c10c9c2308b65acee49c45ec7e85512d7",
    "quotes": [
     "0409 - Natural honey",
     "Health certificate from the country of origin"

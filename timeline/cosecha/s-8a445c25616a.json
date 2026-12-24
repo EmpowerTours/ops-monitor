@@ -578,12 +578,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-23T14:34:24Z",
    "http_status": 200,
-   "payload_sha256": "1fcaf77d291595dcf0830b9c86d9e2bcb7d315ca0124fb7f04a8352cc7058575",
+   "payload_sha256": "0a01dcf9f8eb92d40cb6e00750d2d1005a28a99af8a8d6e7d91d96542f5fc087",
    "quotes": [
     "Labels must be in Arabic only or Arabic/English.",
     "The minimum information requirements for the Arabic label or sticker are:"
@@ -594,12 +594,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-24T14:35:35Z",
    "http_status": 200,
-   "payload_sha256": "87771a8ee5873bf31b5ceba5ba6ae378769b138f128777a851021760d9191960",
+   "payload_sha256": "63aff513bc60befdda774af4a3da445790dee70a8fb20683c7a1ca3bbeff6c04",
    "quotes": [
     "Labels must be in Arabic only or Arabic/English.",
     "The minimum information requirements for the Arabic label or sticker are:"

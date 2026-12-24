@@ -530,12 +530,12 @@
    "status": "unreachable"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-24T14:32:52Z",
    "http_status": 200,
-   "payload_sha256": "517111a71e25e87bae924dbdb3662112105760ee765a7cc548b69fa11bb4b1b7",
+   "payload_sha256": "c1dea59ebbec06898c598ecf2244dfbb5674a19bcb328945fd837af642016c3a",
    "quotes": [
     "The marriage contract is certified.",
     "In addition to housing, the resident's salary must be AED4,000 or AED3,000"
