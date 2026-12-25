@@ -546,12 +546,12 @@
    "status": "quote_missing"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-25T14:29:38Z",
    "http_status": 200,
-   "payload_sha256": "5b98f7ca4f7aad982fee2bf9d9614a655777c9f448ed1d6f361b442274ccf849",
+   "payload_sha256": "10a2cf231c41925d97062b1a8da69d62851da8ffd1ad9d76505b95bfbed25916",
    "quotes": [
     "Media Package Starting from AED 5750",
     "Standard Package Starting from AED 6875"

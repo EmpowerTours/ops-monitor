@@ -515,12 +515,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-18T13:35:14Z",
    "http_status": 200,
-   "payload_sha256": "dfb912ddee601c25ee4f44253b096c1b33d1c1bc5f23790d4e0595db10af5acb",
+   "payload_sha256": "226740cfeb1940da2e473e230cf0b110a750e7104c3f8cae3043c37db1e7a299",
    "quotes": [
     "DLD Customers can scan the QR code on each real estate advertisement to get a glimpse of the property's authorised details and establish if it has been sold or rented."
    ],
@@ -534,12 +534,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-19T12:55:51Z",
    "http_status": 200,
-   "payload_sha256": "fa055104b4703abc0a88283108762cd63583245ddf5c97d638a8445be6f3e16a",
+   "payload_sha256": "6433926537bd75f7bd19c835be69f426fcb3e547ea4340ca5bfeca16c748bfff",
    "quotes": [
     "DLD Customers can scan the QR code on each real estate advertisement to get a glimpse of the property's authorised details and establish if it has been sold or rented."
    ],
@@ -553,12 +553,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-20T13:03:53Z",
    "http_status": 200,
-   "payload_sha256": "85ec02cee502c85ee252141485b0a74c0be56e9deef49604bf39b0bdd019a250",
+   "payload_sha256": "0e0e19e1871ea60d5366b45199323250121b599357a16e064368201a0391873a",
    "quotes": [
     "DLD Customers can scan the QR code on each real estate advertisement to get a glimpse of the property's authorised details and establish if it has been sold or rented."
    ],
@@ -572,12 +572,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-21T16:20:57Z",
    "http_status": 200,
-   "payload_sha256": "786823496dbafeee3471f6f9296fd144678ce88a502bfa2ff7a60aaa924dcfce",
+   "payload_sha256": "f51bd62650dcdfb58cc830c5b56596832e15e68fb530ea756b3fd418db7ac34a",
    "quotes": [
     "DLD Customers can scan the QR code on each real estate advertisement to get a glimpse of the property's authorised details and establish if it has been sold or rented."
    ],
@@ -591,12 +591,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-22T14:47:02Z",
    "http_status": 200,
-   "payload_sha256": "a5c8a4e1e3af66829cc8237bc4858476ae85691277c2e4a4873f848b71aa3fab",
+   "payload_sha256": "c17f69310cee6545d81fc414c59dc10f409c347552da908b6faea9dcfe8933d2",
    "quotes": [
     "DLD Customers can scan the QR code on each real estate advertisement to get a glimpse of the property's authorised details and establish if it has been sold or rented."
    ],
@@ -610,12 +610,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-23T14:29:40Z",
    "http_status": 200,
-   "payload_sha256": "633d2a9c610aa6a7d36d412fa8a0560b7a94a7c7df748e2e0f29bccaaabcce9e",
+   "payload_sha256": "bd04d69a9f202fe56f846f101a4cd36e6c17cebcf09fd9c1b6e17f2b24bc070c",
    "quotes": [
     "DLD Customers can scan the QR code on each real estate advertisement to get a glimpse of the property's authorised details and establish if it has been sold or rented."
    ],
@@ -629,12 +629,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-24T14:32:52Z",
    "http_status": 200,
-   "payload_sha256": "6545f60e16c086372f110ca8884cd8a36763521d9a16833fc78871a384a96ce2",
+   "payload_sha256": "8c08718125e8207053b77802a6195613dea9dc44d56e919c4bbe99791fb5430f",
    "quotes": [
     "DLD Customers can scan the QR code on each real estate advertisement to get a glimpse of the property's authorised details and establish if it has been sold or rented."
    ],
@@ -648,12 +648,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": null,
    "fetched_at": "2026-12-25T14:29:38Z",
    "http_status": 403,
-   "payload_sha256": "0266aafd7d42c386892a9fb69f4b40bf5b8504f60475916c9c204c5abadd03ee",
+   "payload_sha256": "8c1834ed14542806741d9c645e82cc9edb0f8fe075f3e3c66d4af0eda0abce91",
    "quotes": [
     "DLD Customers can scan the QR code on each real estate advertisement to get a glimpse of the property's authorised details and establish if it has been sold or rented."
    ],

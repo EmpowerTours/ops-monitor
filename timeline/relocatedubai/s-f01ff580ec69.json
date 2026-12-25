@@ -648,12 +648,12 @@
    "status": "unreachable"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": null,
    "fetched_at": "2026-12-25T14:29:38Z",
    "http_status": 0,
-   "payload_sha256": "e3c4c1989233a5a6f1262b1b2b70b2f20defd517098f5d51e6b45df73f182e70",
+   "payload_sha256": "c9bfbc79533ff29cc1b2cb1e5d4d2abc2c0f9a312427a67ec72dd4cd55c44cea",
    "quotes": [
     "This service enables parties to review the rental case history of the other party within the Rental Disputes Center system prior to drawing a lease contract."
    ],

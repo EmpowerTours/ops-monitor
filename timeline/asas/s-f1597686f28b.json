@@ -466,12 +466,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-23T14:28:29Z",
    "http_status": 200,
-   "payload_sha256": "d335d2989d2d3fbf76ced150dde9bf311129d9c1da11a5a09296c6bf6542f84e",
+   "payload_sha256": "180877da082d9a5fc0bc3b22d3d6aa9adb683f390551fca1722ef95ae9d7d5cd",
    "quotes": [
     "If you later want one, the company needs an establishment card to open its immigration file.",
     "Reported timelines commonly run from two to six weeks after the license is issued.",
@@ -495,12 +495,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-24T14:32:02Z",
    "http_status": 200,
-   "payload_sha256": "e8b5370e82eca1b6a7bce85ae371d0a414590d80b11fd1b16eab5e19458a3cd2",
+   "payload_sha256": "c51d72d6dac498fa5dc7e49e534273a57c849daae3239f4e84c81000739c9f92",
    "quotes": [
     "If you later want one, the company needs an establishment card to open its immigration file.",
     "Reported timelines commonly run from two to six weeks after the license is issued.",
@@ -524,12 +524,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-25T14:28:39Z",
    "http_status": 200,
-   "payload_sha256": "27b21addf75ed8ca682b486dd4030734fc0e69c765dfe289c0826ce732160082",
+   "payload_sha256": "939bc846c9c5f454b33521e83193e5234b00cfb31b107eb5ad051bce0d54146d",
    "quotes": [
     "If you later want one, the company needs an establishment card to open its immigration file.",
     "Reported timelines commonly run from two to six weeks after the license is issued.",

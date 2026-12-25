@@ -926,12 +926,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-24T14:32:52Z",
    "http_status": 200,
-   "payload_sha256": "625bb78d7bf86aa906096e93b0b3320db802c0725983fcd430c88163ae860db1",
+   "payload_sha256": "68891fcc641bd07b7b9f41e26b25c7081085b7f832f07858e1fa219962584f2f",
    "quotes": [
     "The residence permit is valid for 10 years and can be extended if the same conditions are met.",
     "The applicant must own a property or a group of properties with a total value of no less than AED 2 million.",
@@ -954,12 +954,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-25T14:29:38Z",
    "http_status": 200,
-   "payload_sha256": "a529e9887f16fb96ebba49b2c0f36b513a81aea8745cfd5b59affc0d0f2a70d7",
+   "payload_sha256": "088f95ce0b53c4b1395fa6cc8b705a372aeb3af50352c7d45e546b8578a0498b",
    "quotes": [
     "The residence permit is valid for 10 years and can be extended if the same conditions are met.",
     "The applicant must own a property or a group of properties with a total value of no less than AED 2 million.",

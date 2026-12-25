@@ -332,12 +332,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-25T14:32:10Z",
    "http_status": 200,
-   "payload_sha256": "fd60409d8d80ce34aa758e3a8f7017aeed9d6f4038fe53771f6e7a4f1c2c5a44",
+   "payload_sha256": "debe9932bda01b20ef9535928a5700cbbe0beba268a76acec153f6394b0ece10",
    "quotes": [
     "Dudas e información a atencionciudadana@senasica.gob.mx"
    ],

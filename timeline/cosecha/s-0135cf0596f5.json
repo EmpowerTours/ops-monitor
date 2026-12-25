@@ -158,12 +158,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: HTTP 401",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-23T14:34:24Z",
    "http_status": 200,
-   "payload_sha256": "0a84758e30442eb637e812f5514f959d77a4c0752a123d562c98e535d92a1145",
+   "payload_sha256": "f9acf6efaebb9f3fd3346d755d3079e26ac3841f4b2f835d13150e333a271c93",
    "quotes": [],
    "ref": "cosecha/s-0135cf0596f5/2026-12-23T14:34:24Z",
    "run_id": "20261223T141834Z",
