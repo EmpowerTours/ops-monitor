@@ -288,6 +288,22 @@
    "run_id": "20261224T141943Z",
    "sha256": "cd81231e3a981afca51b4fd751bc68d51aa08d87e41c7e2538f7e45be4a141f8",
    "status": "verified"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": true,
+   "fetched_at": "2026-12-25T14:28:39Z",
+   "http_status": 200,
+   "payload_sha256": "b6d3084b1dbf3e600e37db91dc76e6b009116587cb4308badf37ea531818108d",
+   "quotes": [
+    "No. This activity is research and consultancy on AI. Designing and building the AI software itself is computer programming, classified as a separate activity.",
+    "7020.99 - Innovation & Artificial Intelligence Research & Consultancies"
+   ],
+   "ref": "asas/s-d50f381c7596/2026-12-25T14:28:39Z",
+   "run_id": "20261225T141617Z",
+   "sha256": "4b6f8ef6b0e52252583d9c7eb84952aad808df4cceac162e8ade45e45631916f",
+   "status": "verified"
   }
  ],
  "source_id": "s-d50f381c7596",
