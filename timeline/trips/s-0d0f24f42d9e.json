@@ -686,12 +686,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-26T13:51:06Z",
    "http_status": 200,
-   "payload_sha256": "a11ee05da9363158866b44138351728d79a8165177051a2ca0cf60bc52c4fab3",
+   "payload_sha256": "92b6e6d33f751e4666fa6ac445528e518c7bcc8444a6bc0f567c59c55345e701",
    "quotes": [
     "Universal link: https://m.uber.com/looking",
     "Encoded pickup Location JSON object.",

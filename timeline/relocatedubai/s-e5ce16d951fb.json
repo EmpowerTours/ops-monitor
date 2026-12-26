@@ -737,12 +737,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-26T13:52:19Z",
    "http_status": 200,
-   "payload_sha256": "f4104df79a0b7cb32cf1de37371c2da4fae2244f27e0ab86772ecd4e86452bcd",
+   "payload_sha256": "95f33307be8a8c13b1293e1c0ee24e0c592bc94ac3db13efae607e9e1c06cf2d",
    "quotes": [
     "Basic Package AED 6,000",
     "Lite Package AED 12,000",

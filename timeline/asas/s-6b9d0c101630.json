@@ -527,12 +527,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-26T13:51:38Z",
    "http_status": 200,
-   "payload_sha256": "97e187bbc061272e0c168747bed8b930211ff5af11c1532e5a190710f97afb87",
+   "payload_sha256": "d3d910aedf8c6a6eadccb10a0b8113a3ccc99bc30e1a9feb830c233ee8d19834",
    "quotes": [
     "Activity 4721.81 covers the trading of honey and apiary accessories"
    ],

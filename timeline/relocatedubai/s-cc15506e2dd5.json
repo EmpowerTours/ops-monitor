@@ -527,12 +527,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-26T13:52:19Z",
    "http_status": 200,
-   "payload_sha256": "a6204e4d1949331ff147721f8a44e332a4e8145ffa9f979de430be74c27822b3",
+   "payload_sha256": "35f65225a40272df4c9265455c697a9a0531218bb62564ef27d41326de00a1d8",
    "quotes": [
     "The Index Rate (IR) band is set at AED 550 - 750/- per member per year plus VAT"
    ],

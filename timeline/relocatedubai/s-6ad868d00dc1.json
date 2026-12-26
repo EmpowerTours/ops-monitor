@@ -546,12 +546,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-25T14:29:38Z",
    "http_status": 200,
-   "payload_sha256": "ee6fc59d9d2e23f4d663ea3e1eb43179dd28843802ab116f2978f3d5e6080a03",
+   "payload_sha256": "2938bfe561a70debb9c7543c2aff5623deef6307c6bb2feaa0aa958f200991ba",
    "quotes": [
     "The marriage contract is certified.",
     "In addition to housing, the resident's salary must be AED4,000 or AED3,000"
@@ -562,12 +562,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-26T13:52:19Z",
    "http_status": 200,
-   "payload_sha256": "ffbeec5527d4deee2793ccd005b2ea8ce9512ff2e1f1edf77b58f2a665e8cb70",
+   "payload_sha256": "42de626f74e4b49adbcbdf569acd3079c120dc3a276c8919f6c5de3b7b477827",
    "quotes": [
     "The marriage contract is certified.",
     "In addition to housing, the resident's salary must be AED4,000 or AED3,000"

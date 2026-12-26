@@ -704,12 +704,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-26T13:57:10Z",
    "http_status": 200,
-   "payload_sha256": "a463fc50524c3e63d724a4c400223abbacc065304ae6b62c81ab828e97b73510",
+   "payload_sha256": "1c1f552dc731b3029746720365654b257fba9ea2d951bccbd9eab3425c173e7b",
    "quotes": [
     "Citrus x aurantium var. paradisi (CIDPA)",
     "Psidium guajava (PSIGU)",

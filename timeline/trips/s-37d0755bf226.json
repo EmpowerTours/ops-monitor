@@ -362,12 +362,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-26T13:51:06Z",
    "http_status": 200,
-   "payload_sha256": "cdb0bac8cb092ab802732e0cee0fad79a6421389dfa1fcc8c6e28871649b13ba",
+   "payload_sha256": "4cf12a17a477b6828d46481e0a9633e09aba8aa6ac2f7df5d49fc5df4b8e7d8b",
    "quotes": [
     "Citizens from Ecuador and Bolivia need a visa to visit the UAE."
    ],
