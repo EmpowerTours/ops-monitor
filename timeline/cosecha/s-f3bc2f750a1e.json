@@ -585,6 +585,21 @@
    "run_id": "20261225T141617Z",
    "sha256": "2965004d0c47529738c256c5c806c87973598995a9e176d8d117d98bd9fbefce",
    "status": "quote_missing"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-26T13:57:10Z",
+   "http_status": 200,
+   "payload_sha256": "8c720ebc6d0c9fb91eb3c5474ca752e9e459437f0a31937b08cb1c6d2784cb31",
+   "quotes": [
+    "120799 - Oil seeds and oleaginous fruits; n.e.c. in heading no. 1207, whether or not broken"
+   ],
+   "ref": "cosecha/s-f3bc2f750a1e/2026-12-26T13:57:10Z",
+   "run_id": "20261226T134118Z",
+   "sha256": "2965004d0c47529738c256c5c806c87973598995a9e176d8d117d98bd9fbefce",
+   "status": "quote_missing"
   }
  ],
  "source_id": "s-f3bc2f750a1e",
