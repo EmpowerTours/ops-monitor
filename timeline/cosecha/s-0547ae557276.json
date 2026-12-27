@@ -758,12 +758,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-27T14:12:41Z",
    "http_status": 200,
-   "payload_sha256": "627942e5aa4ecb2e5d601bf864d4458511418207af94aacf984976739c85df60",
+   "payload_sha256": "209e51bdf4612147a68fbb619dba6efed9e6f30d3275239017643c8d0409873d",
    "quotes": [
     "Attesting commercial invoices and certificates of origin through the eDAS System",
     "mandatory for goods imported into the UAE valued at Dh10,000 and above, effective from February 1, 2023",

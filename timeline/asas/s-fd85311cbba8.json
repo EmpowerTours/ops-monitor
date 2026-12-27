@@ -614,12 +614,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-27T14:07:54Z",
    "http_status": 200,
-   "payload_sha256": "41ec0ee704ccbec86cc2f30133083004ff90f7a3fee05688e12e1ad6d24ad1e0",
+   "payload_sha256": "cf630b4b9c9fcd5370224b69940a5c09308300428fc8fe8ddc65191ea5cdecba",
    "quotes": [
     "The full incorporation takes 3-4 weeks.",
     "Please note the license will only be issued with an active lease.",

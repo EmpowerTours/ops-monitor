@@ -875,12 +875,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-27T14:12:41Z",
    "http_status": 200,
-   "payload_sha256": "76eac21e370320ecdb91374944a6e9ab9bb972fc9ccfd54585aede24d7e08671",
+   "payload_sha256": "7efc9bfa2ea0085a545430fd661418838cda8798435b69bd6a55b94fbc45afbb",
    "quotes": [
     "You will receive the payment receipt and the attestation on the data of your invoice or Certificate of Origin (COO)",
     "150 per invoice/COO",

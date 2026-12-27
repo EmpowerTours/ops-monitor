@@ -562,12 +562,12 @@
    "status": "unreachable"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-26T13:51:44Z",
    "http_status": 200,
-   "payload_sha256": "294c6aedac6cb98f9c28b8725113944a9ec69f21e9cc1d7ad2f91a934171d147",
+   "payload_sha256": "ab9a645b464c36cf9740b3fc8b6232b165c9ca55523e1e6739584636293b47c0",
    "quotes": [
     "Home / Contact",
     "Contact Customer Service"
@@ -578,12 +578,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-27T14:08:45Z",
    "http_status": 200,
-   "payload_sha256": "5b08f400b481332e9fa09070a204db43ba82d3996d69af95255edb077fb67713",
+   "payload_sha256": "cb915e8743bcb841a45761ad969d05402571b85d50030d357e718dfeaf68de76",
    "quotes": [
     "Home / Contact",
     "Contact Customer Service"

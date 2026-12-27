@@ -867,12 +867,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-27T14:12:41Z",
    "http_status": 200,
-   "payload_sha256": "27061a6251746f6845c453e80b131a8ba0ec8ec7b3ab38799e66df8be4aaa35d",
+   "payload_sha256": "48e24abc89df11c5b999e0e66276608acb8f6bf0a40dafea7ffd4583bbbe574d",
    "quotes": [
     "Fee Type : FederalRelease a consignment of agricultural products referred to the Ministry 200",
     "The time to obtain the service : 1 working day",

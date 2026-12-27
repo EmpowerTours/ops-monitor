@@ -587,12 +587,12 @@
    "status": "unreachable"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": null,
    "fetched_at": "2026-12-27T14:07:35Z",
    "http_status": 0,
-   "payload_sha256": "2bfba1c4559ecb98c33bd27b764ae09c275d6fdd911d6dd402030db28831da4e",
+   "payload_sha256": "983f49e13c73a9d3043ef3319c9b555585387de45961af198f0c779f014751a9",
    "quotes": [
     "حقوق النسخ مؤسسة حكومة دبي الذكية"
    ],

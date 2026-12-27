@@ -546,12 +546,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-27T14:08:45Z",
    "http_status": 200,
-   "payload_sha256": "1743ce147e4b8ad1dfe8c93b376ed3bc344f992fd4ca122c1211e1f30d5ca3e8",
+   "payload_sha256": "b057be9f88bbc19f776d513e25fca3f5c47fd899a5b8c967332be699b2ef5fe6",
    "quotes": [
     "eSupply is the official Procurement Portal for Dubai Government Tenders.",
     "online bidding tenders/RFX's published by over 40 major Dubai Government entities"

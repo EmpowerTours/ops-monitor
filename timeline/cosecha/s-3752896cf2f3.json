@@ -557,12 +557,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-24T14:35:35Z",
    "http_status": 200,
-   "payload_sha256": "9de509025da92700e733ebd952753716dc49959a846f10499f0a805eb7a8459c",
+   "payload_sha256": "38105318ea123df34bd4b01a875238c60a67e6d2f13b9df772feb00db295b583",
    "quotes": [
     "Apply to Register and Assess a Food Item"
    ],
@@ -572,12 +572,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-25T14:32:10Z",
    "http_status": 200,
-   "payload_sha256": "b77c5302de7e27a3f6b0d8d459a9801224d4eef7e73dd37d169ca9a5d4733900",
+   "payload_sha256": "6c8e171350986a5f6b3d34187d3a7877723ab43bf01c126e75ffcbf163032c5b",
    "quotes": [
     "Apply to Register and Assess a Food Item"
    ],
@@ -587,12 +587,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-26T13:57:10Z",
    "http_status": 200,
-   "payload_sha256": "9e276a18efe34474a64fd50801840c339bb3abb6ac126c296e475e614b879a3c",
+   "payload_sha256": "12445a01e2ebd4f014797edbf89f9d2c0dbd19d332f434459f1d06f9ba6170fa",
    "quotes": [
     "Apply to Register and Assess a Food Item"
    ],
@@ -602,12 +602,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": null,
    "fetched_at": "2026-12-27T14:12:41Z",
    "http_status": 403,
-   "payload_sha256": "01e3bbc6c17d114f32e53d1018e63055b58a553d365083cdb2ddf8324c0751f5",
+   "payload_sha256": "b2cd2e260cbf2f76f7a2286a5227e061549b1140699d6b27053e087f2db7d7ec",
    "quotes": [
     "Apply to Register and Assess a Food Item"
    ],
