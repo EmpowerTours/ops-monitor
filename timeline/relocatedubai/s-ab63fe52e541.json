@@ -684,6 +684,25 @@
    "sha256": "",
    "sha256_ar": "",
    "status": "unreachable"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": null,
+   "fetched_at": "2026-12-27T14:11:43Z",
+   "http_status": 403,
+   "payload_sha256": "33d4d4801c9d9b56b56b2feacacb6fc65e349bab44bb1c9dae0df0359b3fc058",
+   "quotes": [
+    "This service allows customers to verify the validity of the Certificate of Title / Title deed issued by the Land Department."
+   ],
+   "quotes_ar": [
+    "تتيح هذه الخدمة للمتعاملين التحقق من صحة شهادة الملكية الصادرة من دائرة الأراضي والاملاك."
+   ],
+   "ref": "relocatedubai/s-ab63fe52e541/2026-12-27T14:11:43Z",
+   "run_id": "20261227T135635Z",
+   "sha256": "",
+   "sha256_ar": "",
+   "status": "unreachable"
   }
  ],
  "source_id": "s-ab63fe52e541",

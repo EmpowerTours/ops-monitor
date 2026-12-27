@@ -640,6 +640,22 @@
    "run_id": "20261226T134118Z",
    "sha256": "14433364e71a3ee32a4f54b77ef31de75e851c0bb25cbbd906d47f180b868005",
    "status": "verified"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-27T14:12:41Z",
+   "http_status": 200,
+   "payload_sha256": "83c51a32d4d9c5ab9e529d694e4425d0c81c134527a245c03d310d6cbcdf72c0",
+   "quotes": [
+    "Items do not need label assessment",
+    "ZAD Certification"
+   ],
+   "ref": "cosecha/s-e8cea5089e04/2026-12-27T14:12:41Z",
+   "run_id": "20261227T135635Z",
+   "sha256": "14433364e71a3ee32a4f54b77ef31de75e851c0bb25cbbd906d47f180b868005",
+   "status": "verified"
   }
  ],
  "source_id": "s-e8cea5089e04",

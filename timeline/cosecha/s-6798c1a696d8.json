@@ -360,6 +360,21 @@
    "run_id": "20261226T134118Z",
    "sha256": "56949d96f2161e97fcd0da7b78c3a887fb4d9d272e95c15e62d7ed067259167d",
    "status": "verified"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": null,
+   "fetched_at": "2026-12-27T14:12:41Z",
+   "http_status": 403,
+   "payload_sha256": "9349daa7286af8245940f4d4e1d65d1a68a856a631e57cc87f0752a73f6b507a",
+   "quotes": [
+    "Helpline: 800900. International +971 42246666 Email info@dm.gov.ae"
+   ],
+   "ref": "cosecha/s-6798c1a696d8/2026-12-27T14:12:41Z",
+   "run_id": "20261227T135635Z",
+   "sha256": "",
+   "status": "unreachable"
   }
  ],
  "source_id": "s-6798c1a696d8",

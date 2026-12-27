@@ -600,6 +600,21 @@
    "run_id": "20261226T134118Z",
    "sha256": "7684fcde7267ae45c0acc869caff0114ed94ee6b5baac6ddfbd3c8b8ecf8b10b",
    "status": "verified"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-27T14:12:41Z",
+   "http_status": 200,
+   "payload_sha256": "4ab34aea95b63a142acb3fcebe747a181c7d86a7258b9db05d6b26da24fc46c1",
+   "quotes": [
+    "del Apartado B del Anexo 10 de las Reglas Generales de Comercio"
+   ],
+   "ref": "cosecha/s-d03572c45279/2026-12-27T14:12:41Z",
+   "run_id": "20261227T135635Z",
+   "sha256": "7684fcde7267ae45c0acc869caff0114ed94ee6b5baac6ddfbd3c8b8ecf8b10b",
+   "status": "verified"
   }
  ],
  "source_id": "s-d03572c45279",
