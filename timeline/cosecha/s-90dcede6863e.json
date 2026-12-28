@@ -602,12 +602,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-27T14:12:41Z",
    "http_status": 200,
-   "payload_sha256": "b95d79f9ebaa23c016217b3e0dfcf8e3d0ab6222b273ad06b95a5631e12e77e9",
+   "payload_sha256": "21618b40eff6970638ee90ed2340d429b24baa10ae544695a49c78c08f6b9504",
    "quotes": [
     "Centros de Apoyo al Desarrollo Rural (CADER) de Tecpan y Coyuca de Catalán"
    ],
@@ -617,12 +617,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-28T17:29:04Z",
    "http_status": 200,
-   "payload_sha256": "8be3e9738f1719b5acd2c9daa11c36b23d8b440b74db690d892533092345ad6c",
+   "payload_sha256": "bee227459a0f16db2225a2f22ca58cf54cce6668135a0f89a7cca0a804a3729a",
    "quotes": [
     "Centros de Apoyo al Desarrollo Rural (CADER) de Tecpan y Coyuca de Catalán"
    ],

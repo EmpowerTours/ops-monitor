@@ -512,12 +512,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-25T14:29:38Z",
    "http_status": 200,
-   "payload_sha256": "0a13cfd8cab343e6d8ff02a3f0f50b3283d1fb0ba015c570726944260ad379f1",
+   "payload_sha256": "599e5e0a5e0fa117bb47a0ed89a0d5b68ccfce230563ade1fbec01839012cc68",
    "quotes": [
     "2BR (split AC) AED 550 to 900 AED 750 to 1,200 AED 1,400 to 2,200 AED 900 to 1,600"
    ],
@@ -527,12 +527,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-26T13:52:19Z",
    "http_status": 200,
-   "payload_sha256": "a112d507c3d169803eaf648adfd8e585ba0570e8cfc91163bfb90b61f6e9fbd9",
+   "payload_sha256": "585bb5291fb96cc39ba44c07aa29db1bb5ea05588e138b725d8c0d68df7484eb",
    "quotes": [
     "2BR (split AC) AED 550 to 900 AED 750 to 1,200 AED 1,400 to 2,200 AED 900 to 1,600"
    ],
@@ -542,12 +542,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-27T14:11:43Z",
    "http_status": 200,
-   "payload_sha256": "379937ce0297c1c811b0fe55df3f23502fcff681a974afc18745c30b2a581415",
+   "payload_sha256": "a4fd5e85f61aa1b16f12101c6fd04137581c7d75c9131b956aefb140c041c0d6",
    "quotes": [
     "2BR (split AC) AED 550 to 900 AED 750 to 1,200 AED 1,400 to 2,200 AED 900 to 1,600"
    ],
@@ -557,12 +557,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-28T17:24:47Z",
    "http_status": 200,
-   "payload_sha256": "7b0edacaf775ad6071087e1a728312e5f094cc4d7034a0737dbef631e79ddde8",
+   "payload_sha256": "97d8db9c7cda308d5790d0812706f5ccd50cd47771f111bcafb90651c7d0b5e4",
    "quotes": [
     "2BR (split AC) AED 550 to 900 AED 750 to 1,200 AED 1,400 to 2,200 AED 900 to 1,600"
    ],

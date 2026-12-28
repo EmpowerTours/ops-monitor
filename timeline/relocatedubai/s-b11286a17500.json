@@ -546,12 +546,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-25T14:29:38Z",
    "http_status": 200,
-   "payload_sha256": "0be75305981d8542a1fca1b4653c1f036e8d9d6bb152893dacdcf2a5e63f2850",
+   "payload_sha256": "d3c86f370ca79651d35955f41f525de4aa9fd772f4a31e7fa993a596b2d56084",
    "quotes": [
     "Single 250 to 450 62 to 112 1,000 to 1,800",
     "Couple 350 to 650 87 to 162 1,400 to 2,600"
@@ -562,12 +562,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-26T13:52:19Z",
    "http_status": 200,
-   "payload_sha256": "186e7f58525c3fafc760e5d7ec37cfbe354f72351f537c56bacdb19102a50926",
+   "payload_sha256": "7e331277d5e1661f113730542ee0c0aa2941fbc0ce95f9d0e1884a6fb7397e0f",
    "quotes": [
     "Single 250 to 450 62 to 112 1,000 to 1,800",
     "Couple 350 to 650 87 to 162 1,400 to 2,600"
@@ -578,12 +578,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-27T14:11:43Z",
    "http_status": 200,
-   "payload_sha256": "14a53f468d37ec76cfead3c9618e91b380ae608f8ef84dad683b96a4a8c58461",
+   "payload_sha256": "8447c04a2e40f4561405566d9798792e55d90ae00624bcbb9364106e9759132f",
    "quotes": [
     "Single 250 to 450 62 to 112 1,000 to 1,800",
     "Couple 350 to 650 87 to 162 1,400 to 2,600"
@@ -594,12 +594,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-28T17:24:47Z",
    "http_status": 200,
-   "payload_sha256": "8f4537a7225e41cf364433657676b39f1851d7478e2a132294b0ca9de861b8bc",
+   "payload_sha256": "55d913847298e892bf1819d365c3a833c341b5e1d660b9608f0e6e2984651bc9",
    "quotes": [
     "Single 250 to 450 62 to 112 1,000 to 1,800",
     "Couple 350 to 650 87 to 162 1,400 to 2,600"

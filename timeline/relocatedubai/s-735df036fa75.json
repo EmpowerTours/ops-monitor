@@ -557,12 +557,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-28T17:24:47Z",
    "http_status": 200,
-   "payload_sha256": "8f0a97b3d753f77d75d8ae037ac3337a1bb2578e540dfe6214f3979ed72fae27",
+   "payload_sha256": "8b2659fdf077651ed606a8c0590a1b0d0729fa5be667a7e940828ba82072f247",
    "quotes": [
     "DSBH redefines company formation by combining same-day licensing"
    ],

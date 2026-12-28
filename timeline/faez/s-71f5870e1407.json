@@ -527,12 +527,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-28T17:24:13Z",
    "http_status": 200,
-   "payload_sha256": "687133f9f74075c3b7b2724e169606eee69b57950f08d01d72215f50f5cef7be",
+   "payload_sha256": "fbc4fb6d0e0171085f4140397024025c7bc3f0b8fc51afc396b74c9d00865a55",
    "quotes": [
     "https://www.difc.com/business/public-register"
    ],
