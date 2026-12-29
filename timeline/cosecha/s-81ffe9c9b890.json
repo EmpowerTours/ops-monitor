@@ -509,12 +509,12 @@
    "status": "no_quotes"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-26T13:57:10Z",
    "http_status": 200,
-   "payload_sha256": "cf69cb4480af8e583e57704c2751fa6144300f24af909efa329add83ae28d5d6",
+   "payload_sha256": "c7c705bd6af67321492593192f9df6c075980605bab981ecf06e548714a0c95b",
    "quotes": [],
    "ref": "cosecha/s-81ffe9c9b890/2026-12-26T13:57:10Z",
    "run_id": "20261226T134118Z",
@@ -522,12 +522,12 @@
    "status": "no_quotes"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-27T14:12:41Z",
    "http_status": 200,
-   "payload_sha256": "7708eb860fe099fae66270d29f08cdcc95e90bf6e4f91358b4a99c7597428121",
+   "payload_sha256": "7bdd285becd17fc0dc7d807d9b73652661f0757be99c1068f3d64b4fc768b834",
    "quotes": [],
    "ref": "cosecha/s-81ffe9c9b890/2026-12-27T14:12:41Z",
    "run_id": "20261227T135635Z",
@@ -535,12 +535,12 @@
    "status": "no_quotes"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-28T17:29:04Z",
    "http_status": 200,
-   "payload_sha256": "9471900195d1d63b35339aca07a987e391c7da4de6c350a38143c6dd4177afc1",
+   "payload_sha256": "a6de9e3189715ccb29ab80fdb1b350b434b57522ab4cc4b72669ea4c558c24e5",
    "quotes": [],
    "ref": "cosecha/s-81ffe9c9b890/2026-12-28T17:29:04Z",
    "run_id": "20261228T171312Z",
@@ -548,12 +548,12 @@
    "status": "no_quotes"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-29T15:41:01Z",
    "http_status": 200,
-   "payload_sha256": "679ae4974361176d0775480047b96931ecdc86f62d155ace9b5df2ea94335af2",
+   "payload_sha256": "5f2483b9e2d99cc13a2da3c7e8ae98ea3469a3e386e913649a4b7182dc062007",
    "quotes": [],
    "ref": "cosecha/s-81ffe9c9b890/2026-12-29T15:41:01Z",
    "run_id": "20261229T152504Z",

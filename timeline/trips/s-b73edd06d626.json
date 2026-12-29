@@ -617,12 +617,12 @@
    "status": "unreachable"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": null,
    "fetched_at": "2026-12-29T15:35:41Z",
    "http_status": 0,
-   "payload_sha256": "4bf1766dffdbfcd2232755985ecad7753cc8aa310ab99ab9afe594f936698515",
+   "payload_sha256": "4f845029744fcd77d2a5e295ed089b76732c560958cd6b967df504d9ffd4d027",
    "quotes": [
     "No natural or legal person may conduct the Activity in the Emirate unless that person is licensed to do so by the DTCM."
    ],

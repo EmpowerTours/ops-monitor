@@ -722,12 +722,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-29T15:36:20Z",
    "http_status": 200,
-   "payload_sha256": "c82cfc480da6f0d4f39d1155330b61a9214f54358af60d0f21ed2259e674ba13",
+   "payload_sha256": "b814d78db5380160212c0de6e9c296cc2dbfe800b235a84d73ef4fa44d2f49a0",
    "quotes": [
     "Recruitment and Employment of Workers",
     "It is not permissible to carry out the activity of recruitment or mediation to recruit or",
