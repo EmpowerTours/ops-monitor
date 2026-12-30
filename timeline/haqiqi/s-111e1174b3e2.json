@@ -557,12 +557,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-28T17:23:37Z",
    "http_status": 200,
-   "payload_sha256": "4478df332ce6de05aeac442fbbf082d56ae5dbca192f55eb9f8a7ef12b70a473",
+   "payload_sha256": "a5aef460c082b3093da7ed2cdd3a4dd6efdccde7bc4183dea6ccf73ea6444b07",
    "quotes": [
     "• Avoid untrustworthy websites to protect your data Do not enter your personal information on unofficial websites or applications, as these sites may be a source of manipulation or fraud."
    ],
@@ -572,12 +572,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-29T15:36:21Z",
    "http_status": 200,
-   "payload_sha256": "c2c371d126ed90b00c2fa236e7a64bfd76e3712debf30d4d7795b39f62c4791a",
+   "payload_sha256": "6e4a907d00973df04e7d003f11f742e63c34873f2b6b1d9f1b39896bc5017913",
    "quotes": [
     "• Avoid untrustworthy websites to protect your data Do not enter your personal information on unofficial websites or applications, as these sites may be a source of manipulation or fraud."
    ],
@@ -587,12 +587,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-30T14:52:44Z",
    "http_status": 200,
-   "payload_sha256": "bd8ea11dafc0aa97c5a8bc72d673b7820152147f2140c386211fabe92ece2f89",
+   "payload_sha256": "8de1faed7a96f2079495136aab6e08ded7e2af048a9f7c4d6bff9e2a411ffbe3",
    "quotes": [
     "• Avoid untrustworthy websites to protect your data Do not enter your personal information on unofficial websites or applications, as these sites may be a source of manipulation or fraud."
    ],

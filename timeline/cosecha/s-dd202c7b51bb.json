@@ -647,12 +647,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-30T14:57:07Z",
    "http_status": 200,
-   "payload_sha256": "cd27c1b9fd319c57fe3787d3cd6edcc96018bb7bb68d820661ce55545dccb8b5",
+   "payload_sha256": "0407b2480b57d1f1219dbb0cf43d2111c612a7071186b24bf7f9c01e5a3640d0",
    "quotes": [
     "البريد الالكتروني info@moccae.gov.ae مركز الاتصال 8003050"
    ],

@@ -665,12 +665,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-30T14:52:47Z",
    "http_status": 200,
-   "payload_sha256": "4d8f8544939492ded0f1c537e014f34578c5139074afd830bdf221d732de1fdc",
+   "payload_sha256": "a4544fc031df7cc41c2dc6c3e61e044908759bd70d17b00eb115c3aa088fe9f0",
    "quotes": [
     "Simple and fully digital process",
     "From trade license to a proof of address, it's straightforward.",

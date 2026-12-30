@@ -632,12 +632,12 @@
    "status": "unreachable"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": null,
    "fetched_at": "2026-12-30T14:57:07Z",
    "http_status": 0,
-   "payload_sha256": "f85ca7aeb53adf31ca24de1971b74e1ab80dcb25d24bc3c5198231a23990404d",
+   "payload_sha256": "992bc3fe7a8ab5f6a5567fdef245db4490baef9de9a2693cc29fcd980ce004a1",
    "quotes": [
     "ECAS Product Type Honey"
    ],

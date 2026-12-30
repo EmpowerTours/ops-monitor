@@ -674,12 +674,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-23T14:29:40Z",
    "http_status": 200,
-   "payload_sha256": "f049441f4340def25fe295853fa987db3f5047658f164af68d4c94226e95c21f",
+   "payload_sha256": "62c2bd79a27425e5ed590e56ba63c00bb85ef10e54ab1c2daabf5912471e27a1",
    "quotes": [
     "Basic Package AED 6,000",
     "Lite Package AED 12,000",
@@ -695,12 +695,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-24T14:32:52Z",
    "http_status": 200,
-   "payload_sha256": "6cc6f25c1fc6cb2c13eb10c1a3c70d47e3268982e7b9e94b5f50de9e2945b94e",
+   "payload_sha256": "ed5d3cae82839a7a55170c3320e30253796c02dad06e7a019356d933e4a1298a",
    "quotes": [
     "Basic Package AED 6,000",
     "Lite Package AED 12,000",
@@ -716,12 +716,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-25T14:29:38Z",
    "http_status": 200,
-   "payload_sha256": "59a6dbf899e56ec75fed24b259b9fab3a7281a1ceefd17ac6620138d411f7871",
+   "payload_sha256": "7524ca6077c9af35d1c0c03ff50071a685d444ff2be7678b0f4aae032ff3d874",
    "quotes": [
     "Basic Package AED 6,000",
     "Lite Package AED 12,000",
@@ -737,12 +737,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-26T13:52:19Z",
    "http_status": 200,
-   "payload_sha256": "95f33307be8a8c13b1293e1c0ee24e0c592bc94ac3db13efae607e9e1c06cf2d",
+   "payload_sha256": "ee1b1c3889f471e255f80dad5d50be9b105218f9a46dfd36907561a5387a1384",
    "quotes": [
     "Basic Package AED 6,000",
     "Lite Package AED 12,000",
@@ -758,12 +758,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-27T14:11:43Z",
    "http_status": 200,
-   "payload_sha256": "a674b1d926d7a0eb571e05ec440067cedc8cc9eddc6c969f4ea7b982994737a8",
+   "payload_sha256": "da95aa5cd23f29efa33ec3d46e3384daed9eaa76c72dae5a3c5d27adfd585829",
    "quotes": [
     "Basic Package AED 6,000",
     "Lite Package AED 12,000",
@@ -779,12 +779,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-28T17:24:47Z",
    "http_status": 200,
-   "payload_sha256": "45ce0ae3de3b3e7b77df3d08111be45f89c8ee902038b5004cc601149c545366",
+   "payload_sha256": "f5bd066ffa90ad04dd1bae53e5f784da0b68610b053cc0f7a3c44de773678371",
    "quotes": [
     "Basic Package AED 6,000",
     "Lite Package AED 12,000",
@@ -800,12 +800,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-29T15:37:31Z",
    "http_status": 200,
-   "payload_sha256": "113368025e809d377d9d203814bda33c3db1c453516faf561498ec33e30253f6",
+   "payload_sha256": "1ede239ea6b07641ca60d3e82c9322dd4fd7afd597b7849f9d99cff500925c2d",
    "quotes": [
     "Basic Package AED 6,000",
     "Lite Package AED 12,000",
@@ -821,12 +821,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-30T14:53:38Z",
    "http_status": 200,
-   "payload_sha256": "23c104167b11748b28e3bac2f11d1af4c969c90056011153b4c8303a76d18745",
+   "payload_sha256": "884379cac1ca13932cef36fe631fcf73e3de0b26fbc181e4111192a544afb4a9",
    "quotes": [
     "Basic Package AED 6,000",
     "Lite Package AED 12,000",

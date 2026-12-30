@@ -626,12 +626,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-30T14:53:38Z",
    "http_status": 200,
-   "payload_sha256": "e6584f95490f2ec0c87916cb24c2ea319e77ff8dd33ff0d05a385b918b3c07a2",
+   "payload_sha256": "08051469ed7b1130038abb6533198b4cc2ab18a04a9cf28faa15e56b9a7c9428",
    "quotes": [
     "Job seekers are not required to pay money to any recruitment agency as the onus to pay such fees lies with the employers.",
     "Dubai Careers - Dubai Government job portal"

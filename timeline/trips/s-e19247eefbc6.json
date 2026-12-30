@@ -535,12 +535,12 @@
    "status": "no_quotes"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-29T15:35:41Z",
    "http_status": 200,
-   "payload_sha256": "c2a17baaa6d47003f9cc3c365c528674b2ee1e9ed3a73ae54c9e8ea8c8c427e9",
+   "payload_sha256": "b141ed6efef764da8ad2307379d003043063ee713404d4b0a6b2ba6bb1a7141b",
    "quotes": [],
    "ref": "trips/s-e19247eefbc6/2026-12-29T15:35:41Z",
    "run_id": "20261229T152504Z",
@@ -548,12 +548,12 @@
    "status": "no_quotes"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-30T14:51:31Z",
    "http_status": 200,
-   "payload_sha256": "9d0c3dd477f05ec705577b3e65d26f678ad7bdca92d99a85ccc9cb2d5c4d4a82",
+   "payload_sha256": "37199e989baee596cdb03e598ccf344e321c0b4849ab9c6e4dedd960ecb18e6c",
    "quotes": [],
    "ref": "trips/s-e19247eefbc6/2026-12-30T14:51:31Z",
    "run_id": "20261230T144107Z",

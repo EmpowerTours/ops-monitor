@@ -407,12 +407,12 @@
    "status": "unreachable"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": null,
    "fetched_at": "2026-12-30T14:57:07Z",
    "http_status": 403,
-   "payload_sha256": "baa11546359ff8700ca60f9aece340e6e600f837accb39ff7806e2514cefa971",
+   "payload_sha256": "0c2e71d9e593c5706e7dfe687f56c0fc0b4907e63ae98da13df64f451248568f",
    "quotes": [
     "Helpline: 800900. International +971 42246666 Email info@dm.gov.ae"
    ],
