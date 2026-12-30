@@ -897,6 +897,29 @@
    "run_id": "20261229T152504Z",
    "sha256": "0dc908e5d95c92a6f28fddec6391e68114a279dc32eb519a9e10cb3f815f2399",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": true,
+   "fetched_at": "2026-12-30T14:53:38Z",
+   "http_status": 200,
+   "payload_sha256": "744cbfe1d4f7dd8a27ae929d6c65c14830e5ef2a463cbca561f45d1465e1cb80",
+   "quotes": [
+    "A green residence permit allows an investor or partner in a commercial project to reside in the country for up to five years without needing a guarantor or employer.",
+    "It is renewable under the same terms as when it was first issued.",
+    "1. Personal Photograph.",
+    "2. A copy of the passport, and its validity is not less than 6 months.",
+    "3. Partnership/ memorandum of association or investment contract.",
+    "4. Trade license.",
+    "The competent authorities' approval and the applicant's authorisation to practice the activity.",
+    "48.0 Hour(s)",
+    "The grace period to stay inside the country after the expiration of the residence permit or its cancellation is (180) days."
+   ],
+   "ref": "relocatedubai/s-611b3688b48d/2026-12-30T14:53:38Z",
+   "run_id": "20261230T144107Z",
+   "sha256": "f917512c836d529c3f758275d27613aa05e207cfd624a3e3ef6dddd6fef1d343",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-611b3688b48d",
