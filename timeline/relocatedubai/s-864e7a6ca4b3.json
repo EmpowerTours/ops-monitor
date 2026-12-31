@@ -762,12 +762,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-31T15:05:50Z",
    "http_status": 200,
-   "payload_sha256": "145ca0d9a0d489e80bbeb81566f7b785f4a184e951509908f9754f45ea811b03",
+   "payload_sha256": "81ba29c152b4e255eef2cefeb588fd8dd9512edd9b0840aa5de6a7585854ae12",
    "quotes": [
     "Studio apartment AED 40K",
     "1-bed apartment AED 58K",

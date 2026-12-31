@@ -662,12 +662,12 @@
    "status": "unreachable"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-31T15:08:35Z",
    "http_status": 200,
-   "payload_sha256": "0d04adc59653417619a5cf7520450234150b1def7661909aa21f8bd9404ae29d",
+   "payload_sha256": "37599346380c3aea72d73c47452b3b7ade1c24b9469f6d79b1751dd4cf836d31",
    "quotes": [
     "Registered Halal Certification Bodies"
    ],

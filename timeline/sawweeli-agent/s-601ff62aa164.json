@@ -632,12 +632,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-30T14:52:44Z",
    "http_status": 200,
-   "payload_sha256": "23ae3eea4ebe8e283f395635a333d7ec24f4db2a202d9ec56c28896109b5f536",
+   "payload_sha256": "6da23fafe7dc75e047c2ebd128192e38ab82366872a45e81c0ae3ce4506ecd67",
    "quotes": [
     "The United Arab Emirates' Government Platform"
    ],
@@ -647,12 +647,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": null,
    "fetched_at": "2026-12-31T15:04:48Z",
    "http_status": 200,
-   "payload_sha256": "56cbccb4269c60879acf9aa56cb765215155bd775b565c77abf8e3e1adad1457",
+   "payload_sha256": "0a0dd549298586548eabfa841bb0f433892b47326780425531f1e69990eb61e6",
    "quotes": [
     "The United Arab Emirates' Government Platform"
    ],

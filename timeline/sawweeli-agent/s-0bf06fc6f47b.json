@@ -1464,12 +1464,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-31T15:04:48Z",
    "http_status": 200,
-   "payload_sha256": "db080d15da07ee68e9c94280d9be3ba0d14f25effde15c1d66e688ed00cbfdc3",
+   "payload_sha256": "675479a31c80f4ec975326b570070eecb32a0124fdd22658d39fa27f96c092ce",
    "quotes": [
     "E& إي إند",
     "Al Qusais القصيص",

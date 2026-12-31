@@ -602,12 +602,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-31T15:04:48Z",
    "http_status": 200,
-   "payload_sha256": "f370bad686425e03406e7e9d3477247fbb401cbcdf61940c355e5f783c020059",
+   "payload_sha256": "3c6eac2ecee8e86e10b1ec0d4cf7f814c21401f1b1ac7111f5596b2f0632a57d",
    "quotes": [
     "Search Pre Permission Detail"
    ],

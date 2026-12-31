@@ -1149,12 +1149,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-31T15:04:48Z",
    "http_status": 200,
-   "payload_sha256": "61930144dcdfad979bec372dc7d7c8bab69741126d553a7d75332444ef032ca7",
+   "payload_sha256": "5b9997fe32f7f6bc15712ef0763ebefbb51223e8d12cc29ee4c6fe3d329c9b85",
    "quotes": [
     "Government job portals:",
     "Dubai Careers - Dubai Government job portal",
