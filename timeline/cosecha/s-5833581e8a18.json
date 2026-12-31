@@ -704,6 +704,22 @@
    "run_id": "20261230T144107Z",
    "sha256": "",
    "status": "unreachable"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": null,
+   "fetched_at": "2026-12-31T15:08:35Z",
+   "http_status": 403,
+   "payload_sha256": "a472d7cb23256ccbeaf03436261d9747619e78a975279085ce87baaa160d668e",
+   "quotes": [
+    "registered by Dubai Municipality prior to being placed in the Emirate of Dubai market",
+    "Copy of valid Trade License."
+   ],
+   "ref": "cosecha/s-5833581e8a18/2026-12-31T15:08:35Z",
+   "run_id": "20261231T145245Z",
+   "sha256": "",
+   "status": "unreachable"
   }
  ],
  "source_id": "s-5833581e8a18",

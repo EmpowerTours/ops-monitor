@@ -704,6 +704,22 @@
    "run_id": "20261230T144107Z",
    "sha256": "3289d1e4ad569b9252f4593948497409669d8d2595be75479a85846799267162",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2026-12-31T15:08:35Z",
+   "http_status": 200,
+   "payload_sha256": "9a61989a124a481b66d31454a1c6560994fbef79816e17e3c500850e6838b17d",
+   "quotes": [
+    "operar 27.3 millones de toneladas al cierre de 2025",
+    "alcanzó un movimiento de 2 millones, 616 mil 770 TEU's"
+   ],
+   "ref": "cosecha/s-c06c2276be41/2026-12-31T15:08:35Z",
+   "run_id": "20261231T145245Z",
+   "sha256": "3289d1e4ad569b9252f4593948497409669d8d2595be75479a85846799267162",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-c06c2276be41",
