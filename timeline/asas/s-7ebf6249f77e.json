@@ -452,12 +452,12 @@
    "status": "quote_missing"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2027-01-01T15:29:22Z",
    "http_status": 200,
-   "payload_sha256": "766130e6ba99568da20ed3ca36172ce6b09e5d6cad7c142ea6183c72f40c91c0",
+   "payload_sha256": "4eb8a7c39b459e7028d137d5398d44f74e5cd10ae0b03027e68f1bf07495c0ee",
    "quotes": [
     "6201.00: Computer Programming Activities",
     "6201.00 is the narrow code covering just programming work, including writing, modifying, testing and supporting software, plus customisation.",

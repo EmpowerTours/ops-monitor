@@ -527,12 +527,12 @@
    "status": "unreachable"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-25T14:25:55Z",
    "http_status": 200,
-   "payload_sha256": "664aede760ee70729051b54babf663764e3d986b1bde10c27abe0a68ccd31279",
+   "payload_sha256": "382de7e765435d3bef736471968adba81bb7a9210029cfcaf943321d5f8b8d32",
    "quotes": [
     "Passports must be valid for at least 6 months from the date of entry into the UAE."
    ],
@@ -542,12 +542,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-26T13:51:06Z",
    "http_status": 200,
-   "payload_sha256": "bce34497a2f6928afb667df6df34690901783885f0c97f0dfbcde9503dc545c2",
+   "payload_sha256": "6e680850e7ae7c5a27ac835daf835b74a12a4ddf7df1012f1612bbb14c0eb9f9",
    "quotes": [
     "Passports must be valid for at least 6 months from the date of entry into the UAE."
    ],
@@ -557,12 +557,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-27T14:07:04Z",
    "http_status": 200,
-   "payload_sha256": "4ee0495b977295a5b1d3ebc33d42e6ccbe0c9fde313166ca202d86f0d8e6a9fe",
+   "payload_sha256": "13771844f68baac5814317d9eb36934a68076714b69aa1e2d974ddba004e2f10",
    "quotes": [
     "Passports must be valid for at least 6 months from the date of entry into the UAE."
    ],
@@ -572,12 +572,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-28T17:22:52Z",
    "http_status": 200,
-   "payload_sha256": "6ffb7c5e957c6020a11222facd5c7a82b30e6fa5c6ec43f865fb4c85ddb0a916",
+   "payload_sha256": "1f1a7b3afa5837651e41908eeaf8c32406bb6db6a0f8ffd4e1055f21273354ad",
    "quotes": [
     "Passports must be valid for at least 6 months from the date of entry into the UAE."
    ],
@@ -587,12 +587,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-29T15:35:41Z",
    "http_status": 200,
-   "payload_sha256": "1bc2f19e094066272c11dde9611558224ef48c1f0f1185e5847738cee6ab20fe",
+   "payload_sha256": "4d07dbcb95519e1aced71349fb44f2306ca15e4c0ea235d0d554b28c3dc377fa",
    "quotes": [
     "Passports must be valid for at least 6 months from the date of entry into the UAE."
    ],
@@ -602,12 +602,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-30T14:51:31Z",
    "http_status": 200,
-   "payload_sha256": "22cd12f2e9e11c5abf3564828f2b2e1147c6480241058705fa7da7b3969dccc2",
+   "payload_sha256": "97c00b174cea401dabaa00c30d66e588157baa36c1e09db60377bfa8f326701e",
    "quotes": [
     "Passports must be valid for at least 6 months from the date of entry into the UAE."
    ],
@@ -617,12 +617,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-31T15:01:32Z",
    "http_status": 200,
-   "payload_sha256": "0086ce9961f5e14119eb9c9d36ca3362ae8ea1412f6448240def2575352a1a26",
+   "payload_sha256": "f7d7aee3e3cefda37179d7564adb85ce390cf3c56e93d648b0e1ffa669ae3e93",
    "quotes": [
     "Passports must be valid for at least 6 months from the date of entry into the UAE."
    ],
@@ -632,12 +632,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2027-01-01T15:29:30Z",
    "http_status": 200,
-   "payload_sha256": "add59ebbcebe87a141391635745fc4100a23bd90aeb67471cb56e24f8dd16b11",
+   "payload_sha256": "1e1131c59f7c1dc06e24448c76b92799baa30045a663e11214f865afd057893a",
    "quotes": [
     "Passports must be valid for at least 6 months from the date of entry into the UAE."
    ],

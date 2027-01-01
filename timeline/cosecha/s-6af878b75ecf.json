@@ -678,12 +678,12 @@
    "status": "unreachable"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2027-01-01T15:36:48Z",
    "http_status": 200,
-   "payload_sha256": "f527d08003589b23e28833ec79dc6bfc3c98eb9c86ddd056aaf3e0181d56918b",
+   "payload_sha256": "2fa1f54b1710cd64bf792a94ea507b9d6f9015a1838b32dcfd2139f2a48dbcf0",
    "quotes": [
     "Mexico",
     "Mexico"

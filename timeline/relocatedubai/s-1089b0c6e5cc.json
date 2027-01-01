@@ -665,12 +665,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2026-12-30T14:53:38Z",
    "http_status": 200,
-   "payload_sha256": "fd5339ded712979285511bf46ef13e846c8bf4c360918fb3eb74f8bbd16d6dcc",
+   "payload_sha256": "42bad4cfe60bb78ffcca303352db6c9431fe7fc042fcfb173a2eeae664acf76b",
    "quotes": [
     "a long-term, renewable residence visa valid for 5 or 10 years",
     "5 years (real estate investments)",
@@ -682,12 +682,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2026-12-31T15:05:50Z",
    "http_status": 200,
-   "payload_sha256": "17ba4e08d0dc43fc1d84da9e2236d38a887dc6d207ed4a1761fc1665325c7f6e",
+   "payload_sha256": "421c556490670fc0286f3566afc0a6dd05c16f99a1efbd006764f8148a439382",
    "quotes": [
     "a long-term, renewable residence visa valid for 5 or 10 years",
     "5 years (real estate investments)",
@@ -699,12 +699,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": true,
    "fetched_at": "2027-01-01T15:30:09Z",
    "http_status": 200,
-   "payload_sha256": "fa3e49730c85fbda8cfa3a00821b6e13014f71c22c2b26a0bbed8345043f64a2",
+   "payload_sha256": "067644fa7b88269f31a445db41bf8c7ad7c5e232d4b11f812e9b5e6ae3455795",
    "quotes": [
     "a long-term, renewable residence visa valid for 5 or 10 years",
     "5 years (real estate investments)",

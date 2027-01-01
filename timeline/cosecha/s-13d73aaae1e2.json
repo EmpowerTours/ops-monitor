@@ -722,12 +722,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2027-01-01T15:36:48Z",
    "http_status": 200,
-   "payload_sha256": "21c9b76e805844a03ee69dffeae40397fc938a8e3184eccf87c6180d7c0ba205",
+   "payload_sha256": "962d0d669b5bbaf87608ce80e8e147fc56aa2b05ccbb4a1e2ed8a34751ba0920",
    "quotes": [
     "Issue Conformity Certificates for Regulated Products (ECAS)",
     "List of technical requirements for regulated products"

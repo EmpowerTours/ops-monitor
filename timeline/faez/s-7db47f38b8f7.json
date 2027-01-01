@@ -617,12 +617,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2027-01-01T15:30:00Z",
    "http_status": 200,
-   "payload_sha256": "c4c73c63a6cf7350a398428c51275344de1643667abb5d1eee2b7112386a4eb2",
+   "payload_sha256": "e69cb727e0c2a12e808d8a9b9243a7fd89dfe6be3b3885b0f90f8e4525c224b6",
    "quotes": [
     "Public register Search our register of DMCC entities"
    ],

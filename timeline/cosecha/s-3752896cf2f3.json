@@ -677,12 +677,12 @@
    "status": "unreachable"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": null,
    "fetched_at": "2027-01-01T15:36:48Z",
    "http_status": 403,
-   "payload_sha256": "cb9c99b7c803831564cc93649c994953580e03599229bbb3e9b9c606a5ec5907",
+   "payload_sha256": "023c6203fc0ebade7f1fb77edd7b23b1efb72d968d4dda8e30a01350cb83e4be",
    "quotes": [
     "Apply to Register and Assess a Food Item"
    ],

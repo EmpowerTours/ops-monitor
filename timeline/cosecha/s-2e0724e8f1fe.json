@@ -767,12 +767,12 @@
    "status": "unreachable"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2027-01-01T15:36:48Z",
    "http_status": 200,
-   "payload_sha256": "c52eb2b3f092aac1bc962c2e04de7e76da04e8a01315692b484c2c3032bcdde5",
+   "payload_sha256": "a6c8e6e22b0648c85c0139e676199318daee14a089ab1548070cf7006fee50ff",
    "quotes": [
     "The time to obtain the service : 1 working day",
     "122-003-026-000",
