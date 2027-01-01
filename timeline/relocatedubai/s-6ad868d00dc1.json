@@ -656,6 +656,22 @@
    "run_id": "20261231T145245Z",
    "sha256": "1364f56192d551488a0d0546bcc87a00fbfc9f4006705cb1acad44145381bb96",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": true,
+   "fetched_at": "2027-01-01T15:30:09Z",
+   "http_status": 200,
+   "payload_sha256": "2f37fb4320dee056f4b7f53f3baf008793d4a28175f4c61ca3857a7728f6057a",
+   "quotes": [
+    "The marriage contract is certified.",
+    "In addition to housing, the resident's salary must be AED4,000 or AED3,000"
+   ],
+   "ref": "relocatedubai/s-6ad868d00dc1/2027-01-01T15:30:09Z",
+   "run_id": "20270101T152058Z",
+   "sha256": "394b9e018033aa8b9fb0ba7d2629ee4301d1e5ec023726dc3b5b8e84bd4679b7",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-6ad868d00dc1",

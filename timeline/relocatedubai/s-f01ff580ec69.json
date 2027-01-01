@@ -779,6 +779,25 @@
    "sha256": "",
    "sha256_ar": "",
    "status": "unreachable"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": null,
+   "fetched_at": "2027-01-01T15:30:09Z",
+   "http_status": 0,
+   "payload_sha256": "c0d68b5b9190d0bf0607dd562cd638a6f377e270fc24230a40d24213e89d56f1",
+   "quotes": [
+    "This service enables parties to review the rental case history of the other party within the Rental Disputes Center system prior to drawing a lease contract."
+   ],
+   "quotes_ar": [
+    "تمكن هذه الخدمة الأطراف قبل الشروع في تحرير عقد الإيجار من الاستعلام عن صحيفة الحالة الإيجارية للطرف الآخر في نظام مركز فض المنازعات الإيجارية."
+   ],
+   "ref": "relocatedubai/s-f01ff580ec69/2027-01-01T15:30:09Z",
+   "run_id": "20270101T152058Z",
+   "sha256": "",
+   "sha256_ar": "",
+   "status": "unreachable"
   }
  ],
  "source_id": "s-f01ff580ec69",

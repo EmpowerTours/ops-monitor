@@ -697,6 +697,23 @@
    "run_id": "20261231T145245Z",
    "sha256": "f6c6b508099a54eb6ed0dd0b35ba28c054cfc109947e0a627161f8cfced4a563",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2027-01-01T15:29:19Z",
+   "http_status": 200,
+   "payload_sha256": "9d4741716c581120b975b0ccf9da006fd40c83d8d3792649337d153ee573e723",
+   "quotes": [
+    "Search By Transaction Number",
+    "Job offer - عرض عمل",
+    "Transaction Number (*) رقم المعاملة"
+   ],
+   "ref": "haqiqi/s-525859f37c69/2027-01-01T15:29:19Z",
+   "run_id": "20270101T152058Z",
+   "sha256": "f6c6b508099a54eb6ed0dd0b35ba28c054cfc109947e0a627161f8cfced4a563",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-525859f37c69",

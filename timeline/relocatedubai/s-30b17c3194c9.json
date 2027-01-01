@@ -36,6 +36,24 @@
    "run_id": "20261231T145245Z",
    "sha256": "54c54963ad3246a4c4fea51ca584a679665269fa40ca8ceb874cda8e9b12c8ad",
    "status": "verified"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": true,
+   "fetched_at": "2027-01-01T15:30:09Z",
+   "http_status": 200,
+   "payload_sha256": "9ee4c85140351276c4e22a751705da4a4d444f6cb69f22d3ae2f05b015f1d4d1",
+   "quotes": [
+    "4,444",
+    "10,505",
+    "10 business activities on a single license",
+    "Inclusive of all visa costs"
+   ],
+   "ref": "relocatedubai/s-30b17c3194c9/2027-01-01T15:30:09Z",
+   "run_id": "20270101T152058Z",
+   "sha256": "6819f89f4c22ed4266011fead59e2ca16db73f5ef81ab95a447aeddd8f32469f",
+   "status": "quote_missing"
   }
  ],
  "source_id": "s-30b17c3194c9",

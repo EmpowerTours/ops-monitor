@@ -1025,6 +1025,31 @@
    "run_id": "20261231T145245Z",
    "sha256": "40c0ccf6240b05bdd4433515a9a21921f1a2a03fe34a674fa0cd3309cbe973a3",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": true,
+   "fetched_at": "2027-01-01T15:30:09Z",
+   "http_status": 200,
+   "payload_sha256": "bc4e941ff4080a93313b5f8e2b0b422301aa607f1d569ef291f4dcf1bd46d6e2",
+   "quotes": [
+    "entitles the holder to remain in the country for (60) sixty days from entry until the necessary processes for issuing residency have been completed.",
+    "2. A passport copy, valid for at least 6 months.",
+    "3. Partnership or investment contract.",
+    "4. Trade license.",
+    "- (a public shareholding company).",
+    "A private joint stock company.",
+    "- A limited liability company.",
+    "- Simple recommendation company.",
+    "Solidarity Company.",
+    "Upon incorporation or contribution, the investor's or partner's share cannot be less than one million paid Dirhams or its equivalent in other currencies.",
+    "48.0 Hour(s)"
+   ],
+   "ref": "relocatedubai/s-d4f9e52c5ca2/2027-01-01T15:30:09Z",
+   "run_id": "20270101T152058Z",
+   "sha256": "32bbd66099cc1a4a0b7298d70763c5b8a7ef0308c04c1e7f4a3bed3d538a5177",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-d4f9e52c5ca2",

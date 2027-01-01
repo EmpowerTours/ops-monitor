@@ -675,6 +675,21 @@
    "run_id": "20261231T145245Z",
    "sha256": "cfd4454d403aae94b4f9fdcf0af9a8979c78c15ee5e49e75fdaede7f7b408ea1",
    "status": "verified"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": null,
+   "fetched_at": "2027-01-01T15:36:48Z",
+   "http_status": 200,
+   "payload_sha256": "1620bef44683ebc8c0785a5ed869c42db7904a29c354687dd7d1967309237ef3",
+   "quotes": [
+    "يحظر استيراد النبات ات أو جزء منها ما عدا الثمار من الدول التي سجل بها مرض الاصفرار المميت"
+   ],
+   "ref": "cosecha/s-7a19a8fe0da8/2027-01-01T15:36:48Z",
+   "run_id": "20270101T152058Z",
+   "sha256": "",
+   "status": "unreachable"
   }
  ],
  "source_id": "s-7a19a8fe0da8",

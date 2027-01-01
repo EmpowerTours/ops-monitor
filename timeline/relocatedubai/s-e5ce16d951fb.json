@@ -861,6 +861,27 @@
    "run_id": "20261231T145245Z",
    "sha256": "dc09c1b400c37fae5ff46a41eed6934f9d3e616cc799c3551d743a77c7deeca4",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2027-01-01T15:30:09Z",
+   "http_status": 200,
+   "payload_sha256": "89238443639e1cf87ec415afb18ff24c3e31581dbe0d57cbb04aa3aceeda9eb5",
+   "quotes": [
+    "Basic Package AED 6,000",
+    "Lite Package AED 12,000",
+    "Permission for one business activity",
+    "Access to a co-working facility",
+    "Up to 5 business activities",
+    "Provision of 1 residence visa",
+    "Get a Business License in UAE in 5 minutes!"
+   ],
+   "ref": "relocatedubai/s-e5ce16d951fb/2027-01-01T15:30:09Z",
+   "run_id": "20270101T152058Z",
+   "sha256": "dc09c1b400c37fae5ff46a41eed6934f9d3e616cc799c3551d743a77c7deeca4",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-e5ce16d951fb",
