@@ -798,6 +798,25 @@
    "run_id": "20270101T152058Z",
    "sha256": "63ef31aaa94a91ceda7f2e4a3202a445c735dc1cd95e616bc78be0f792b2abeb",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2027-01-02T14:11:31Z",
+   "http_status": 200,
+   "payload_sha256": "b2a94c020294e5fd02f5dc656bc5a854a8016055a4720846919deb5a52ec4afc",
+   "quotes": [
+    "Studio apartment AED 40K",
+    "1-bed apartment AED 58K",
+    "2-bed apartment AED 76K",
+    "3-bed apartment AED 120K",
+    "Median Ejari rent, the 12 months to"
+   ],
+   "ref": "relocatedubai/s-864e7a6ca4b3/2027-01-02T14:11:31Z",
+   "run_id": "20270102T140120Z",
+   "sha256": "63ef31aaa94a91ceda7f2e4a3202a445c735dc1cd95e616bc78be0f792b2abeb",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-864e7a6ca4b3",

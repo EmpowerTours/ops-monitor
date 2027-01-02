@@ -640,6 +640,22 @@
    "run_id": "20270101T152058Z",
    "sha256": "77b3538cf892cf53c620b2f8b2419717035bb174176100c4eee424f358c39fa5",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2027-01-02T14:10:46Z",
+   "http_status": 200,
+   "payload_sha256": "28c884a2b9f3891dff9226c41c2aa5d4a676ba497d42607b6535782a37b1bafb",
+   "quotes": [
+    "Search for licence information - Dubai Economy and Tourism",
+    "Check business name - Invest in Dubai"
+   ],
+   "ref": "faez/s-c493ef118351/2027-01-02T14:10:46Z",
+   "run_id": "20270102T140120Z",
+   "sha256": "77b3538cf892cf53c620b2f8b2419717035bb174176100c4eee424f358c39fa5",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-c493ef118351",

@@ -798,6 +798,25 @@
    "run_id": "20270101T152058Z",
    "sha256": "d909e4d615416d069d0578cbac5ce2e2b6a74e7d3a26cde76d54b6744b7339a3",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2027-01-02T14:11:31Z",
+   "http_status": 200,
+   "payload_sha256": "4e06c33d7c1806053f5b4b8dd7378bca200c6bb8c784ea1ce7b55f18fee1c2fc",
+   "quotes": [
+    "\"Personal savings\" with no bank statements cannot be verified.",
+    "Without it, the application stalled for over a month.",
+    "Submission of incomplete, outdated, or incorrectly completed forms and insufficient supporting documents often leads to rejection.",
+    "Trading, crypto, and financial services sit in higher AML risk tiers.",
+    "Banks expect the licensed activity, actual operations, and expected transactions to align."
+   ],
+   "ref": "relocatedubai/s-0b84758ea482/2027-01-02T14:11:31Z",
+   "run_id": "20270102T140120Z",
+   "sha256": "d909e4d615416d069d0578cbac5ce2e2b6a74e7d3a26cde76d54b6744b7339a3",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-0b84758ea482",

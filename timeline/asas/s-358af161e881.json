@@ -714,6 +714,23 @@
    "run_id": "20270101T152058Z",
    "sha256": "85288bfe4f4a67531c07aa064406472b4a767b4a2ec3f615a54dd014bd01a10f",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2027-01-02T14:10:00Z",
+   "http_status": 200,
+   "payload_sha256": "cab8197c68cbb66633e0e04be7cefcfacf31e8b437d6b1e4e3755e3e1964f2c8",
+   "quotes": [
+    "if an expatriate resident lives outside the UAE for more than 180 days continuously, his/her residence visa will be nullified automatically.",
+    "A residence visa requires applicants who are 18 and above to undergo a medical test to prove that they are medically fit.",
+    "apply for an Emirates ID card from Federal Authority for Identity and Citizenship"
+   ],
+   "ref": "asas/s-358af161e881/2027-01-02T14:10:00Z",
+   "run_id": "20270102T140120Z",
+   "sha256": "85288bfe4f4a67531c07aa064406472b4a767b4a2ec3f615a54dd014bd01a10f",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-358af161e881",

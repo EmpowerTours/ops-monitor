@@ -692,6 +692,22 @@
    "run_id": "20270101T152058Z",
    "sha256": "6581ffda8cd0969282f531bbce2e701f9935dc4f8ca7e715e6a71839baa9e749",
    "status": "verified"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": null,
+   "fetched_at": "2027-01-02T14:17:12Z",
+   "http_status": 200,
+   "payload_sha256": "48621133d493d2b9fa8dfcc63af1cdb55b34756372b3107146cba4910ac97bb2",
+   "quotes": [
+    "Mexico",
+    "Mexico"
+   ],
+   "ref": "cosecha/s-6af878b75ecf/2027-01-02T14:17:12Z",
+   "run_id": "20270102T140120Z",
+   "sha256": "",
+   "status": "unreachable"
   }
  ],
  "source_id": "s-6af878b75ecf",

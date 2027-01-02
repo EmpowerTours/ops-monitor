@@ -640,6 +640,22 @@
    "run_id": "20270101T152058Z",
    "sha256": "88a28f2d016be8d017a3a462a895ebb0a4d9d34da67abc4979b5d6889fd4655e",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2027-01-02T14:10:46Z",
+   "http_status": 200,
+   "payload_sha256": "1748bb1cc48c2374ade58c6b3d24577ae81baeb3133ac2e41a93b2c54b128982",
+   "quotes": [
+    "It acts as the single online destination for all suppliers engaged for business with Dubai Government entities.",
+    "View past tenders on Dubai's eSupply platform."
+   ],
+   "ref": "faez/s-c53645ce53b3/2027-01-02T14:10:46Z",
+   "run_id": "20270102T140120Z",
+   "sha256": "88a28f2d016be8d017a3a462a895ebb0a4d9d34da67abc4979b5d6889fd4655e",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-c53645ce53b3",

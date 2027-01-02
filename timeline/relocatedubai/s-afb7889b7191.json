@@ -630,6 +630,21 @@
    "run_id": "20270101T152058Z",
    "sha256": "5fc572b8091d05324415ea035cd5d37c5cf6f114190ea6c0cfb76255a6f18d37",
    "status": "changed_quote_ok"
+  },
+  {
+   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_url": "",
+   "changed_since_previous": false,
+   "fetched_at": "2027-01-02T14:11:31Z",
+   "http_status": 200,
+   "payload_sha256": "e493894e5d3b8b0acb59b6294890e11ad706790442d7d0c663b13b0762e44082",
+   "quotes": [
+    "The sponsor must have a minimum salary of AED 4,000 or AED 3,000 plus accommodation."
+   ],
+   "ref": "relocatedubai/s-afb7889b7191/2027-01-02T14:11:31Z",
+   "run_id": "20270102T140120Z",
+   "sha256": "5fc572b8091d05324415ea035cd5d37c5cf6f114190ea6c0cfb76255a6f18d37",
+   "status": "changed_quote_ok"
   }
  ],
  "source_id": "s-afb7889b7191",
