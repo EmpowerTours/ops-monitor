@@ -692,12 +692,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2027-01-02T14:17:12Z",
    "http_status": 200,
-   "payload_sha256": "1f0fbeafa01c331de214ec7ff3f7a514e2445a704da8cd46a2fa91ed91488818",
+   "payload_sha256": "93272a8234df8c53ac5179fa5185fc9e48ade88b2234f0e1048fece6ab0f91f2",
    "quotes": [
     "del Apartado B del Anexo 10 de las Reglas Generales de Comercio"
    ],

@@ -677,12 +677,12 @@
    "status": "unreachable"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": null,
    "fetched_at": "2027-01-02T14:09:52Z",
    "http_status": 0,
-   "payload_sha256": "e7b86b1be8f1f107774b0ffe2d867bf6efc87af24b97978b8ee7e86ce60b4efa",
+   "payload_sha256": "f84754a57b386cfeb1a2e2a6666471cccf6b1548849ce73d9986552334b53703",
    "quotes": [
     "VAT 5% (AED)"
    ],

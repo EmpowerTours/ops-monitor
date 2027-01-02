@@ -767,12 +767,12 @@
    "status": "unreachable"
   },
   {
-   "archive_status": "not archived: deferred (per-run cap)",
+   "archive_status": "not archived: the page changed before it could be archived",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2027-01-01T15:36:48Z",
    "http_status": 200,
-   "payload_sha256": "a6c8e6e22b0648c85c0139e676199318daee14a089ab1548070cf7006fee50ff",
+   "payload_sha256": "5e4b416ccc41ae9e61a7650d5393290fa010e137a5d90ae89a9a1c54e6328fd7",
    "quotes": [
     "The time to obtain the service : 1 working day",
     "122-003-026-000",
@@ -784,12 +784,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": null,
    "fetched_at": "2027-01-02T14:17:12Z",
    "http_status": 200,
-   "payload_sha256": "be687713e61c8362405842f36004688f222015902d85748e7bb5e6a09a3990c5",
+   "payload_sha256": "d09df435ae669813bf543cf3e04b22effd0eb5dc042b1d9b4af21dfb85d6a7f2",
    "quotes": [
     "The time to obtain the service : 1 working day",
     "122-003-026-000",

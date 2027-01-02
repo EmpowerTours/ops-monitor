@@ -674,12 +674,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2027-01-02T14:11:31Z",
    "http_status": 200,
-   "payload_sha256": "9e585fedd6bff46b812552db1fca17e2d71d4bc69bc189107e0a6d513a283456",
+   "payload_sha256": "85e7ad4344d972a6401f66dd9df63510cf7085d08d10eaf31f0ce1e7ed7832c1",
    "quotes": [
     "Shell company concerns (no economic substance)",
     "Non-resident shareholders without UAE presence"

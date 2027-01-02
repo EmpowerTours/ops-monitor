@@ -994,12 +994,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2027-01-02T14:09:52Z",
    "http_status": 200,
-   "payload_sha256": "2e5daceb5a4a31bd23cfbef376954b875c2b4365a3fc738cd403e3242e301732",
+   "payload_sha256": "52e39e4eebf7a0acdf63a89c1ad0a60b882f8f56391a8ef7d4aa619a05410a2b",
    "quotes": [
     "Argentine Republic Visa Free",
     "Plurinational State of Bolivia Visa Required",

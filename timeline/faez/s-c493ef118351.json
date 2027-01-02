@@ -642,12 +642,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2027-01-02T14:10:46Z",
    "http_status": 200,
-   "payload_sha256": "28c884a2b9f3891dff9226c41c2aa5d4a676ba497d42607b6535782a37b1bafb",
+   "payload_sha256": "7cfbf1e9fb876c2fcd4176e4173b6a029ea418bbf27d0347e1a05789892de244",
    "quotes": [
     "Search for licence information - Dubai Economy and Tourism",
     "Check business name - Invest in Dubai"

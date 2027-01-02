@@ -800,12 +800,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2027-01-02T14:11:31Z",
    "http_status": 200,
-   "payload_sha256": "be6756ec405acc22a973fb389a9cb08ae6cfd378c36f76a3db8109d6c0ab6175",
+   "payload_sha256": "45fc2b9b37abbd05cfe4b8f9b972ca10444f7eb0af37295752319382d22e9419",
    "quotes": [
     "Under a virtual work visa, a foreigner may live in the UAE while working for a company outside the UAE.",
     "a copy of health insurance",

@@ -733,12 +733,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2027-01-02T14:02:59Z",
    "http_status": 200,
-   "payload_sha256": "c453288f584bdbf11155ae96e1b677d94b368539076ce570b396c48323ffbba1",
+   "payload_sha256": "e5653ec1c632e18d93c633ce12178bdc10e7df908e2dc088ed303b686c35c6b2",
    "quotes": [
     "Federal Decree Law No. 45 of 2021 Regarding the Protection of Personal Data, also known as the Personal Data Protection Law",
     "The law gives the owner of the data the right to request for corrections of inaccurate personal data and to restrict or stop the processing of his personal data.",

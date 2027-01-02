@@ -862,12 +862,12 @@
    "status": "verified"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2027-01-02T14:02:59Z",
    "http_status": 200,
-   "payload_sha256": "09517f02812172a268e95167a0b59f267c454e0b27791a06f3bba5c4da5bf34c",
+   "payload_sha256": "b1bed53b7cafad64b77dc5b9b00fa09479767d3720837306906430e288457c7f",
    "quotes": [
     "حق طلب نقل البيانات الشخصية",
     "وذلك بشكل منظم وقابل للقراءة آليًا",

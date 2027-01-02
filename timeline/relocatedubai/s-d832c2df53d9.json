@@ -632,12 +632,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2027-01-02T14:11:31Z",
    "http_status": 200,
-   "payload_sha256": "f5ab5223fc7404b699faad9aa68a944a66525ab189b58ced5d0872a2e6fbc977",
+   "payload_sha256": "12557779da95f7a94352ac014355f1eed5e08b6be87c66dddef06b9e2b60405d",
    "quotes": [
     "Freelance work permit - It is issued to individuals who wish to engage in freelance work independently"
    ],

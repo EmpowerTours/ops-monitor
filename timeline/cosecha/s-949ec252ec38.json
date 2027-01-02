@@ -698,12 +698,12 @@
    "status": "changed_quote_ok"
   },
   {
-   "archive_status": "pending: Save Page Now runs after the reports",
+   "archive_status": "not archived: deferred (per-run cap)",
    "archive_url": "",
    "changed_since_previous": false,
    "fetched_at": "2027-01-02T14:17:12Z",
    "http_status": 200,
-   "payload_sha256": "8c166cd7ca399a0938761b75e11e2056b2d1f8613d8c2018583cae7c81bd64ac",
+   "payload_sha256": "84e3c27b3d388e630ea83ee9ce518a9eb38a7efbc4417678a8de47c514b4d94c",
    "quotes": [
     "For consignment of non-treated animal products and by-products: certified veterinary health certificate issued by the competent veterinary authorities",
     "For table egg consignments: The health certificate should include: Eggs and / or egg products are safe (safe) and fit for human consumption",
